@@ -1,0 +1,274 @@
+{
+  "id": "2026-12-01-monthly",
+  "period": "monthly",
+  "date": "2026-12-01",
+  "range": "2026-11-01 → 2026-11-30",
+  "title": {
+    "en": "Monthly consultant report — November 2026",
+    "ar": "التقرير الشهري للاستشاري — نوفمبر 2026"
+  },
+  "en": {
+    "concise": "## Executive summary\nNovember 2026 brought **GOLD 2027**, a run of large **neutral sepsis trials**, and strong momentum for **incretin drugs in OSA**.\n- **COPD:** GOLD 2027 (15 Nov) names a **LAMA** as initial therapy for group A and widens the role of CT.\n- **Sepsis:** FISSH (co-run in Saudi Arabia), PITSTOP-Antibiotics/Fluids and ADJUST (ulinastatin) were all neutral on mortality.\n- **Sleep:** retatrutide (TRIUMPH-OSA, NEJM) and orforglipron (ATTAIN-OSA, JAMA) cut AHI substantially; acetazolamide + O₂ halved AHI in a mechanistic trial.\n- **Pleural:** PRINCE-SSP — needle aspiration shortened stay vs chest drain in secondary pneumothorax, but with more re-interventions.\n\n## Top practice-changing developments\n1. **GOLD 2027:** start a LAMA in group A; consider CT at least once in COPD where available.\n2. **Septic shock fluids (FISSH):** Ringer's lactate = saline for mortality; either is acceptable.\n3. **No prehospital ceftriaxone or liberal prehospital fluids (PITSTOP).**\n4. **Ventilator liberation programmes work (TEACH):** C-SAT/SBT adherence rose to 90% with tele-ICU oversight.\n5. **Secondary pneumothorax (PRINCE-SSP):** needle aspiration is a reasonable first option in selected patients.\n6. **CF on ETI (CF STORM):** stopping nebulised mucoactives was non-inferior for FEV₁ but raised exacerbations.\n\n## New and updated guidelines\n| Clinical area | Previous | Latest | What changed | Clinical importance |\n|---|---|---|---|---|\n| COPD | GOLD 2026 | GOLD 2027 | LAMA for group A; 6 pre-COPD groups; CT once for all | High |\n| IPF + lung cancer | No ERS guideline | ERS CPG (Nov) | 11 conditional recs; avoid concurrent CRT | High (MDT) |\n| SARD-ILD | — | BSR 2026 | New UK guideline | Moderate |\n| Drug-induced lung disease | Earlier JRS recs | JRS guideline (Nov) | DAD vs non-DAD CT patterns guide steroids | Moderate |\n| Shift work disorder | AASM 2007 parameters | AASM CPG (late Oct) | Conditional recs: modafinil/armodafinil, bright light, caffeine, naps | Moderate |\n\n## Important RCTs\n- **FISSH** (Lancet Respir Med): mortality 33.6% vs 33.0%, RR 1.02.\n- **PITSTOP** (JAMA): ceftriaxone RR 0.97; liberal fluids RR 0.98.\n- **TEACH** (JAMA): VFD OR 1.21.\n- **ADJUST** (Chest): ulinastatin 23.6% vs 22.9% mortality; more adverse events.\n- **CO-ROAM** (ICM): oliceridine non-inferior to remifentanil, less respiratory depression.\n- **PRINCE-SSP** (ERJ): stay 4.7 vs 9.6 days; more readmissions.\n- **CF STORM** (Lancet Respir Med): exacerbation IRR 1.34 after stopping.\n- **TRIUMPH-OSA** (NEJM, Oct; editorial Nov): AHI −24 events/h vs placebo with 9 mg (no diabetes).\n- **PARADIGM4TB** (NEJM, phase 2): two 16-week regimens (BPMG, BDMT) advance.\n- **EMPIRICAL** (Lancet): empirical TB treatment did not reduce infant mortality.\n\n## Meta-analyses and systematic reviews\n- Bicarbonate in ICU acidosis: no clear survival benefit; RRT RR 0.74.\n- Mucus plugs: present in 63% of asthma and 47% of COPD; linked to worse COPD outcomes.\n- Ambulatory O₂ in ILD: better 6MWD and SpO₂, no QoL gain.\n- PR components in COPD: aerobic training and step tracking raise daily steps.\n\n## Diagnostics and imaging\n- GOLD 2027 CT checklist; desaturation-based scoring may under-detect OSA events in Black individuals (AJRCCM).\n\n## New drugs, devices and safety alerts\n- **FDA (Nov):** class-wide GLP-1 RA label warning for NAION — relevant as incretins enter OSA care.\n- **Voceryq** — accelerated approval for recurrent respiratory papillomatosis (3 Nov).\n- **Molgramostim** — FDA missed the 22 Nov PDUFA date.\n\n## Topics to watch\nIncretins for OSA; DPP-1 inhibitors (verducatib phase 3); TPIP in PH-ILD; ARIKAYCE sNDA (PDUFA 28 Jan 2027); phenotype-guided HFNO in immunocompromised patients.\n\n## Sources\nSee the reference list; PMIDs/DOIs verified on PubMed.",
+    "extended": "## Executive summary\nNovember 2026 (1–30 Nov) was dominated by three threads:\n- **Airways guidance:** **GOLD 2027** (v1.0, 15 Nov) — the only drug change is a **LAMA** as initial therapy for group A. It also standardises pre-COPD terminology and broadens CT use.\n- **Critical care:** a cluster of adequately powered, **neutral sepsis trials** — FISSH (fluids, co-run in Saudi Arabia), PITSTOP-Antibiotics and PITSTOP-Fluids (prehospital), and ADJUST (ulinastatin). TEACH showed that **implementation**, not a new drug, improves ventilator liberation.\n- **Sleep:** incretin-based therapy for OSA moved forward — **retatrutide** (TRIUMPH-1/2-OSA, NEJM; published 21 Oct, editorial 5 Nov) and **orforglipron** (ATTAIN-OSA, JAMA, 9 Nov). At the same time the FDA required a class-wide **NAION** warning for GLP-1 receptor agonists.\n\nPleural and CF practice also shifted: **PRINCE-SSP** supports needle aspiration in secondary pneumothorax, and **CF STORM** clarifies the trade-off of stopping nebulised mucoactives on ETI.\n\n## Top practice-changing developments\n1. **GOLD 2027 — LAMA first for group A.** Apply in clinic now. Consider chest CT at least once in COPD where available (mucus plugs, emphysema, coronary calcium, PA enlargement, bone density).\n2. **Fluid choice in septic shock is not a mortality lever (FISSH).** Balanced crystalloids remain reasonable, but saline is acceptable; cost and supply can decide.\n3. **Avoid routine prehospital antibiotics and liberal prehospital fluids (PITSTOP).** Prioritise recognition and fast transfer.\n4. **Make C-SAT/SBT systematic (TEACH).** Tele-ICU nurse/RT oversight raised adherence from 44% to 90% and modestly improved ventilator-free days.\n5. **Needle aspiration for secondary spontaneous pneumothorax (PRINCE-SSP).** It halved initial length of stay but increased re-interventions and readmissions; suitable for selected, stable patients with close follow-up.\n6. **Stopping nebulised mucoactives in CF on elexacaftor-tezacaftor-ivacaftor (CF STORM).** FEV₁ was non-inferior, but exacerbations rose by about a third; a shared decision.\n7. **Oliceridine as an alternative to remifentanil (CO-ROAM).** Non-inferior analgesia with less respiratory depression; availability is limited.\n\n## New and updated guidelines\n| Clinical area | Previous | Latest | What changed | Clinical importance |\n|---|---|---|---|---|\n| COPD — initial therapy, group A | GOLD 2026: any bronchodilator | GOLD 2027 v1.0 (15 Nov 2026) | **LAMA** specified | High |\n| COPD — definitions | PRISm-based pre-COPD | GOLD 2027 | Six pre-COPD groups; \"young COPD\" = age <50; \"early COPD\" not for clinical use | Moderate |\n| COPD — imaging | CT for selected indications | GOLD 2027 | Consider CT at least once in all patients, where available | Moderate–high (resource dependent) |\n| COPD — cardiovascular care | General statements | GOLD 2027 | NT-proBNP for HF; cardioselective beta-blockers; SGLT2 inhibitors in HF | Moderate |\n| IPF with lung cancer | No dedicated ERS guideline | ERS CPG (Eur Respir J, 12 Nov 2026) | 11 conditional recommendations; surgery in fit early-stage patients; **against** concurrent chemoradiotherapy in locally advanced disease | High for ILD/oncology MDTs |\n| SARD-ILD | — | BSR 2026 guideline (Rheumatology, Nov) | New UK guideline on diagnosis and management of SARD-ILD (full text not reviewed here) | Moderate |\n| Drug-induced lung disease | Earlier JRS recommendations | JRS guideline (Respir Investig, 19 Nov) | Emphasises CT pattern (DAD vs non-DAD), KL-6/SP-A/SP-D, prompt withdrawal and severity-based steroids | Moderate (oncology, ICI-pneumonitis) |\n| Shift work disorder | AASM 2007 practice parameters | AASM CPG (J Clin Sleep Med, 24 Oct) | Conditional recommendations for modafinil/armodafinil before the night shift, bright light, caffeine, clockwise rotation and naps | Moderate |\n| Paediatric PH | Earlier EPPVDN statement | EPPVDN 2026 consensus (JHLT, Nov) | Updated treatment consensus for infants, children and young adults | Moderate (transition clinics) |\n| Bronchiectasis (context, Oct) | No CHEST guideline | First CHEST CPG (Chest, Oct 2026) | 13 recommendations: macrolides, inhaled antibiotics or **brensocatib** for ≥2 exacerbations/year; no position on Pseudomonas eradication; against rhDNase | High |\n\n## Important RCTs\n\n**FISSH — Ringer's lactate vs 0.9% saline in septic shock** — *Lancet Respir Med*, Nov 2026\n- **Design:** blinded multicentre RCT, 30 hospitals in Canada and **Saudi Arabia**; 1,103 analysed.\n- **Result:** 30-day in-hospital mortality 33.6% vs 33.0%; RR 1.02 (0.86–1.21).\n- **Limitations:** long recruitment (2018–2026); limited power for small effects.\n- *Does it change practice?* Confirms equipoise. PMID 43078115.\n\n**PITSTOP-Antibiotics and PITSTOP-Fluids** — *JAMA*, 24 Nov 2026\n- **Design:** 2×2 factorial RCT in Ontario paramedic services.\n- **Antibiotics:** IM ceftriaxone 1 g vs placebo (n=2,048); hospital mortality 18.0% vs 18.4%, RR 0.97 (0.81–1.17).\n- **Fluids:** up to 2 L saline vs usual care (n=1,646); 18.0% vs 18.3%, RR 0.98 (0.80–1.20).\n- **Limitations:** single region; ED antibiotics followed within ~4 h.\n- *Does it change practice?* Yes — against routine prehospital ceftriaxone and liberal fluids. PMIDs 43076168, 43076208.\n\n**TEACH — telehealth-supported C-SAT/SBT** — *JAMA*, Nov 2026\n- **Design:** cluster-randomised trial, 12 Intermountain hospitals; 10,982 ventilated patients.\n- **Result:** adherence 90.3% vs 77.6% (OR 2.87); ventilator-free days OR 1.21 (1.01–1.45), +1.02 days.\n- *Does it change practice?* Supports structured liberation protocols. PMID 43082011.\n\n**ADJUST — ulinastatin in sepsis** — *Chest*, 6 Nov 2026\n- **Design:** placebo-controlled RCT; 335 in ITT.\n- **Result:** 28-day mortality 23.6% vs 22.9%; HR 1.03 (0.66–1.61). Adverse events 56.8% vs 42.7%.\n- *Does it change practice?* Routine ulinastatin is not supported. PMID 42994751.\n\n**CO-ROAM — oliceridine vs remifentanil in ventilated adults** — *Intensive Care Med*, 10 Nov 2026\n- **Design:** multicentre, assessor-blinded non-inferiority RCT; 304 analysed.\n- **Result:** time in target analgesia 96.0% vs 92.3% (non-inferior); respiratory depression 0% vs 4.6%; post-extubation respiratory depression 0% vs 7.9%. No difference in ventilation time or mortality.\n- **Limitations:** modest size; drug access.\n- *Does it change practice?* Possibly, where available. PMID 43007421.\n\n**PRINCE-SSP — needle aspiration vs chest drain for secondary spontaneous pneumothorax** — *Eur Respir J*, 23 Nov 2026\n- **Design:** pragmatic non-inferiority RCT, 20 UK hospitals; 71 analysed (mean age 66).\n- **Result:** initial stay 4.7 vs 9.6 days (difference −4.8 days, 95% CI −8.4 to −1.2) — non-inferior and superior. More subsequent pleural procedures (+0.74) and readmissions (OR 6.06). Complications similar.\n- **Limitations:** small; open-label.\n- *Does it change practice?* Makes needle aspiration a reasonable first step in selected patients (\"a prince, not yet a king\" — ERJ editorial). PMID 42692793.\n\n**CF STORM — stopping vs continuing nebulised mucoactives on ETI** — *Lancet Respir Med*, 26 Nov 2026\n- **Design:** registry-based non-inferiority RCT; 591 randomised (median age 15.5; ppFEV₁ 89%).\n- **Result:** ppFEV₁ change difference +0.97 points (−0.51 to 2.45) — non-inferior. Exacerbations 0.90 vs 0.67 per person-year (IRR 1.34); IV-treated exacerbations not significantly different.\n- *Does it change practice?* Allows informed de-escalation. PMID 43098161.\n\n**Home pulmonary rehabilitation early after COPD admission** — *Eur Respir J*, 19 Nov 2026\n- **Design:** RCT; 151 in ITT.\n- **Result:** 12-month non-elective admissions 60.3% vs 64.1% (RR 0.94; 0.73–1.21). Anxiety improved; completion 74%.\n- *Does it change practice?* Home PR is feasible but did not cut readmissions. PMID 43057871.\n\n**Telemedicine-based APAP management in OSA** — *AJRCCM*, 14 Nov 2026\n- **Result:** 24-h mean BP change difference −0.59 mmHg (−2.42 to 1.25), non-inferior to in-person care; adherence similar.\n- *Does it change practice?* Supports telemedicine OSA pathways. PMID 43035945.\n\n**Acetazolamide + oxygen in OSA (mechanistic RCT)** — *Chest*, 21 Nov 2026\n- **Result:** combination lowered loop gain by 0.26 and reduced AHI by about 55%, but was not superior to acetazolamide alone for AHI.\n- *Does it change practice?* Not yet; a phenotype-targeted option for high-loop-gain OSA. PMID 43067377.\n\n**TRIUMPH-1-OSA and TRIUMPH-2-OSA — retatrutide** — *NEJM*, published 21 Oct (editorial 5 Nov)\n- **Population:** moderate–severe OSA, BMI ≥27; baseline AHI ~56–59.\n- **Result at 80 weeks (vs placebo):** without diabetes −24.4 events/h (9 mg) and −21.9 (12 mg); with type 2 diabetes −14.4 and −15.1. Weight −12% to −22%. Mainly GI adverse events.\n- *Does it change practice?* Not yet approved for OSA; reinforces weight-targeted pharmacotherapy. PMIDs 42904878, 42981573.\n\n**ATTAIN-OSA — orforglipron (oral GLP-1 RA)** — *JAMA*, 9 Nov 2026\n- **Result:** AHI fell by about 17–18 events/h vs 4.5–5.3 with placebo at 52 weeks.\n- *Does it change practice?* Not yet approved for OSA. PMID 43002161.\n\n**PARADIGM4TB — new 16-week TB regimens (phase 2)** — *NEJM*, 19 Nov 2026\n- **Design:** 401 participants; HRZE vs 11 experimental regimens.\n- **Result:** BPMG (ganfeborole-based) and BDMT (BTZ-043-based) selected for further study; posterior probability of superiority 0.83 and 0.99 on culture-conversion slope.\n- *Does it change practice?* No; a pipeline signal. PMID 43056221.\n\n**EMPIRICAL — empirical TB treatment in infants with HIV and severe pneumonia** — *Lancet*, 14 Nov 2026\n- **Result:** 12-month mortality 48% vs 43%; adjusted HR 1.12 (0.87–1.43). 46% of the control arm started TB treatment anyway.\n- *Does it change practice?* Supports a guided rather than empirical approach. PMID 43020097.\n\n## Meta-analyses and systematic reviews\n- **Sodium bicarbonate for metabolic acidosis in ICU** (*Intensive Care Med*, Bayesian MA; 4 RCTs, n=1,544): mortality RR 0.94 (95% CrI 0.73–1.22); RRT initiation RR 0.74 (0.59–0.98). PMID 42970124.\n- **Mucus plugging across chronic lung disease** (*Lung*; 33 studies): prevalence 63% in asthma, 47% in COPD, 63% in CF; associated with exacerbations and mortality in COPD. PMID 42993210.\n- **Ambulatory oxygen in ILD** (*Ther Adv Respir Dis*; 9 studies, n=305): 6MWD +17 m and higher nadir SpO₂, but no QoL or dyspnoea benefit. PMID 43102987.\n- **Pulmonary rehabilitation components in COPD** (*Eur Respir Rev*, component NMA; 34 studies): aerobic lower-limb training +695 steps/day (high certainty); activity tracking +938 (low certainty). PMID 43051663.\n- **Steroid-sparing immunosuppressants in fibrotic HP** (*Chest*; 17 studies): FVC +1.1% and DLCO +3.7% predicted; no survival benefit shown (HR 1.39, 0.86–2.26). Low/very low certainty. PMID 43078267.\n- **CDT vs mechanical thrombectomy in intermediate/high-risk PE** (*Lung*; 18 observational studies, n=24,090): no difference in mortality (RR 0.88, 0.76–1.01) or major bleeding; CDT +1 ICU day. PMID 43007443.\n- **Bronchiectasis NMA** (*BMC Pulm Med*): azithromycin ranked highest for exacerbations; DPP-1 inhibitors close behind. PMID 43079386.\n- **Sepsis RCT landscape** (*Crit Care*; 62 RCTs): no domain with clear mortality benefit; corticosteroids RR 0.92 (0.84–1.00). PMID 43074020.\n\n## Diagnostics and imaging\n- **GOLD 2027 CT recommendations** — at initial evaluation and for frequent exacerbations, persistent symptoms, LVR work-up and screening.\n- **OSA scoring bias** (*AJRCCM*): desaturation-based hypopnoea detection captured fewer events in self-identified Black individuals across two cohorts — relevant to oximetry-based and home testing. PMID 42981082.\n- **Obesity and asthma biomarkers** (ORACLE2, *Lancet Respir Med*; n=6,513): 82% of people with obesity-related asthma still had some type 2 inflammation; BMI ≥40 carried higher attack risk (RR 1.57). PMID 43098163.\n- **Dupilumab lung function in COPD** (BOREAS/NOTUS post hoc, *AJRCCM*): pre-BD FEV₁ +83 mL, larger with higher eosinophils/FeNO. PMID 42968390.\n\n## New drugs, devices and safety alerts\n- **FDA — GLP-1 receptor agonists (early Nov 2026):** class-wide labelling for possible non-arteritic anterior ischaemic optic neuropathy (NAION). Ask about visual symptoms when prescribing incretins for OSA/obesity.\n- **Voceryq** received FDA accelerated approval on 3 Nov 2026 for adult recurrent respiratory papillomatosis — the first plasmid DNA-based immunotherapy for this indication.\n- **Molgramostim (inhaled GM-CSF, autoimmune PAP):** FDA did not act by the 22 Nov PDUFA date.\n- **Devices:** FDA cleared the Roche cobas eplex respiratory pathogen panel 3 (4 Nov).\n- **Pipeline:** ensifentrine ENHANCE-3 (exacerbations) and verducatib (DPP-1) AIRWARD (COPD) and AIRTIVITY (bronchiectasis) phase 3 trials are enrolling; axatilimab failed in IPF (MAXPIRe, phase 2). ARIKAYCE sNDA for MAC lung disease has a PDUFA date of 28 Jan 2027.\n\n## Topics to watch\n- **Incretins in sleep and airway disease:** retatrutide, orforglipron and tirzepatide (an observational asthma signal, AJRCCM; PMID 43059008) — RCTs needed.\n- **ARDS:** NEJM review (19 Nov) highlights personalised PEEP, steroids and subphenotypes. PMID 43050661.\n- **Phenotype-guided HFNO in immunocompromised ARF** (ICM secondary analysis; PMID 42970133).\n- **Lancet Commission on COPD update** (28 Nov): a life-course framework for lung health. PMID 43008767.\n- **Prehospital ECPR** for refractory OHCA in people ≤50 years (NEJM, non-randomised): survival 40% vs 20%. PMID 43001740.\n- **WHO Global TB Report 2026** (released mid-November).\n\n## Trends of the month\nThree trends stood out:\n1. **\"Less is more\" in critical care.** Repeated neutral trials of fluids, prehospital antibiotics and adjuncts (ulinastatin; bicarbonate for mortality) shift attention from new molecules to delivery systems — liberation bundles, tele-ICU, timely transfer.\n2. **Metabolic therapy enters sleep and airways medicine.** Incretin drugs now have phase 3 OSA data, and obesity-related asthma is being re-characterised as mostly type 2-positive. Safety signals (NAION) and cost will shape uptake.\n3. **De-escalation and less invasive procedures.** Needle aspiration instead of drains, stopping nebulised therapy in CF on modulators, and home-based rehabilitation all reflect a move to reduce treatment burden. Each comes with a measurable trade-off, so shared decisions matter.\n\nGOLD 2027 and the ERS IPF–lung cancer guideline are the two guideline changes to act on this month.\n\n## Sources\nPMIDs and DOIs were verified on PubMed. News and regulatory items are linked in the reference list. Conference and press items are labelled as such; no retractions were identified among the cited papers."
+  },
+  "ar": {
+    "concise": "## الملخص التنفيذي\nشهد نوفمبر 2026 صدور **GOLD 2027**، وسلسلة من **تجارب الإنتان المحايدة** كبيرة الحجم، وتقدماً واضحاً في **أدوية الإنكريتين لعلاج انقطاع النفس الانسدادي النومي (OSA)**.\n- **COPD:** يحدد GOLD 2027 (15 نوفمبر) موسّع **LAMA** علاجاً أولياً للمجموعة A، ويوسّع دور التصوير المقطعي.\n- **الإنتان:** جاءت نتائج FISSH (بمشاركة مراكز سعودية) وPITSTOP-Antibiotics/Fluids وADJUST (ulinastatin) محايدة بالنسبة للوفيات.\n- **النوم:** خفّض retatrutide (TRIUMPH-OSA، NEJM) وorforglipron (ATTAIN-OSA، JAMA) مؤشر AHI بدرجة كبيرة؛ وخفّض الجمع بين acetazolamide والأكسجين AHI إلى النصف تقريباً في تجربة آلية.\n- **الجنب:** في تجربة PRINCE-SSP قصّر الشفط بالإبرة مدة الإقامة مقارنة بأنبوب الصدر في الاسترواح الثانوي، مع زيادة التدخلات اللاحقة.\n\n## أهم التطورات المغيّرة للممارسة\n1. **GOLD 2027:** ابدأ بـ LAMA في المجموعة A، وفكّر في إجراء CT مرة واحدة على الأقل لمرضى COPD حيث يتوفر.\n2. **سوائل الصدمة الإنتانية (FISSH):** لا فرق في الوفيات بين Ringer's lactate والمحلول الملحي؛ كلاهما مقبول.\n3. **لا لـ ceftriaxone قبل المستشفى ولا للسوائل الليبرالية قبل المستشفى (PITSTOP).**\n4. **برامج الفطام من التنفس الاصطناعي فعّالة (TEACH):** ارتفع الالتزام بـ C-SAT/SBT إلى 90% بالإشراف عن بُعد.\n5. **الاسترواح الصدري الثانوي (PRINCE-SSP):** الشفط بالإبرة خيار أول معقول لدى مرضى مختارين.\n6. **التليف الكيسي على ETI (CF STORM):** إيقاف المذيبات المخاطية بالرذاذ لم يكن أدنى من حيث FEV₁ لكنه زاد النوبات.\n\n## الإرشادات الجديدة والمحدّثة\n| المجال السريري | السابق | الأحدث | ما الذي تغيّر | الأهمية السريرية |\n|---|---|---|---|---|\n| COPD | GOLD 2026 | GOLD 2027 | LAMA للمجموعة A؛ ست فئات لما قبل COPD؛ CT مرة للجميع | عالية |\n| IPF مع سرطان الرئة | لا توجد إرشادات ERS | ERS CPG (نوفمبر) | 11 توصية مشروطة؛ تجنّب العلاج الكيميائي الإشعاعي المتزامن | عالية (الفرق متعددة التخصصات) |\n| SARD-ILD | — | BSR 2026 | إرشادات بريطانية جديدة | متوسطة |\n| أمراض الرئة الدوائية | توصيات JRS سابقة | إرشادات JRS (نوفمبر) | أنماط CT (DAD مقابل غير DAD) توجّه العلاج بالستيرويد | متوسطة |\n| اضطراب العمل بالمناوبات | معايير AASM 2007 | AASM CPG (أواخر أكتوبر) | توصيات مشروطة: modafinil/armodafinil، الضوء الساطع، الكافيين، القيلولة | متوسطة |\n\n## أهم التجارب العشوائية\n- **FISSH:** الوفيات 33.6% مقابل 33.0%، RR 1.02.\n- **PITSTOP:** ceftriaxone RR 0.97؛ السوائل الليبرالية RR 0.98.\n- **TEACH:** أيام بلا تنفس اصطناعي OR 1.21.\n- **ADJUST:** الوفيات 23.6% مقابل 22.9% مع ulinastatin، وأحداث جانبية أكثر.\n- **CO-ROAM:** oliceridine غير أدنى من remifentanil مع اكتئاب تنفسي أقل.\n- **PRINCE-SSP:** الإقامة 4.7 مقابل 9.6 يوم؛ إعادة إدخال أكثر.\n- **CF STORM:** نسبة معدل النوبات 1.34 بعد الإيقاف.\n- **TRIUMPH-OSA** (NEJM، أكتوبر؛ افتتاحية نوفمبر): انخفاض AHI بنحو 24 حدثاً/ساعة مقارنة بالدواء الوهمي (9 mg، دون سكري).\n- **PARADIGM4TB** (NEJM، مرحلة 2): نظامان لمدة 16 أسبوعاً (BPMG وBDMT) ينتقلان للتقييم.\n- **EMPIRICAL** (Lancet): العلاج التجريبي للسل لم يخفّض وفيات الرضّع.\n\n## التحليلات التجميعية والمراجعات المنهجية\n- البيكربونات في حماض العناية المركزة: لا فائدة واضحة على البقيا؛ RR لبدء الغسيل الكلوي 0.74.\n- السدادات المخاطية: موجودة لدى 63% من مرضى الربو و47% من مرضى COPD، ومرتبطة بنتائج أسوأ في COPD.\n- الأكسجين المتنقل في ILD: تحسّن في 6MWD والتشبع دون تحسّن في جودة الحياة.\n- مكونات التأهيل الرئوي في COPD: التمارين الهوائية وتتبّع الخطوات يزيدان النشاط اليومي.\n\n## التشخيص والتصوير\n- قائمة CT في GOLD 2027؛ قد يقلّل التسجيل المعتمد على انخفاض التشبع من رصد أحداث OSA لدى الأفراد ذوي البشرة السوداء (AJRCCM).\n\n## الأدوية والأجهزة الجديدة وتنبيهات السلامة\n- **FDA (نوفمبر):** تحذير على مستوى فئة GLP-1 RA بشأن NAION — مهم مع دخول الإنكريتينات في علاج OSA.\n- **Voceryq:** موافقة معجّلة لورم الحليمات التنفسي المتكرر (3 نوفمبر).\n- **Molgramostim:** لم تتخذ FDA قراراً بحلول موعد PDUFA في 22 نوفمبر.\n\n## مواضيع للمتابعة\nالإنكريتينات في OSA؛ مثبطات DPP-1 (verducatib مرحلة 3)؛ TPIP في PH-ILD؛ طلب ARIKAYCE (موعد PDUFA في 28 يناير 2027)؛ HFNO الموجّه بالنمط الظاهري لدى مثبطي المناعة.\n\n## المصادر\nانظر قائمة المراجع؛ تم التحقق من PMID/DOI عبر PubMed.",
+    "extended": "## الملخص التنفيذي\nهيمنت على نوفمبر 2026 (1–30 نوفمبر) ثلاثة محاور:\n- **إرشادات أمراض المجاري الهوائية:** صدر **GOLD 2027** (الإصدار 1.0، 15 نوفمبر). التغيير الدوائي الوحيد هو اعتماد **LAMA** علاجاً أولياً للمجموعة A، مع توحيد مصطلحات ما قبل COPD وتوسيع استخدام CT.\n- **العناية المركزة:** مجموعة من **تجارب الإنتان المحايدة** ذات القوة الإحصائية الكافية: FISSH (السوائل، بمشاركة السعودية)، وPITSTOP-Antibiotics وPITSTOP-Fluids (قبل المستشفى)، وADJUST (ulinastatin). وأظهرت TEACH أن **التطبيق المنهجي**، لا دواءً جديداً، هو ما يحسّن الفطام من التنفس الاصطناعي.\n- **طب النوم:** تقدّم العلاج القائم على الإنكريتين لـ OSA عبر **retatrutide** (TRIUMPH-1/2-OSA، NEJM؛ نُشرت في 21 أكتوبر والافتتاحية في 5 نوفمبر) و**orforglipron** (ATTAIN-OSA، JAMA، 9 نوفمبر). وفي الوقت نفسه طلبت FDA تحذيراً على مستوى الفئة من **NAION** لمنبهات مستقبلات GLP-1.\n\nكما تغيّرت ممارسات الجنب والتليف الكيسي: تدعم **PRINCE-SSP** الشفط بالإبرة في الاسترواح الثانوي، وتوضّح **CF STORM** مقايضة إيقاف المذيبات المخاطية بالرذاذ لدى المرضى على ETI.\n\n## أهم التطورات المغيّرة للممارسة\n1. **GOLD 2027 — LAMA أولاً للمجموعة A.** طبّقه في العيادة الآن. فكّر في CT للصدر مرة واحدة على الأقل في COPD حيث يتوفر (السدادات المخاطية، النفاخ، تكلّس الشرايين التاجية، توسّع الشريان الرئوي، كثافة العظام).\n2. **نوع السوائل في الصدمة الإنتانية لا يؤثر في الوفيات (FISSH).** تبقى المحاليل المتوازنة خياراً معقولاً، والمحلول الملحي مقبول؛ ويمكن أن تحسم التكلفة والتوفر الاختيار.\n3. **تجنّب المضادات الحيوية الروتينية والسوائل الليبرالية قبل المستشفى (PITSTOP).** الأولوية للتعرّف المبكر والنقل السريع.\n4. **اجعل C-SAT/SBT منهجياً (TEACH).** رفع إشراف التمريض واختصاصيي التنفس عن بُعد الالتزامَ من 44% إلى 90% وحسّن الأيام بلا تنفس اصطناعي بشكل متواضع.\n5. **الشفط بالإبرة في الاسترواح الصدري العفوي الثانوي (PRINCE-SSP).** خفّض مدة الإقامة الأولى إلى النصف تقريباً، لكنه زاد التدخلات اللاحقة وإعادة الإدخال؛ مناسب لمرضى مختارين مستقرين مع متابعة دقيقة.\n6. **إيقاف المذيبات المخاطية بالرذاذ في التليف الكيسي على elexacaftor-tezacaftor-ivacaftor (CF STORM).** لم يكن FEV₁ أدنى، لكن النوبات زادت بنحو الثلث؛ قرار مشترك مع المريض.\n7. **oliceridine بديلاً لـ remifentanil (CO-ROAM).** تسكين غير أدنى مع اكتئاب تنفسي أقل؛ التوفر محدود.\n\n## الإرشادات الجديدة والمحدّثة\n| المجال السريري | السابق | الأحدث | ما الذي تغيّر | الأهمية السريرية |\n|---|---|---|---|---|\n| COPD — العلاج الأولي للمجموعة A | GOLD 2026: أي موسّع قصبي | GOLD 2027 v1.0 (15 نوفمبر 2026) | تحديد **LAMA** | عالية |\n| COPD — التعريفات | ما قبل COPD قائم على PRISm | GOLD 2027 | ست فئات لما قبل COPD؛ \"COPD لدى الشباب\" = العمر أقل من 50؛ \"COPD المبكر\" ليس للاستخدام السريري | متوسطة |\n| COPD — التصوير | CT لدواعٍ محددة | GOLD 2027 | التفكير في CT مرة واحدة على الأقل لكل المرضى حيث يتوفر | متوسطة إلى عالية (حسب الموارد) |\n| COPD — الرعاية القلبية الوعائية | عبارات عامة | GOLD 2027 | NT-proBNP لقصور القلب؛ حاصرات بيتا الانتقائية للقلب؛ مثبطات SGLT2 في قصور القلب | متوسطة |\n| IPF مع سرطان الرئة | لا توجد إرشادات ERS مخصصة | ERS CPG (Eur Respir J، 12 نوفمبر 2026) | 11 توصية مشروطة؛ الجراحة للمرضى المؤهلين في المراحل المبكرة؛ توصية **ضد** العلاج الكيميائي الإشعاعي المتزامن في المرض المتقدم موضعياً | عالية لفرق ILD والأورام |\n| SARD-ILD | — | إرشادات BSR 2026 (Rheumatology، نوفمبر) | إرشادات بريطانية جديدة لتشخيص وعلاج SARD-ILD (لم يُراجَع النص الكامل هنا) | متوسطة |\n| أمراض الرئة الدوائية | توصيات JRS سابقة | إرشادات JRS (Respir Investig، 19 نوفمبر) | التركيز على نمط CT (DAD مقابل غير DAD)، وKL-6/SP-A/SP-D، والإيقاف الفوري، والستيرويد حسب الشدة | متوسطة (الأورام، التهاب الرئة بمثبطات نقاط التفتيش) |\n| اضطراب العمل بالمناوبات | معايير AASM 2007 | AASM CPG (J Clin Sleep Med، 24 أكتوبر) | توصيات مشروطة لـ modafinil/armodafinil قبل المناوبة الليلية، والضوء الساطع، والكافيين، والتدوير باتجاه عقارب الساعة، والقيلولة | متوسطة |\n| ارتفاع ضغط الشريان الرئوي لدى الأطفال | بيان EPPVDN سابق | إجماع EPPVDN 2026 (JHLT، نوفمبر) | إجماع علاجي محدّث للرضّع والأطفال والشباب | متوسطة (عيادات الانتقال) |\n| توسّع القصبات (للسياق، أكتوبر) | لا توجد إرشادات CHEST | أول CHEST CPG (Chest، أكتوبر 2026) | 13 توصية: الماكروليدات أو المضادات الحيوية المستنشقة أو **brensocatib** لمن لديهم نوبتان أو أكثر سنوياً؛ لا موقف من استئصال Pseudomonas؛ ضد rhDNase | عالية |\n\n## أهم التجارب العشوائية\n\n**FISSH — Ringer's lactate مقابل المحلول الملحي 0.9% في الصدمة الإنتانية** — *Lancet Respir Med*، نوفمبر 2026\n- **التصميم:** تجربة معمّاة متعددة المراكز في 30 مستشفى في كندا و**السعودية**؛ 1,103 مريضاً.\n- **النتيجة:** الوفيات خلال 30 يوماً 33.6% مقابل 33.0%؛ RR 1.02 (0.86–1.21).\n- **القيود:** فترة تجنيد طويلة (2018–2026)؛ قوة محدودة لرصد الفروق الصغيرة.\n- *هل تغيّر الممارسة؟* تؤكد التكافؤ. PMID 43078115.\n\n**PITSTOP-Antibiotics وPITSTOP-Fluids** — *JAMA*، 24 نوفمبر 2026\n- **التصميم:** تجربة عاملية 2×2 في خدمات الإسعاف في أونتاريو.\n- **المضادات الحيوية:** ceftriaxone 1 g عضلياً مقابل الدواء الوهمي (2,048 مريضاً)؛ الوفيات 18.0% مقابل 18.4%، RR 0.97 (0.81–1.17).\n- **السوائل:** حتى 2 لتر من المحلول الملحي مقابل الرعاية المعتادة (1,646 مريضاً)؛ 18.0% مقابل 18.3%، RR 0.98 (0.80–1.20).\n- **القيود:** منطقة واحدة؛ أُعطيت المضادات في الطوارئ خلال نحو 4 ساعات.\n- *هل تغيّر الممارسة؟* نعم — ضد ceftriaxone الروتيني والسوائل الليبرالية قبل المستشفى. PMID 43076168 و43076208.\n\n**TEACH — دعم C-SAT/SBT عن بُعد** — *JAMA*، نوفمبر 2026\n- **التصميم:** تجربة عشوائية عنقودية في 12 مستشفى؛ 10,982 مريضاً على التنفس الاصطناعي.\n- **النتيجة:** الالتزام 90.3% مقابل 77.6% (OR 2.87)؛ الأيام بلا تنفس اصطناعي OR 1.21 (1.01–1.45)، بزيادة 1.02 يوم.\n- *هل تغيّر الممارسة؟* تدعم بروتوكولات الفطام المنظمة. PMID 43082011.\n\n**ADJUST — ulinastatin في الإنتان** — *Chest*، 6 نوفمبر 2026\n- **النتيجة:** الوفيات خلال 28 يوماً 23.6% مقابل 22.9%؛ HR 1.03 (0.66–1.61). الأحداث الجانبية 56.8% مقابل 42.7%.\n- *هل تغيّر الممارسة؟* لا يُدعم الاستخدام الروتيني. PMID 42994751.\n\n**CO-ROAM — oliceridine مقابل remifentanil لدى البالغين على التنفس الاصطناعي** — *Intensive Care Med*، 10 نوفمبر 2026\n- **النتيجة:** الوقت ضمن هدف التسكين 96.0% مقابل 92.3% (غير أدنى)؛ الاكتئاب التنفسي 0% مقابل 4.6%؛ وبعد نزع الأنبوب 0% مقابل 7.9%. لا فرق في مدة التنفس الاصطناعي أو الوفيات.\n- *هل تغيّر الممارسة؟* ربما، حيث يتوفر الدواء. PMID 43007421.\n\n**PRINCE-SSP — الشفط بالإبرة مقابل أنبوب الصدر في الاسترواح العفوي الثانوي** — *Eur Respir J*، 23 نوفمبر 2026\n- **التصميم:** تجربة عدم أدنوية عملية في 20 مستشفى بريطانياً؛ 71 مريضاً (متوسط العمر 66).\n- **النتيجة:** الإقامة الأولى 4.7 مقابل 9.6 يوم (الفرق −4.8 يوم، 95% CI −8.4 إلى −1.2) — غير أدنى ومتفوق. تدخلات جنبية لاحقة أكثر (+0.74) وإعادة إدخال أكثر (OR 6.06). المضاعفات متشابهة.\n- **القيود:** حجم صغير؛ غير معمّاة.\n- *هل تغيّر الممارسة؟* تجعل الشفط بالإبرة خطوة أولى معقولة لدى مرضى مختارين. PMID 42692793.\n\n**CF STORM — إيقاف أو استمرار المذيبات المخاطية بالرذاذ على ETI** — *Lancet Respir Med*، 26 نوفمبر 2026\n- **النتيجة:** فرق تغيّر ppFEV₁ بمقدار +0.97 نقطة (−0.51 إلى 2.45) — غير أدنى. النوبات 0.90 مقابل 0.67 لكل شخص-سنة (IRR 1.34)؛ دون فرق معنوي في النوبات المعالجة وريدياً.\n- *هل تغيّر الممارسة؟* تسمح بتخفيف العلاج بقرار مستنير. PMID 43098161.\n\n**التأهيل الرئوي المنزلي المبكر بعد دخول المستشفى بسبب COPD** — *Eur Respir J*، 19 نوفمبر 2026\n- **النتيجة:** الدخول غير المخطط خلال 12 شهراً 60.3% مقابل 64.1% (RR 0.94؛ 0.73–1.21). تحسّن القلق؛ نسبة الإكمال 74%.\n- *هل تغيّر الممارسة؟* ممكن التطبيق لكنه لم يخفّض إعادة الإدخال. PMID 43057871.\n\n**إدارة APAP عن بُعد في OSA** — *AJRCCM*، 14 نوفمبر 2026\n- **النتيجة:** فرق ضغط الدم المتوسط على 24 ساعة −0.59 mmHg (−2.42 إلى 1.25)، غير أدنى من الرعاية الحضورية.\n- *هل تغيّر الممارسة؟* تدعم مسارات الطب عن بُعد لـ OSA. PMID 43035945.\n\n**acetazolamide مع الأكسجين في OSA (تجربة آلية)** — *Chest*، 21 نوفمبر 2026\n- **النتيجة:** خفّض الجمع loop gain بمقدار 0.26 وAHI بنحو 55%، لكنه لم يتفوق على acetazolamide وحده في AHI.\n- *هل تغيّر الممارسة؟* ليس بعد؛ خيار موجّه للمرضى ذوي loop gain المرتفع. PMID 43067377.\n\n**TRIUMPH-1-OSA وTRIUMPH-2-OSA — retatrutide** — *NEJM*، نُشرت في 21 أكتوبر (افتتاحية 5 نوفمبر)\n- **النتيجة عند 80 أسبوعاً (مقارنة بالدواء الوهمي):** دون سكري −24.4 حدثاً/ساعة (9 mg) و−21.9 (12 mg)؛ مع سكري النوع 2 −14.4 و−15.1. فقدان الوزن 12% إلى 22%. أحداث جانبية هضمية غالباً.\n- *هل تغيّر الممارسة؟* غير معتمد لـ OSA بعد. PMID 42904878 و42981573.\n\n**ATTAIN-OSA — orforglipron (GLP-1 RA فموي)** — *JAMA*، 9 نوفمبر 2026\n- **النتيجة:** انخفض AHI بنحو 17–18 حدثاً/ساعة مقابل 4.5–5.3 مع الدواء الوهمي عند 52 أسبوعاً. PMID 43002161.\n\n**PARADIGM4TB — أنظمة جديدة للسل لمدة 16 أسبوعاً (مرحلة 2)** — *NEJM*، 19 نوفمبر 2026\n- **النتيجة:** اختيار BPMG (قائم على ganfeborole) وBDMT (قائم على BTZ-043) لمزيد من التقييم؛ احتمال التفوق 0.83 و0.99.\n- *هل تغيّر الممارسة؟* لا؛ إشارة واعدة. PMID 43056221.\n\n**EMPIRICAL — العلاج التجريبي للسل لدى الرضّع المصابين بـ HIV والتهاب رئوي شديد** — *Lancet*، 14 نوفمبر 2026\n- **النتيجة:** الوفيات خلال 12 شهراً 48% مقابل 43%؛ HR المعدّل 1.12 (0.87–1.43). بدأ 46% من مجموعة المقارنة علاج السل لاحقاً.\n- *هل تغيّر الممارسة؟* تدعم النهج الموجّه بدل التجريبي. PMID 43020097.\n\n## التحليلات التجميعية والمراجعات المنهجية\n- **بيكربونات الصوديوم للحماض الاستقلابي في العناية المركزة** (تحليل بايزي؛ 4 تجارب، 1,544 مريضاً): الوفيات RR 0.94 (0.73–1.22)؛ بدء الغسيل الكلوي RR 0.74 (0.59–0.98). PMID 42970124.\n- **السدادات المخاطية في أمراض الرئة المزمنة** (33 دراسة): الانتشار 63% في الربو و47% في COPD و63% في التليف الكيسي؛ مرتبطة بالنوبات والوفيات في COPD. PMID 42993210.\n- **الأكسجين المتنقل في ILD** (9 دراسات، 305 مرضى): 6MWD +17 متراً وتشبع أدنى أعلى، دون فائدة في جودة الحياة أو ضيق النفس. PMID 43102987.\n- **مكونات التأهيل الرئوي في COPD** (تحليل شبكي للمكونات؛ 34 دراسة): التمارين الهوائية للأطراف السفلية +695 خطوة/يوم (يقين عالٍ)؛ تتبّع النشاط +938 (يقين منخفض). PMID 43051663.\n- **مثبطات المناعة الموفّرة للستيرويد في HP الليفي** (17 دراسة): FVC +1.1% وDLCO +3.7% من المتوقع؛ دون فائدة مثبتة على البقيا (HR 1.39؛ 0.86–2.26). يقين منخفض. PMID 43078267.\n- **CDT مقابل الاستئصال الميكانيكي للخثرة في PE متوسط/عالي الخطورة** (18 دراسة رصدية، 24,090 مريضاً): لا فرق في الوفيات (RR 0.88؛ 0.76–1.01) أو النزف الكبير؛ يوم إضافي في العناية مع CDT. PMID 43007443.\n- **تحليل شبكي لتوسّع القصبات:** azithromycin الأعلى ترتيباً لخفض النوبات تليه مثبطات DPP-1. PMID 43079386.\n- **مشهد تجارب الإنتان** (62 تجربة): لا مجال بفائدة واضحة على الوفيات؛ الكورتيكوستيرويدات RR 0.92 (0.84–1.00). PMID 43074020.\n\n## التشخيص والتصوير\n- **توصيات CT في GOLD 2027** عند التقييم الأولي ولحالات النوبات المتكررة والأعراض المستمرة وتقييم تقليص حجم الرئة والفحص.\n- **تحيّز تسجيل OSA** (*AJRCCM*): رصد نقص التهوية المعتمد على انخفاض التشبع التقط أحداثاً أقل لدى الأفراد ذوي البشرة السوداء — مهم لفحوص قياس التأكسج والفحص المنزلي. PMID 42981082.\n- **السمنة ومؤشرات الربو** (ORACLE2، 6,513 مريضاً): 82% من مرضى الربو المرتبط بالسمنة لديهم درجة من التهاب النوع 2؛ BMI ≥40 مرتبط بخطر نوبات أعلى (RR 1.57). PMID 43098163.\n- **dupilumab ووظائف الرئة في COPD** (تحليل لاحق لـ BOREAS/NOTUS): FEV₁ قبل الموسّع +83 مل، أكبر مع ارتفاع الحمضات وFeNO. PMID 42968390.\n\n## الأدوية والأجهزة الجديدة وتنبيهات السلامة\n- **FDA — منبهات مستقبلات GLP-1 (أوائل نوفمبر 2026):** تحذير على مستوى الفئة من اعتلال العصب البصري الإقفاري الأمامي غير الالتهابي (NAION). اسأل عن الأعراض البصرية عند وصف الإنكريتينات لـ OSA أو السمنة.\n- **Voceryq:** موافقة FDA المعجّلة في 3 نوفمبر 2026 لورم الحليمات التنفسي المتكرر لدى البالغين — أول علاج مناعي قائم على DNA البلازميدي لهذا الاستطباب.\n- **Molgramostim (GM-CSF المستنشق لـ PAP المناعي الذاتي):** لم تتخذ FDA قراراً بحلول موعد PDUFA في 22 نوفمبر.\n- **الأجهزة:** صرّحت FDA بلوحة Roche cobas eplex للعوامل الممرضة التنفسية 3 (4 نوفمبر).\n- **قيد التطوير:** تجارب المرحلة 3 لـ ensifentrine (ENHANCE-3) وverducatib (AIRWARD في COPD وAIRTIVITY في توسّع القصبات) قيد التجنيد؛ فشل axatilimab في IPF (MAXPIRe، مرحلة 2). موعد PDUFA لطلب ARIKAYCE في مرض MAC الرئوي هو 28 يناير 2027.\n\n## مواضيع للمتابعة\n- **الإنكريتينات في أمراض النوم والمجاري الهوائية:** retatrutide وorforglipron وtirzepatide (إشارة رصدية في الربو، PMID 43059008) — نحتاج إلى تجارب عشوائية.\n- **ARDS:** مراجعة NEJM (19 نوفمبر) تبرز PEEP المخصص والستيرويدات والأنماط الفرعية. PMID 43050661.\n- **HFNO الموجّه بالنمط الظاهري لدى مثبطي المناعة** (PMID 42970133).\n- **تحديث Lancet Commission حول COPD** (28 نوفمبر): إطار صحة الرئة عبر مراحل الحياة. PMID 43008767.\n- **ECPR قبل المستشفى** في توقف القلب المعنّد خارج المستشفى لمن هم ≤50 عاماً (NEJM، غير عشوائية): البقيا 40% مقابل 20%. PMID 43001740.\n- **تقرير WHO العالمي للسل 2026** (صدر منتصف نوفمبر).\n\n## اتجاهات الشهر\nبرزت ثلاثة اتجاهات:\n1. **\"الأقل أفضل\" في العناية المركزة.** تكرار التجارب المحايدة للسوائل والمضادات الحيوية قبل المستشفى والعلاجات المساعدة (ulinastatin، والبيكربونات بالنسبة للوفيات) ينقل الاهتمام من الجزيئات الجديدة إلى أنظمة تقديم الرعاية: حزم الفطام، والعناية المركزة عن بُعد، والنقل في الوقت المناسب.\n2. **العلاج الاستقلابي يدخل طب النوم والمجاري الهوائية.** أصبح لأدوية الإنكريتين بيانات مرحلة 3 في OSA، ويُعاد توصيف الربو المرتبط بالسمنة على أنه إيجابي للنوع 2 في معظمه. ستحدد إشارات السلامة (NAION) والتكلفة مدى الانتشار.\n3. **تخفيف العلاج والإجراءات الأقل تدخلاً.** الشفط بالإبرة بدل الأنبوب، وإيقاف الرذاذ في التليف الكيسي مع المعدّلات، والتأهيل المنزلي — كلها تعكس توجهاً لتقليل عبء العلاج، ولكل منها مقايضة قابلة للقياس، لذا فالقرار المشترك مهم.\n\nGOLD 2027 وإرشادات ERS لـ IPF مع سرطان الرئة هما التغييران الإرشاديان الواجب تطبيقهما هذا الشهر.\n\n## المصادر\nتم التحقق من أرقام PMID وDOI عبر PubMed. الأخبار والبنود التنظيمية مرتبطة في قائمة المراجع. لم تُرصد سحوبات بين الأوراق المذكورة."
+  },
+  "refs": [
+    {
+      "label": "GOLD 2027 Report (v1.0, 15 Nov 2026)",
+      "url": "https://goldcopd.org/wp-content/uploads/2026/11/GOLD-Report-2027-FINAL-v1.0-15Nov2026_Reduced_WMV.pdf"
+    },
+    {
+      "label": "ERS guideline: IPF and lung cancer. Eur Respir J 2026",
+      "pmid": "43057869",
+      "doi": "10.1183/13993003.01271-2026",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43057869/"
+    },
+    {
+      "label": "BSR 2026 guideline: SARD-ILD. Rheumatology 2026",
+      "pmid": "43039021",
+      "doi": "10.1093/rheumatology/keag550",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43039021/"
+    },
+    {
+      "label": "JRS guideline: drug-induced lung disease. Respir Investig 2026",
+      "pmid": "43057095",
+      "doi": "10.1016/j.resinv.2026.101542",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43057095/"
+    },
+    {
+      "label": "AASM CPG: shift work disorder. J Clin Sleep Med 2026",
+      "pmid": "42925456",
+      "doi": "10.1007/s44470-026-00084-w",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42925456/"
+    },
+    {
+      "label": "EPPVDN 2026 consensus: paediatric PH treatment. J Heart Lung Transplant 2026",
+      "pmid": "43018529",
+      "doi": "10.1016/j.healun.2026.01.013",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43018529/"
+    },
+    {
+      "label": "FISSH — Ringer's lactate vs saline in septic shock. Lancet Respir Med 2026",
+      "pmid": "43078115",
+      "doi": "10.1016/S2213-2600(26)00347-4",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43078115/"
+    },
+    {
+      "label": "PITSTOP-Antibiotics. JAMA 2026",
+      "pmid": "43076168",
+      "doi": "10.1001/jama.2026.25627",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43076168/"
+    },
+    {
+      "label": "PITSTOP-Fluids. JAMA 2026",
+      "pmid": "43076208",
+      "doi": "10.1001/jama.2026.25614",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43076208/"
+    },
+    {
+      "label": "TEACH — telehealth C-SAT/SBT. JAMA 2026",
+      "pmid": "43082011",
+      "doi": "10.1001/jama.2026.25197",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43082011/"
+    },
+    {
+      "label": "ADJUST — ulinastatin in sepsis. Chest 2026",
+      "pmid": "42994751",
+      "doi": "10.1016/j.chest.2026.10.033",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42994751/"
+    },
+    {
+      "label": "CO-ROAM — oliceridine vs remifentanil. Intensive Care Med 2026",
+      "pmid": "43007421",
+      "doi": "10.1007/s00134-026-08643-8",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43007421/"
+    },
+    {
+      "label": "PRINCE-SSP — needle aspiration vs chest drain. Eur Respir J 2026",
+      "pmid": "42692793",
+      "doi": "10.1183/13993003.00344-2026",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42692793/"
+    },
+    {
+      "label": "CF STORM — stopping nebulised mucoactives on ETI. Lancet Respir Med 2026",
+      "pmid": "43098161",
+      "doi": "10.1016/S2213-2600(26)00328-0",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43098161/"
+    },
+    {
+      "label": "Early home pulmonary rehabilitation after COPD admission. Eur Respir J 2026",
+      "pmid": "43057871",
+      "doi": "10.1183/13993003.00985-2026",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43057871/"
+    },
+    {
+      "label": "Telemedicine APAP management and BP in OSA. AJRCCM 2026",
+      "pmid": "43035945",
+      "doi": "10.1093/ajrccm/aamag627",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43035945/"
+    },
+    {
+      "label": "Acetazolamide + oxygen in OSA. Chest 2026",
+      "pmid": "43067377",
+      "doi": "10.1016/j.chest.2026.11.015",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43067377/"
+    },
+    {
+      "label": "TRIUMPH-1/2-OSA — retatrutide. N Engl J Med 2026 (21 Oct)",
+      "pmid": "42904878",
+      "doi": "10.1056/NEJMoa2611477",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42904878/"
+    },
+    {
+      "label": "Editorial: a triple incretin agonist for obesity, osteoarthritis and sleep apnea. N Engl J Med 2026",
+      "pmid": "42981573",
+      "doi": "10.1056/NEJMe2613108",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42981573/"
+    },
+    {
+      "label": "ATTAIN-OSA — orforglipron. JAMA 2026",
+      "pmid": "43002161",
+      "doi": "10.1001/jama.2026.24080",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43002161/"
+    },
+    {
+      "label": "PARADIGM4TB — multiple TB regimens (phase 2). N Engl J Med 2026",
+      "pmid": "43056221",
+      "doi": "10.1056/NEJMoa2611913",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43056221/"
+    },
+    {
+      "label": "EMPIRICAL — empirical TB treatment in infants with HIV. Lancet 2026",
+      "pmid": "43020097",
+      "doi": "10.1016/S0140-6736(26)01418-2",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43020097/"
+    },
+    {
+      "label": "Sodium bicarbonate in ICU metabolic acidosis — Bayesian MA. Intensive Care Med 2026",
+      "pmid": "42970124",
+      "doi": "10.1007/s00134-026-08602-3",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42970124/"
+    },
+    {
+      "label": "Mucus plugging across chronic respiratory diseases — SR/MA. Lung 2026",
+      "pmid": "42993210",
+      "doi": "10.1007/s00408-026-00958-z",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42993210/"
+    },
+    {
+      "label": "Ambulatory oxygen in ILD — SR/MA. Ther Adv Respir Dis 2026",
+      "pmid": "43102987",
+      "doi": "10.1177/17534666261510714",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43102987/"
+    },
+    {
+      "label": "Pulmonary rehabilitation components in COPD — cNMA. Eur Respir Rev 2026",
+      "pmid": "43051663",
+      "doi": "10.1183/16000617.0088-2026",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43051663/"
+    },
+    {
+      "label": "Steroid-sparing immunosuppressants in fibrotic HP — SR/MA. Chest 2026",
+      "pmid": "43078267",
+      "doi": "10.1016/j.chest.2026.11.026",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43078267/"
+    },
+    {
+      "label": "CDT vs mechanical thrombectomy in PE — MA. Lung 2026",
+      "pmid": "43007443",
+      "doi": "10.1007/s00408-026-00950-7",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43007443/"
+    },
+    {
+      "label": "Bronchiectasis NMA: DPP-1 inhibitors, macrolides, inhaled antibiotics. BMC Pulm Med 2026",
+      "pmid": "43079386",
+      "doi": "10.1186/s12890-026-04766-2",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43079386/"
+    },
+    {
+      "label": "Sepsis RCT landscape meta-analysis. Crit Care 2026",
+      "pmid": "43074020",
+      "doi": "10.1186/s13054-026-06393-z",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43074020/"
+    },
+    {
+      "label": "Desaturation-based OSA event detection in Black individuals. AJRCCM 2026",
+      "pmid": "42981082",
+      "doi": "10.1093/ajrccm/aamag573",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42981082/"
+    },
+    {
+      "label": "ORACLE2 — BMI, type 2 biomarkers and asthma attacks. Lancet Respir Med 2026",
+      "pmid": "43098163",
+      "doi": "10.1016/S2213-2600(26)00290-0",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43098163/"
+    },
+    {
+      "label": "Dupilumab and lung function in COPD (BOREAS/NOTUS post hoc). AJRCCM 2026",
+      "pmid": "42968390",
+      "doi": "10.1093/ajrccm/aamag572",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42968390/"
+    },
+    {
+      "label": "HFNO individualized treatment effects in immunocompromised ARF. Intensive Care Med 2026",
+      "pmid": "42970133",
+      "doi": "10.1007/s00134-026-08635-8",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42970133/"
+    },
+    {
+      "label": "Review: Acute respiratory distress syndrome. N Engl J Med 2026",
+      "pmid": "43050661",
+      "doi": "10.1056/NEJMra2601172",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43050661/"
+    },
+    {
+      "label": "Lancet Commission on COPD — update. Lancet 2026",
+      "pmid": "43008767",
+      "doi": "10.1016/S0140-6736(26)01947-1",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43008767/"
+    },
+    {
+      "label": "Prehospital ECPR in refractory OHCA (non-randomised). N Engl J Med 2026",
+      "pmid": "43001740",
+      "doi": "10.1056/NEJMoa2602919",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43001740/"
+    },
+    {
+      "label": "GLP-1 agonists or tezepelumab for obesity-associated asthma (cohort). AJRCCM 2026",
+      "pmid": "43059008",
+      "doi": "10.1093/ajrccm/aamag613",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43059008/"
+    },
+    {
+      "label": "FDA requires class-wide GLP-1 RA labelling for NAION (BioSpace)",
+      "url": "https://www.biospace.com/fda/fda-orders-class-wide-glp-1-label-update-to-include-potential-risk-for-rare-eye-disease"
+    },
+    {
+      "label": "FDA approvals and clearances, Nov 2026 (Respiratory Therapy)",
+      "url": "https://respiratory-therapy.com/products-treatment/industry-regulatory-news/fda-approvals/"
+    },
+    {
+      "label": "PharmExec — FDA misses PDUFA date for molgramostim",
+      "url": "https://www.pharmexec.com/view/fda-misses-deadline-savara-rare-lung-disease-drug-leaving-approval-timeline-open"
+    },
+    {
+      "label": "New CHEST bronchiectasis guideline (AJMC, Oct 2026)",
+      "url": "https://www.ajmc.com/view/new-chest-guidelines-offer-a-road-map-for-bronchiectasis"
+    },
+    {
+      "label": "Respiratory therapeutics roundup, Nov 2026 (LQ Ventures)",
+      "url": "https://www.lqventures.com/respiratory-therapeutics-strategic-roundup-nov-2026/amp/"
+    },
+    {
+      "label": "Insmed Q3 2026 results (SEC 8-K)",
+      "url": "https://www.sec.gov/Archives/edgar/data/0001104506/000114036126041097/ef20084500_ex99-1.htm"
+    },
+    {
+      "label": "WHO Global TB Report 2026 (Health Policy Watch)",
+      "url": "https://healthpolicy-watch.news/global-tuberculosis-burden-declining-but-five-years-behind-schedule/"
+    }
+  ]
+}
