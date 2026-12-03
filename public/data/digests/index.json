@@ -1,6 +1,18 @@
 {
   "digests": [
     {
+      "id": "2026-12-03-daily-digest",
+      "date": "2026-12-03",
+      "taskId": "daily-digest",
+      "file": "2026-12-03-daily-digest.json",
+      "title": {
+        "en": "Robotic bronchoscopy rivals CT-guided biopsy; new UK standards for hypoglossal nerve stimulation",
+        "ar": "تنظير القصبات الروبوتي يضاهي الخزعة الموجهة بالأشعة المقطعية، ومعايير بريطانية جديدة لتحفيز العصب تحت اللساني"
+      },
+      "starCount": 3,
+      "itemCount": 16
+    },
+    {
       "id": "2026-11-25-daily-digest",
       "date": "2026-11-25",
       "taskId": "daily-digest",

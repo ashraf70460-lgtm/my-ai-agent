@@ -1,0 +1,278 @@
+{
+  "id": "2026-12-03-daily-digest",
+  "date": "2026-12-03",
+  "taskId": "daily-digest",
+  "generatedAt": "2026-12-03T03:41:32Z",
+  "title": {
+    "en": "Robotic bronchoscopy rivals CT-guided biopsy; new UK standards for hypoglossal nerve stimulation",
+    "ar": "تنظير القصبات الروبوتي يضاهي الخزعة الموجهة بالأشعة المقطعية، ومعايير بريطانية جديدة لتحفيز العصب تحت اللساني"
+  },
+  "topPick": {
+    "en": "Meta-analysis (5,502 patients): robotic bronchoscopy diagnostic yield 87% vs 84% for CT-guided biopsy, with pneumothorax ~3.5% vs ~26% — strong support for a bronchoscopy-first approach to peripheral nodules where the platform is available.",
+    "ar": "تحليل تجميعي (5502 مريض): المردود التشخيصي لتنظير القصبات الروبوتي 87% مقابل 84% للخزعة الموجهة بالأشعة المقطعية، مع استرواح صدر نحو 3.5% مقابل نحو 26%، ما يدعم بقوة البدء بالتنظير للعقيدات الطرفية حيث تتوفر المنصة."
+  },
+  "sections": [
+    {
+      "category": "guidelines",
+      "sourceId": "uk-hns",
+      "source": "UK expert consensus (J Laryngol Otol)",
+      "items": [
+        {
+          "star": true,
+          "headline": {
+            "en": "UK consensus on standards of care for hypoglossal nerve stimulation in OSA",
+            "ar": "إجماع بريطاني على معايير الرعاية لتحفيز العصب تحت اللساني في انقطاع النفس الانسدادي النومي"
+          },
+          "summary": {
+            "en": "Expert consensus statement (published 30 Nov 2026) setting NHS standards for patient selection, service set-up and follow-up for hypoglossal nerve stimulation in OSA patients who cannot use CPAP. Useful reference for centres building an HNS pathway. PMID 43107791.",
+            "ar": "بيان إجماع للخبراء (نُشر في 30 نوفمبر 2026) يحدد معايير هيئة NHS لاختيار المرضى وتنظيم الخدمة والمتابعة عند استخدام تحفيز العصب تحت اللساني لمرضى OSA غير القادرين على استخدام CPAP. مرجع مفيد للمراكز التي تُنشئ مسارًا لهذه التقنية. PMID 43107791."
+          },
+          "url": "https://doi.org/10.1017/S0022215126106239"
+        }
+      ]
+    },
+    {
+      "category": "guidelines",
+      "sourceId": "taiwan-cpa",
+      "source": "Taiwan consensus (J Formos Med Assoc)",
+      "items": [
+        {
+          "star": true,
+          "headline": {
+            "en": "Taiwan consensus on treatment and follow-up of chronic pulmonary aspergillosis",
+            "ar": "إجماع تايواني حول علاج داء الرشاشيات الرئوي المزمن ومتابعته"
+          },
+          "summary": {
+            "en": "Multidisciplinary statement (27 Nov 2026): oral triazoles remain first line; surgery for localised disease or recurrent haemoptysis; emphasis on therapeutic drug monitoring, structured radiological/serological follow-up and post-treatment surveillance for relapse. PMID 43103880.",
+            "ar": "بيان متعدد التخصصات (27 نوفمبر 2026): تبقى مضادات الفطريات من فئة triazole الفموية خط العلاج الأول؛ والجراحة للمرض الموضعي أو نفث الدم المتكرر؛ مع التأكيد على مراقبة تركيز الدواء والمتابعة الشعاعية والمصلية المنتظمة ومراقبة الانتكاس بعد العلاج. PMID 43103880."
+          },
+          "url": "https://doi.org/10.1016/j.jfma.2026.11.027"
+        }
+      ]
+    },
+    {
+      "category": "guidelines",
+      "sourceId": "tai-geriatric-tb",
+      "source": "Tuberculosis Association of India",
+      "items": [
+        {
+          "star": false,
+          "headline": {
+            "en": "Guideline on tuberculosis in older adults (Tuberculosis Association of India)",
+            "ar": "إرشادات علاج السل لدى كبار السن (جمعية السل في الهند)"
+          },
+          "summary": {
+            "en": "Presentation in people ≥60 is often atypical (weight loss, delirium, falls, functional decline) and a normal chest X-ray does not exclude TB; use rapid molecular tests first and pursue alternative specimens. Age alone should not reduce regimen intensity — frailty, comorbidity and organ reserve should guide care. Relevant to the large elderly and expatriate TB caseload in Saudi practice. PMID 43085872.",
+            "ar": "كثيرًا ما يكون العرض غير نمطي لدى من تجاوزوا 60 عامًا (نقص الوزن، الهذيان، السقوط، تراجع الوظائف)، ولا تنفي صورة الصدر الطبيعية وجود السل؛ ويُوصى بالاختبارات الجزيئية السريعة أولًا والسعي إلى عينات بديلة. لا ينبغي أن يكون العمر وحده سببًا لتخفيف شدة النظام العلاجي، بل الهشاشة والأمراض المصاحبة واحتياطي الأعضاء. PMID 43085872."
+          },
+          "url": "https://doi.org/10.1016/j.ijtb.2026.09.006"
+        }
+      ]
+    },
+    {
+      "category": "guidelines",
+      "sourceId": "afp-immunization",
+      "source": "Am Fam Physician",
+      "items": [
+        {
+          "star": false,
+          "headline": {
+            "en": "2026–2027 influenza, RSV and SARS-CoV-2 immunization recommendations for adults",
+            "ar": "توصيات التطعيم ضد الإنفلونزا وRSV وSARS-CoV-2 للبالغين لموسم 2026–2027"
+          },
+          "summary": {
+            "en": "Practice-guideline summary of this season's respiratory-virus vaccine recommendations for non-pregnant immunocompetent adults and health-care personnel — a quick reference for winter clinic counselling. PMID 43062879.",
+            "ar": "ملخص إرشادي لتوصيات لقاحات الفيروسات التنفسية لهذا الموسم للبالغين غير الحوامل وسليمي المناعة والعاملين الصحيين، وهو مرجع سريع للإرشاد في عيادات الشتاء. PMID 43062879."
+          },
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43062879/"
+        }
+      ]
+    },
+    {
+      "category": "papers",
+      "sourceId": "pubmed",
+      "source": "PubMed — new papers",
+      "items": [
+        {
+          "star": true,
+          "headline": {
+            "en": "Robotic and navigational bronchoscopy match CT-guided biopsy for nodules, with far fewer pneumothoraces",
+            "ar": "تنظير القصبات الروبوتي والملاحي يضاهي الخزعة الموجهة بالأشعة المقطعية للعقيدات مع استرواح صدر أقل بكثير"
+          },
+          "summary": {
+            "en": "SR/MA, 17 comparative studies, 5,502 patients (J Bronchology Interv Pulmonol, 2 Dec). Yield: robotic 87% vs CT-guided 84% (RR 0.98, 0.92–1.04); EMN similar (RR 0.90); radial-EBUS lower (RR 0.83). Pneumothorax ~3.5% robotic vs ~26% CT-guided. Supports a bronchoscopy-first approach where robotic/CBCT platforms exist. PMID 43120858.",
+            "ar": "مراجعة منهجية وتحليل تجميعي لـ17 دراسة مقارنة شملت 5502 مريض (2 ديسمبر). المردود التشخيصي: الروبوتي 87% مقابل 84% للخزعة الموجهة بالأشعة المقطعية (RR 0.98)؛ وEMN مماثل (RR 0.90)؛ وradial-EBUS أقل (RR 0.83). نسبة استرواح الصدر نحو 3.5% مع الروبوتي مقابل نحو 26% مع الخزعة عبر الصدر. يدعم البدء بالتنظير حيث تتوفر المنصات الروبوتية أو CBCT. PMID 43120858."
+          },
+          "url": "https://doi.org/10.1097/LBR.0000000000001100"
+        },
+        {
+          "star": false,
+          "headline": {
+            "en": "Network meta-analysis of six biologics in severe asthma: all cut exacerbations, tezepelumab ranks highest",
+            "ar": "تحليل تجميعي شبكي لستة علاجات بيولوجية في الربو الشديد: جميعها تقلل النوبات وtezepelumab في المرتبة الأولى"
+          },
+          "summary": {
+            "en": "32 RCTs, 17,384 patients (BMC Pulm Med). Exacerbation RR vs placebo: tezepelumab 0.34, reslizumab 0.46, benralizumab 0.47, dupilumab 0.47, mepolizumab 0.49, omalizumab 0.68. Only tezepelumab vs omalizumab differed (indirect RR 0.50); high heterogeneity and low certainty for head-to-head comparisons — choose by phenotype and biomarkers. PMID 43104425.",
+            "ar": "32 تجربة عشوائية و17384 مريضًا. نسبة معدل النوبات مقارنة بالدواء الوهمي: tezepelumab 0.34، وreslizumab 0.46، وbenralizumab 0.47، وdupilumab 0.47، وmepolizumab 0.49، وomalizumab 0.68. لم يظهر فرق إلا بين tezepelumab وomalizumab (مقارنة غير مباشرة RR 0.50)؛ مع تباين مرتفع ويقين منخفض للمقارنات المباشرة، لذا يبقى الاختيار وفق النمط الظاهري والمؤشرات الحيوية. PMID 43104425."
+          },
+          "url": "https://doi.org/10.1186/s12890-026-04675-4"
+        },
+        {
+          "star": false,
+          "headline": {
+            "en": "PRINTED RCT: needle aspiration non-inferior to chest drain for large, stable primary pneumothorax",
+            "ar": "تجربة PRINTED: البزل بالإبرة ليس أدنى من أنبوب الصدر في استرواح الصدر الأولي الكبير والمستقر"
+          },
+          "summary": {
+            "en": "Single-centre open-label RCT, 77 patients with first PSP >40% of hemithorax (Tunis Med). Success 64.7% vs 65.1% (non-inferior); aspiration gave shorter stay, less analgesia and fewer complications, with similar 1-year recurrence. Small, but adds to evidence for less invasive initial management. PMID 43106457.",
+            "ar": "تجربة عشوائية مفتوحة في مركز واحد شملت 77 مريضًا بنوبة أولى من استرواح الصدر الأولي تتجاوز 40% من نصف الصدر. نسبة النجاح 64.7% مقابل 65.1% (عدم الدونية)؛ ومع البزل كانت الإقامة أقصر والحاجة للمسكنات والمضاعفات أقل، مع نسبة نكس متشابهة خلال سنة. دراسة صغيرة لكنها تعزز الأدلة على التدبير الأولي الأقل تدخلًا. PMID 43106457."
+          },
+          "url": "https://doi.org/10.62438/tunismed.v104i08.7182"
+        },
+        {
+          "star": false,
+          "headline": {
+            "en": "ACRONOS: six admission variables predict in-hospital cardiovascular events in AECOPD",
+            "ar": "دراسة ACRONOS: ستة متغيرات عند الدخول تتنبأ بالأحداث القلبية الوعائية أثناء تفاقم COPD"
+          },
+          "summary": {
+            "en": "Multicentre derivation (n=642) with external validation in MIMIC-IV and eICU (Chest, 28 Nov). 19% had an in-hospital CV event. Age, heart failure, atrial fibrillation, arterial pH, urea and lactate gave AUC 0.83 (0.87 MIMIC-IV; 0.70 eICU). A simple tool to target cardiac monitoring on admission. PMID 43110255.",
+            "ar": "دراسة متعددة المراكز (642 مريضًا) مع تحقق خارجي في قاعدتي MIMIC-IV وeICU. تعرض 19% لحدث قلبي وعائي أثناء الإقامة. أعطت ستة متغيرات (العمر، قصور القلب، الرجفان الأذيني، pH الشرياني، اليوريا، اللاكتات) AUC بلغت 0.83 (0.87 في MIMIC-IV و0.70 في eICU). أداة بسيطة لتوجيه المراقبة القلبية عند الدخول. PMID 43110255."
+          },
+          "url": "https://doi.org/10.1016/j.chest.2026.11.029"
+        },
+        {
+          "star": false,
+          "headline": {
+            "en": "SARP-3: airway type 2 inflammation rises with age in asthma despite falling atopy",
+            "ar": "دراسة SARP-3: يزداد الالتهاب من النمط الثاني في المجاري الهوائية مع العمر رغم تراجع التأتب"
+          },
+          "summary": {
+            "en": "714 participants aged 6–84 (AJRCCM, 1 Dec). Older patients had more severe asthma, nasal polyps, mucus plugging and air trapping, while serum IgE fell; sputum IL-5/IL-13 expression rose and tracked tissue-resident lymphocyte signatures. Blood eosinophils/IgE may under-estimate airway T2 disease in older asthmatics. PMID 43116575.",
+            "ar": "714 مشاركًا تتراوح أعمارهم بين 6 و84 عامًا. كان لدى الأكبر سنًا ربو أشد وسلائل أنفية وسدادات مخاطية واحتباس هوائي أكثر، بينما انخفض IgE في المصل؛ وارتفع تعبير IL-5/IL-13 في القشع وارتبط ببصمات الخلايا اللمفاوية المقيمة في النسيج. قد تقلل الحمضات وIgE في الدم من تقدير مرض النمط الثاني لدى كبار السن. PMID 43116575."
+          },
+          "url": "https://doi.org/10.1093/ajrccm/aamag636"
+        },
+        {
+          "star": false,
+          "headline": {
+            "en": "Smoking cessation in chronic respiratory disease: network meta-analysis favours CBT ± NRT",
+            "ar": "الإقلاع عن التدخين في الأمراض التنفسية المزمنة: التحليل الشبكي يفضّل العلاج المعرفي السلوكي مع أو بدون NRT"
+          },
+          "summary": {
+            "en": "24 RCTs, 14 interventions (Front Public Health). At ≥6 months, CBT (OR 5.54) and CBT+NRT (OR 5.43) beat usual care; cytisine promising but from a single trial. Certainty low to very low. PMID 43105529.",
+            "ar": "24 تجربة عشوائية و14 تدخلًا. بعد 6 أشهر أو أكثر تفوق العلاج المعرفي السلوكي (OR 5.54) والعلاج المعرفي السلوكي مع NRT (OR 5.43) على الرعاية المعتادة؛ ويبدو cytisine واعدًا لكنه مستند إلى تجربة واحدة. اليقين منخفض إلى منخفض جدًا. PMID 43105529."
+          },
+          "url": "https://doi.org/10.3389/fpubh.2026.1968967"
+        }
+      ]
+    },
+    {
+      "category": "websites",
+      "sourceId": "ats",
+      "source": "ATS — American Thoracic Society",
+      "items": [
+        {
+          "star": false,
+          "headline": {
+            "en": "World AIDS Day: access to TB treatment remains a priority for people with HIV (FIRS)",
+            "ar": "اليوم العالمي للإيدز: يبقى الوصول إلى علاج السل أولوية للمتعايشين مع HIV"
+          },
+          "summary": {
+            "en": "Press release (30 Nov) on behalf of the Forum of International Respiratory Societies calling for sustained global commitment to equitable TB diagnosis and treatment for people living with HIV.",
+            "ar": "بيان صحفي (30 نوفمبر) باسم منتدى الجمعيات التنفسية الدولية يدعو إلى التزام عالمي مستدام بإتاحة تشخيص السل وعلاجه بعدالة للمتعايشين مع HIV."
+          },
+          "url": "https://site.thoracic.org/press-releases/access-to-tuberculosis-treatment-remains-a-priority-for-people-with-hiv"
+        }
+      ]
+    },
+    {
+      "category": "websites",
+      "sourceId": "ers",
+      "source": "ERS — European Respiratory Society",
+      "items": [
+        {
+          "star": false,
+          "headline": {
+            "en": "ERS and ELF call for urgent, ambitious action on air pollution in Europe",
+            "ar": "ERS وELF تدعوان إلى إجراءات عاجلة وطموحة بشأن تلوث الهواء في أوروبا"
+          },
+          "summary": {
+            "en": "Policy statement (2 Dec) with the European Lung Foundation pressing for stronger action on air quality.",
+            "ar": "بيان سياسات (2 ديسمبر) بالاشتراك مع European Lung Foundation يطالب بإجراءات أقوى لتحسين جودة الهواء."
+          },
+          "url": "https://www.ersnet.org/news-and-features/news/ers-and-elf-call-for-urgent-action-on-air-pollution-across-europe/"
+        },
+        {
+          "star": false,
+          "headline": {
+            "en": "ERS Congress 2027 (Milan): abstract and clinical-case submission open; new Saturday-start format",
+            "ar": "مؤتمر ERS 2027 في ميلانو: فتح باب تقديم الملخصات والحالات السريرية وصيغة جديدة تبدأ يوم السبت"
+          },
+          "summary": {
+            "en": "Submissions opened 1 Dec; ERS also announced (26 Nov) that the 2027 Congress will begin on a Saturday in a new format.",
+            "ar": "فُتح باب التقديم في 1 ديسمبر، وأعلنت ERS (26 نوفمبر) أن مؤتمر 2027 سيبدأ يوم السبت بصيغة جديدة."
+          },
+          "url": "https://www.ersnet.org/news-and-features/news/ers-congress-2027-milan-abstract-and-clinical-case-submission-now-open/"
+        }
+      ]
+    },
+    {
+      "category": "websites",
+      "sourceId": "gina",
+      "source": "GINA — Global Initiative for Asthma",
+      "items": [
+        {
+          "star": false,
+          "headline": {
+            "en": "No new updates",
+            "ar": "لا توجد تحديثات جديدة"
+          },
+          "summary": {
+            "en": "No new GINA news in the last 48 h.",
+            "ar": "لا توجد أخبار جديدة من GINA خلال آخر 48 ساعة."
+          },
+          "url": "https://ginasthma.org/category/news/"
+        }
+      ]
+    },
+    {
+      "category": "websites",
+      "sourceId": "gold",
+      "source": "GOLD — COPD",
+      "items": [
+        {
+          "star": false,
+          "headline": {
+            "en": "No new updates",
+            "ar": "لا توجد تحديثات جديدة"
+          },
+          "summary": {
+            "en": "Nothing new beyond the GOLD 2027 report already covered.",
+            "ar": "لا جديد بعد تقرير GOLD 2027 الذي سبقت تغطيته."
+          },
+          "url": "https://goldcopd.org"
+        }
+      ]
+    },
+    {
+      "category": "websites",
+      "sourceId": "bts",
+      "source": "BTS — British Thoracic Society",
+      "items": [
+        {
+          "star": false,
+          "headline": {
+            "en": "No new updates",
+            "ar": "لا توجد تحديثات جديدة"
+          },
+          "summary": {
+            "en": "No new BTS guideline or statement found in the last 48 h.",
+            "ar": "لم يُعثر على إرشادات أو بيانات جديدة من BTS خلال آخر 48 ساعة."
+          },
+          "url": "https://www.brit-thoracic.org.uk"
+        }
+      ]
+    }
+  ]
+}
