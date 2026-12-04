@@ -1,6 +1,18 @@
 {
   "digests": [
     {
+      "id": "2026-12-04-daily-digest",
+      "date": "2026-12-04",
+      "taskId": "daily-digest",
+      "file": "2026-12-04-daily-digest.json",
+      "title": {
+        "en": "New ERS statement on tobacco's environmental harm; antifibrotics slow FVC loss in PPFE",
+        "ar": "بيان جديد من ERS حول الضرر البيئي للتبغ؛ ومضادات التليف تبطئ تراجع FVC في PPFE"
+      },
+      "starCount": 2,
+      "itemCount": 16
+    },
+    {
       "id": "2026-12-03-daily-digest",
       "date": "2026-12-03",
       "taskId": "daily-digest",

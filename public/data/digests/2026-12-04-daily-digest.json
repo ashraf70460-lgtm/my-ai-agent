@@ -1,0 +1,278 @@
+{
+  "id": "2026-12-04-daily-digest",
+  "date": "2026-12-04",
+  "taskId": "daily-digest",
+  "generatedAt": "2026-12-04T03:40:45Z",
+  "title": {
+    "en": "New ERS statement on tobacco's environmental harm; antifibrotics slow FVC loss in PPFE",
+    "ar": "بيان جديد من ERS حول الضرر البيئي للتبغ؛ ومضادات التليف تبطئ تراجع FVC في PPFE"
+  },
+  "topPick": {
+    "en": "Antifibrotic therapy in PPFE: in 125 patients, annual FVC decline fell from −9.25% to −1.37% predicted after starting nintedanib or pirfenidone — worth considering in progressive PPFE, though tolerability limited use.",
+    "ar": "العلاج بمضادات التليف في PPFE: لدى 125 مريضًا، انخفض التراجع السنوي في FVC من ‎−9.25%‎ إلى ‎−1.37%‎ من المتوقع بعد بدء nintedanib أو pirfenidone — خيار جدير بالنظر في PPFE المتفاقم، وإن حدّت التحمّلية من استخدامه."
+  },
+  "sections": [
+    {
+      "category": "guidelines",
+      "sourceId": "ers-statement",
+      "source": "ERS — official statement (ERJ Open Res)",
+      "items": [
+        {
+          "star": true,
+          "headline": {
+            "en": "ERS statement on the environmental impact of tobacco and nicotine products",
+            "ar": "بيان الجمعية الأوروبية لأمراض الجهاز التنفسي (ERS) حول الأثر البيئي لمنتجات التبغ والنيكوتين"
+          },
+          "summary": {
+            "en": "New official ERS statement (PMID 43081033) framing the environmental harms of tobacco and newer nicotine products as part of the respiratory-health case for tobacco control; useful for advocacy and cessation counselling.",
+            "ar": "بيان رسمي جديد من ERS (PMID 43081033) يتناول الأضرار البيئية للتبغ ومنتجات النيكوتين الحديثة بوصفها جزءًا من مسوّغات مكافحة التبغ لحماية صحة الجهاز التنفسي؛ مفيد في التوعية وفي إرشاد المرضى للإقلاع عن التدخين."
+          },
+          "url": "https://publications.ersnet.org/content/erjor/12/6/00879-2026"
+        }
+      ]
+    },
+    {
+      "category": "guidelines",
+      "sourceId": "copd-cardiopulmonary-delphi",
+      "source": "Delphi consensus (NPJ Prim Care Respir Med)",
+      "items": [
+        {
+          "star": true,
+          "headline": {
+            "en": "Consensus on identifying and managing cardiopulmonary risk in COPD (LMIC setting)",
+            "ar": "إجماع خبراء حول تحديد الخطر القلبي الرئوي وإدارته لدى مرضى COPD في الدول منخفضة ومتوسطة الدخل"
+          },
+          "summary": {
+            "en": "Modified Delphi (21 experts in pulmonology, cardiology and internal medicine; developed for Mexico) produced 13 resource-sensitive recommendations on screening for cardiovascular comorbidity, targeted testing and evidence-based treatment in COPD. PMID 43086266.",
+            "ar": "أسفرت عملية Delphi معدّلة (21 خبيرًا في أمراض الصدر والقلب والباطنة، وُضعت للمكسيك) عن 13 توصية تراعي محدودية الموارد بشأن تحرّي الأمراض القلبية الوعائية المصاحبة والفحوص الموجّهة والعلاج المبني على الدليل لدى مرضى COPD. ‏PMID 43086266."
+          },
+          "url": "https://doi.org/10.1038/s41533-026-00545-y"
+        }
+      ]
+    },
+    {
+      "category": "guidelines",
+      "sourceId": "ards-china",
+      "source": "Chinese Thoracic Society (Zhonghua Yi Xue Za Zhi)",
+      "items": [
+        {
+          "star": false,
+          "headline": {
+            "en": "Chinese expert consensus on designing adult ARDS clinical trials (2026 edition)",
+            "ar": "إجماع الخبراء الصيني حول تصميم التجارب السريرية على ARDS لدى البالغين (إصدار 2026)"
+          },
+          "summary": {
+            "en": "Thirteen Delphi-based recommendations on patient selection and stratification, trial design and endpoints, aligned with the 2023 global ARDS definition and the 2025 EMA guidance — a move toward precision-medicine trials. PMID 43119415.",
+            "ar": "ثلاث عشرة توصية مبنية على منهج Delphi حول اختيار المرضى وتصنيفهم وتصميم التجارب ونقاط النهاية، بما يتوافق مع التعريف العالمي لـ ARDS لعام 2023 وإرشادات EMA لعام 2025، في اتجاه تجارب الطب الدقيق. ‏PMID 43119415."
+          },
+          "url": "https://doi.org/10.3760/cma.j.cn112137-20260818-02017"
+        }
+      ]
+    },
+    {
+      "category": "guidelines",
+      "sourceId": "pe-review",
+      "source": "Am J Emerg Med — guideline summary",
+      "items": [
+        {
+          "star": false,
+          "headline": {
+            "en": "Practical summary of the 2026 AHA/ACC acute pulmonary embolism guideline",
+            "ar": "ملخص عملي لإرشادات AHA/ACC لعام 2026 حول الانصمام الرئوي الحاد"
+          },
+          "summary": {
+            "en": "Recaps the new A–E severity categories, age-adjusted D-dimer/YEARS, LMWH over UFH, DOACs for most discharged patients, PERT involvement for categories C/D and follow-up within a week of discharge. PMID 43125917.",
+            "ar": "يستعرض التصنيف الجديد لشدة المرض (A–E)، واستخدام D-dimer المعدّل حسب العمر وخوارزمية YEARS، وتفضيل LMWH على UFH، واستخدام DOACs لمعظم المرضى المخرَّجين، وإشراك فريق PERT في الفئتين C/D، والمتابعة خلال أسبوع من الخروج. ‏PMID 43125917."
+          },
+          "url": "https://doi.org/10.1016/j.ajem.2026.11.033"
+        }
+      ]
+    },
+    {
+      "category": "papers",
+      "sourceId": "pubmed",
+      "source": "PubMed — new papers",
+      "items": [
+        {
+          "star": false,
+          "headline": {
+            "en": "Antifibrotics slow FVC decline in pleuroparenchymal fibroelastosis",
+            "ar": "مضادات التليف تبطئ تراجع FVC في التليف المرن الجنبي المتني (PPFE)"
+          },
+          "summary": {
+            "en": "French multicentre cohort (n=125; 70 treated with nintedanib or pirfenidone): annual FVC decline fell from −9.25% to −1.37% predicted after starting therapy (p<0.001), without a survival difference; 42% had adverse events, often leading to discontinuation. First sizeable signal for antifibrotics in PPFE. PMID 43127587.",
+            "ar": "دراسة أترابية فرنسية متعددة المراكز (125 مريضًا؛ عولج 70 منهم بـ nintedanib أو pirfenidone): انخفض التراجع السنوي في FVC من ‎−9.25%‎ إلى ‎−1.37%‎ من المتوقع بعد بدء العلاج (p<0.001)، دون فرق في البقاء؛ وظهرت آثار جانبية لدى 42% أدّت غالبًا إلى إيقاف العلاج. أول إشارة معتبرة لفائدة مضادات التليف في PPFE. ‏PMID 43127587."
+          },
+          "url": "https://doi.org/10.1186/s12931-026-03863-4"
+        },
+        {
+          "star": false,
+          "headline": {
+            "en": "RCT: pictorial asthma action plans beat text-based plans at 12 months",
+            "ar": "تجربة عشوائية: خطط العمل المصوّرة للربو تتفوق على الخطط النصية بعد 12 شهرًا"
+          },
+          "summary": {
+            "en": "180 adults on ICS in Malaysian primary care: well-controlled asthma at 12 months 64.3% with a pictorial plan vs 44.6% with a text plan (OR 2.65, 95% CI 1.23–5.68). A cheap self-management tool, especially where health literacy is limited. PMID 43126907.",
+            "ar": "شملت 180 بالغًا يتلقون ICS في الرعاية الأولية في ماليزيا: بلغت نسبة الربو المنضبط جيدًا بعد 12 شهرًا ‎64.3%‎ مع الخطة المصوّرة مقابل ‎44.6%‎ مع الخطة النصية (OR 2.65، فاصل ثقة 95%: 1.23–5.68). أداة إدارة ذاتية زهيدة التكلفة، لا سيما مع محدودية الثقافة الصحية. ‏PMID 43126907."
+          },
+          "url": "https://doi.org/10.1038/s41533-026-00553-y"
+        },
+        {
+          "star": false,
+          "headline": {
+            "en": "Network meta-analysis: exercise plus breathing retraining helps children with asthma",
+            "ar": "تحليل شبكي: التمارين مع إعادة تدريب التنفس تفيد الأطفال المصابين بالربو"
+          },
+          "summary": {
+            "en": "51 RCTs (ages 5–18): breathing retraining ± exercise raised FEV1 by ~6 percentage points vs control; exercise + breathing retraining ranked best for asthma control (SMD 2.64) and aerobic training for quality of life. PMID 43112972.",
+            "ar": "شمل 51 تجربة عشوائية (أعمار 5–18 سنة): رفعت إعادة تدريب التنفس مع التمارين أو دونها FEV1 بنحو 6 نقاط مئوية مقارنة بالمجموعة الضابطة؛ وتصدّر الجمع بين التمارين وإعادة تدريب التنفس من حيث ضبط الربو (SMD 2.64)، والتمارين الهوائية من حيث جودة الحياة. ‏PMID 43112972."
+          },
+          "url": "https://doi.org/10.1016/j.rmed.2026.109320"
+        },
+        {
+          "star": false,
+          "headline": {
+            "en": "DyVe-X: a new CPET framework exposes ventilatory limitation missed by breathing reserve in COPD",
+            "ar": "إطار DyVe-X: أسلوب جديد لتفسير اختبار الجهد القلبي الرئوي يكشف تقيّد التهوية الذي يفوته احتياطي التنفس في COPD"
+          },
+          "summary": {
+            "en": "In 1161 smokers/ex-smokers across the COPD spectrum, ~50% with preserved peak breathing reserve had reduced submaximal ventilatory/inspiratory reserves and were as breathless as those with low reserve; abnormal DyVe-X predicted high dyspnoea (adjusted OR 26.5). Could refine CPET reporting for unexplained dyspnoea. PMID 43116059.",
+            "ar": "لدى 1161 مدخنًا ومدخنًا سابقًا على امتداد طيف COPD، كان نحو 50% ممن لديهم احتياطي تنفس ذروي محفوظ يعانون نقصًا في احتياطي التهوية/الشهيق دون الأقصى، وكانوا بالقدر نفسه من ضيق النفس كمن لديهم احتياطي منخفض؛ وتنبّأ DyVe-X غير الطبيعي بضيق نفس شديد (OR معدّلة 26.5). قد يحسّن تفسير CPET في ضيق النفس غير المفسَّر. ‏PMID 43116059."
+          },
+          "url": "https://doi.org/10.1183/23120541.00944-2026"
+        },
+        {
+          "star": false,
+          "headline": {
+            "en": "Phase 2b RCT: SPI-1005 (ebselen) reduces tobramycin ototoxicity in cystic fibrosis",
+            "ar": "تجربة عشوائية من المرحلة 2b: ‏SPI-1005 ‏(ebselen) يقلل السمية السمعية لـ tobramycin في التليف الكيسي"
+          },
+          "summary": {
+            "en": "35 adults with CF receiving IV tobramycin randomised to SPI-1005 200/400/600 mg or placebo: the 400 and 600 mg doses reduced audiometric ototoxicity and lowered urea/creatinine, with no treatment-related serious adverse events. Small but promising for aminoglycoside-heavy patients. PMID 43113436.",
+            "ar": "وُزّع 35 بالغًا مصابًا بالتليف الكيسي يتلقون tobramycin وريديًا عشوائيًا على SPI-1005 بجرعات 200/400/600 ملغ أو دواء وهمي: خفّضت جرعتا 400 و600 ملغ السمية السمعية وفق قياس السمع وخفّضتا اليوريا والكرياتينين، دون أحداث خطيرة مرتبطة بالعلاج. دراسة صغيرة لكنها واعدة للمرضى الذين يتلقون الأمينوغليكوزيدات بكثرة. ‏PMID 43113436."
+          },
+          "url": "https://doi.org/10.1016/j.jcf.2026.11.010"
+        },
+        {
+          "star": false,
+          "headline": {
+            "en": "Systematic review: 237 AI models predict COPD exacerbations, but few are externally validated",
+            "ar": "مراجعة منهجية: ‏237 نموذج ذكاء اصطناعي للتنبؤ بتفاقمات COPD، وقليل منها خضع للتحقق الخارجي"
+          },
+          "summary": {
+            "en": "52 studies; only 31 models had external validation and 38 prospective validation, none both; definitions and predictors were highly heterogeneous. Not ready for routine use. PMID 43126512.",
+            "ar": "شملت 52 دراسة؛ خضع 31 نموذجًا فقط للتحقق الخارجي و38 للتحقق الاستباقي، ولم يجمع أي نموذج بين الأمرين، مع تباين كبير في التعريفات والمتنبئات. ليست جاهزة للاستخدام الروتيني بعد. ‏PMID 43126512."
+          },
+          "url": "https://doi.org/10.1183/16000617.0207-2026"
+        },
+        {
+          "star": false,
+          "headline": {
+            "en": "JAMA clinical review: treatment of pulmonary tuberculosis",
+            "ar": "مراجعة سريرية في JAMA: علاج السل الرئوي"
+          },
+          "summary": {
+            "en": "Up-to-date JAMA review of pulmonary TB treatment (University of Chicago authors), a convenient refresher on current regimens. PMID 43123599.",
+            "ar": "مراجعة حديثة في JAMA حول علاج السل الرئوي (مؤلفون من جامعة شيكاغو)، وهي مرجع مختصر ومفيد للأنظمة العلاجية الحالية. ‏PMID 43123599."
+          },
+          "url": "https://doi.org/10.1001/jama.2026.21776"
+        }
+      ]
+    },
+    {
+      "category": "websites",
+      "sourceId": "ats",
+      "source": "ATS — American Thoracic Society",
+      "items": [
+        {
+          "star": false,
+          "headline": {
+            "en": "No new updates",
+            "ar": "لا توجد تحديثات جديدة"
+          },
+          "summary": {
+            "en": "No new items found on the site in the last 48 hours.",
+            "ar": "لم يُعثر على مستجدات في الموقع خلال آخر 48 ساعة."
+          },
+          "url": "https://site.thoracic.org/press-releases"
+        }
+      ]
+    },
+    {
+      "category": "websites",
+      "sourceId": "bts",
+      "source": "BTS — British Thoracic Society",
+      "items": [
+        {
+          "star": false,
+          "headline": {
+            "en": "No new updates",
+            "ar": "لا توجد تحديثات جديدة"
+          },
+          "summary": {
+            "en": "No new items found on the site in the last 48 hours.",
+            "ar": "لم يُعثر على مستجدات في الموقع خلال آخر 48 ساعة."
+          },
+          "url": "https://www.brit-thoracic.org.uk"
+        }
+      ]
+    },
+    {
+      "category": "websites",
+      "sourceId": "ers",
+      "source": "ERS — European Respiratory Society",
+      "items": [
+        {
+          "star": false,
+          "headline": {
+            "en": "No new updates",
+            "ar": "لا توجد تحديثات جديدة"
+          },
+          "summary": {
+            "en": "No new items found on the site in the last 48 hours.",
+            "ar": "لم يُعثر على مستجدات في الموقع خلال آخر 48 ساعة."
+          },
+          "url": "https://www.ersnet.org"
+        }
+      ]
+    },
+    {
+      "category": "websites",
+      "sourceId": "gina",
+      "source": "GINA — Global Initiative for Asthma",
+      "items": [
+        {
+          "star": false,
+          "headline": {
+            "en": "No new updates",
+            "ar": "لا توجد تحديثات جديدة"
+          },
+          "summary": {
+            "en": "No new items found on the site in the last 48 hours.",
+            "ar": "لم يُعثر على مستجدات في الموقع خلال آخر 48 ساعة."
+          },
+          "url": "https://ginasthma.org/category/news/"
+        }
+      ]
+    },
+    {
+      "category": "websites",
+      "sourceId": "gold",
+      "source": "GOLD — COPD",
+      "items": [
+        {
+          "star": false,
+          "headline": {
+            "en": "No new updates",
+            "ar": "لا توجد تحديثات جديدة"
+          },
+          "summary": {
+            "en": "No new items found on the site in the last 48 hours.",
+            "ar": "لم يُعثر على مستجدات في الموقع خلال آخر 48 ساعة."
+          },
+          "url": "https://goldcopd.org"
+        }
+      ]
+    }
+  ]
+}
