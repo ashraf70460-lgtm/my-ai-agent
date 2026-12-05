@@ -1,6 +1,18 @@
 {
   "digests": [
     {
+      "id": "2026-12-05-daily-digest",
+      "date": "2026-12-05",
+      "taskId": "daily-digest",
+      "file": "2026-12-05-daily-digest.json",
+      "title": {
+        "en": "Simplified spirometry spots mild COPD; new RSV infant-prevention statement and SAARC NSCLC consensus",
+        "ar": "قياس التنفس المبسّط يكشف COPD الخفيف؛ بيان جديد للوقاية من RSV لدى الرضّع وإجماع SAARC حول NSCLC"
+      },
+      "starCount": 2,
+      "itemCount": 16
+    },
+    {
       "id": "2026-12-04-daily-digest",
       "date": "2026-12-04",
       "taskId": "daily-digest",

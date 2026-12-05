@@ -1,0 +1,271 @@
+{
+  "id": "2026-12-05-daily-digest",
+  "date": "2026-12-05",
+  "taskId": "daily-digest",
+  "generatedAt": "2026-12-05T03:40:57Z",
+  "title": {
+    "en": "Simplified spirometry spots mild COPD; new RSV infant-prevention statement and SAARC NSCLC consensus",
+    "ar": "قياس التنفس المبسّط يكشف COPD الخفيف؛ بيان جديد للوقاية من RSV لدى الرضّع وإجماع SAARC حول NSCLC"
+  },
+  "topPick": {
+    "en": "Pre-bronchodilator simplified spirometry (ERJ, n>137,000) identified mild COPD with AUROC up to 0.98 and NPV ≥98%, outperforming screening questionnaires — a practical case-finding tool for primary care.",
+    "ar": "حدّد قياس التنفس المبسّط قبل موسّع القصبات (ERJ، أكثر من 137,000 مشارك) COPD الخفيف بقيمة AUROC تصل إلى 0.98 وقيمة تنبؤية سلبية ≥98%، متفوقًا على استبيانات الفحص، ما يجعله أداة عملية للكشف في الرعاية الأولية."
+  },
+  "sections": [
+    {
+      "category": "guidelines",
+      "sourceId": "sa-rsv",
+      "source": "South African societies — joint statement (Afr J Thorac Crit Care Med)",
+      "items": [
+        {
+          "star": true,
+          "headline": {
+            "en": "South African joint statement on preventing RSV in young infants",
+            "ar": "بيان مشترك من جنوب أفريقيا حول الوقاية من RSV لدى الرضّع الصغار"
+          },
+          "summary": {
+            "en": "Pulmonology, paediatrics, obstetrics and ID societies endorse two strategies — maternal RSVpreF vaccination in pregnancy or a long-acting infant monoclonal antibody — with a practical algorithm, cost-effectiveness data and a safety-surveillance framework. PMID 43129217.",
+            "ar": "تؤيد جمعيات طب الصدر والأطفال والتوليد والأمراض المعدية استراتيجيتين: تطعيم الأم الحامل بلقاح RSVpreF أو إعطاء الرضيع جسمًا مضادًا وحيد النسيلة طويل المفعول، مع خوارزمية عملية وبيانات الجدوى الاقتصادية وإطار لرصد السلامة. PMID 43129217."
+          },
+          "url": "https://doi.org/10.7196/AJTCCM.2026.v32i3.4934"
+        }
+      ]
+    },
+    {
+      "category": "guidelines",
+      "sourceId": "saarc-nsclc",
+      "source": "SAARC expert panel (Clin Lung Cancer)",
+      "items": [
+        {
+          "star": true,
+          "headline": {
+            "en": "SAARC Delphi consensus on diagnosis and treatment of NSCLC",
+            "ar": "إجماع SAARC بطريقة Delphi حول تشخيص وعلاج NSCLC"
+          },
+          "summary": {
+            "en": "32 South Asian experts voted on 174 statements covering staging, early, locally advanced and metastatic disease (with/without drivers), brain/bone metastases and follow-up, including evidence-based low-cost or low-dose options for resource-limited settings. PMID 43131935.",
+            "ar": "صوّت 32 خبيرًا من جنوب آسيا على 174 توصية تغطي تحديد المرحلة والمرض المبكر والمتقدم موضعيًا والنقيلي (مع الطفرات المحرِّكة أو دونها) والنقائل الدماغية والعظمية والمتابعة، مع خيارات منخفضة التكلفة أو الجرعة مدعومة بالأدلة للبيئات محدودة الموارد. PMID 43131935."
+          },
+          "url": "https://doi.org/10.1016/j.cllc.2026.11.003"
+        }
+      ]
+    },
+    {
+      "category": "guidelines",
+      "sourceId": "pah-pa",
+      "source": "Delphi consensus (J Manag Care Spec Pharm)",
+      "items": [
+        {
+          "star": false,
+          "headline": {
+            "en": "Expert consensus on prior authorization best practice for PAH therapies",
+            "ar": "إجماع خبراء حول أفضل الممارسات في الموافقة المسبقة لأدوية PAH"
+          },
+          "summary": {
+            "en": "A modified Delphi panel recommends standardized payer forms, electronic tracking, early submission with complete documentation (including right heart catheterization) and dedicated access teams to reduce treatment delays. US-focused but useful for centre workflows. PMID 43114790.",
+            "ar": "يوصي فريق Delphi معدَّل بنماذج موحَّدة لدى جهات التأمين وتتبع إلكتروني وتقديم مبكر بوثائق كاملة (بما فيها قسطرة القلب اليمنى) وفرق مخصصة لتسهيل الوصول إلى العلاج وتقليل التأخير. يركز على الولايات المتحدة لكنه مفيد لتنظيم سير العمل في المراكز. PMID 43114790."
+          },
+          "url": "https://doi.org/10.18553/jmcp.2026.32.12.1529"
+        }
+      ]
+    },
+    {
+      "category": "papers",
+      "sourceId": "pubmed",
+      "source": "PubMed — new papers",
+      "items": [
+        {
+          "star": false,
+          "headline": {
+            "en": "Pre-bronchodilator simplified spirometry detects mild COPD far better than questionnaires (ERJ)",
+            "ar": "قياس التنفس المبسّط قبل موسّع القصبات يكشف COPD الخفيف أفضل بكثير من الاستبيانات (ERJ)"
+          },
+          "summary": {
+            "en": "Two Chinese diagnostic studies (n=503 and n=136,773): AUROC 0.95–0.98, sensitivity 90–93%, NPV ≥98% versus post-BD spirometry, consistently superior to COPD-SQ. Supports simplified spirometry for case-finding in primary care. PMID 43132438.",
+            "ar": "دراستان تشخيصيتان صينيتان (503 و136,773 مشاركًا): AUROC بين 0.95 و0.98، وحساسية 90–93%، وقيمة تنبؤية سلبية ≥98% مقارنة بقياس التنفس بعد موسّع القصبات، وتفوّق ثابت على استبيان COPD-SQ. تدعم استخدامه للكشف في الرعاية الأولية. PMID 43132438."
+          },
+          "url": "https://doi.org/10.1183/13993003.01935-2026"
+        },
+        {
+          "star": false,
+          "headline": {
+            "en": "FeNO is a weak stand-alone test for school-age asthma (ERJ)",
+            "ar": "FeNO اختبار ضعيف بمفرده لتشخيص الربو لدى أطفال المدارس (ERJ)"
+          },
+          "summary": {
+            "en": "Swiss Paediatric Airway Cohort (1,979 referred children): AUC 0.66; sensitivity 43% at 25 ppb and 31% at 35 ppb, specificity 84–90% (PPV 88% at 35 ppb). No value in non-sensitised children. Useful to rule in, not to rule out. PMID 43132434.",
+            "ar": "دراسة الأتراب السويسرية لمجرى الهواء لدى الأطفال (1,979 طفلًا محالًا): AUC ‏0.66؛ حساسية 43% عند 25 ppb و31% عند 35 ppb، ونوعية 84–90% (قيمة تنبؤية إيجابية 88% عند 35 ppb). لا قيمة له لدى غير المتحسسين. مفيد لتأكيد التشخيص لا لنفيه. PMID 43132434."
+          },
+          "url": "https://doi.org/10.1183/13993003.01653-2026"
+        },
+        {
+          "star": false,
+          "headline": {
+            "en": "REVOL858R phase 3: erlotinib-ramucirumab then osimertinib no better than upfront osimertinib (Lancet Respir Med)",
+            "ar": "REVOL858R المرحلة 3: إرلوتينيب-راموسيروماب ثم أوسيميرتينيب ليس أفضل من أوسيميرتينيب مباشرة (Lancet Respir Med)"
+          },
+          "summary": {
+            "en": "Japanese open-label RCT in EGFR L858R NSCLC: time to strategy failure 16.6 vs 14.8 months (HR 0.99), similar OS, but grade ≥3 AEs 72% vs 44%. Upfront third-generation TKI remains standard. PMID 43126165.",
+            "ar": "تجربة يابانية مفتوحة في NSCLC بطفرة EGFR L858R: زمن فشل الاستراتيجية 16.6 مقابل 14.8 شهرًا (HR ‏0.99)، وبقاء إجمالي متشابه، لكن الآثار الجانبية من الدرجة ≥3 بلغت 72% مقابل 44%. يبقى مثبط TKI من الجيل الثالث أولًا هو المعيار. PMID 43126165."
+          },
+          "url": "https://doi.org/10.1016/S2213-2600(26)00321-8"
+        },
+        {
+          "star": false,
+          "headline": {
+            "en": "RCT: pulmonary rehabilitation prevents functional decline during first-line immunotherapy for advanced NSCLC (CHEST Pulmonary)",
+            "ar": "تجربة عشوائية: إعادة التأهيل الرئوي تمنع التدهور الوظيفي أثناء العلاج المناعي الأولي لـ NSCLC المتقدم (CHEST Pulmonary)"
+          },
+          "summary": {
+            "en": "Supervised PR improved 6MWD by 25.8 m versus usual care, plus leg performance, quadriceps strength, CAT score, anxiety and depression; usual-care patients declined despite stable ECOG. Supports early PR alongside ICI therapy. PMID 43135717.",
+            "ar": "حسّن إعادة التأهيل الرئوي الخاضع للإشراف مسافة المشي 6 دقائق بمقدار 25.8 م مقارنة بالرعاية المعتادة، إضافة إلى أداء الطرفين السفليين وقوة العضلة الرباعية ودرجة CAT والقلق والاكتئاب؛ بينما تدهور مرضى الرعاية المعتادة رغم ثبات ECOG. يدعم البدء المبكر بالتأهيل مع مثبطات نقاط التفتيش المناعية. PMID 43135717."
+          },
+          "url": "https://doi.org/10.1016/j.chpulm.2026.100294"
+        },
+        {
+          "star": false,
+          "headline": {
+            "en": "Antifibrotics linked to lower 1-year lung cancer incidence and mortality in IPF",
+            "ar": "ارتباط مضادات التليف بانخفاض حدوث سرطان الرئة والوفيات خلال سنة في IPF"
+          },
+          "summary": {
+            "en": "TriNetX propensity-matched cohort (7,138 per group): lung cancer HR 0.34 and all-cause mortality HR 0.85 with pirfenidone or nintedanib. Few events and likely residual confounding — hypothesis-generating. PMID 43128351.",
+            "ar": "دراسة أتراب TriNetX بمطابقة درجة الميل (7,138 في كل مجموعة): HR لسرطان الرئة 0.34 وللوفاة من جميع الأسباب 0.85 مع pirfenidone أو nintedanib. الأحداث قليلة والتحيز المتبقي محتمل، فهي مولِّدة للفرضيات. PMID 43128351."
+          },
+          "url": "https://doi.org/10.2147/DDDT.S647250"
+        },
+        {
+          "star": false,
+          "headline": {
+            "en": "Comorbid insomnia and sleep apnoea (COMISA) predicts incident heart failure (Sleep Med)",
+            "ar": "اجتماع الأرق وانقطاع النفس النومي (COMISA) يتنبأ بحدوث قصور القلب (Sleep Med)"
+          },
+          "summary": {
+            "en": "Community cohort followed ~10 years: COMISA HR 1.40 for HF (1.79 in men), whereas OSA alone (HR 0.96) or insomnia alone were not independently associated. Screen OSA patients for insomnia. PMID 43131703.",
+            "ar": "دراسة أتراب مجتمعية بمتابعة نحو 10 سنوات: HR لقصور القلب 1.40 مع COMISA (و1.79 لدى الرجال)، بينما لم يرتبط OSA وحده (HR ‏0.96) ولا الأرق وحده بشكل مستقل. يُستحسن تحرّي الأرق لدى مرضى OSA. PMID 43131703."
+          },
+          "url": "https://doi.org/10.1016/j.sleep.2026.109404"
+        },
+        {
+          "star": false,
+          "headline": {
+            "en": "PCD registry: younger siblings diagnosed earlier keep better lung function (ERJ)",
+            "ar": "سجل PCD: الأشقاء الأصغر المشخَّصون مبكرًا يحافظون على وظيفة رئوية أفضل (ERJ)"
+          },
+          "summary": {
+            "en": "395 siblings from 186 families: younger siblings had higher FEV1 z-scores (β 0.38) and a better FEV1 slope, mediated by earlier diagnosis — supporting prompt family screening in primary ciliary dyskinesia. PMID 43132433.",
+            "ar": "395 شقيقًا من 186 عائلة: سجّل الأشقاء الأصغر قيم FEV1 z أعلى (β ‏0.38) وميلًا أفضل لـ FEV1، بوساطة التشخيص المبكر، ما يدعم الفحص العائلي السريع في خلل الحركة الهدبية الأولي. PMID 43132433."
+          },
+          "url": "https://doi.org/10.1183/13993003.00582-2026"
+        },
+        {
+          "star": false,
+          "headline": {
+            "en": "ENGULF: aspiration thrombectomy with blood return for intermediate-risk PE (JACC Cardiovasc Interv)",
+            "ar": "ENGULF: استئصال الخثرة بالشفط مع إعادة الدم في PE متوسط الخطورة (JACC Cardiovasc Interv)"
+          },
+          "summary": {
+            "en": "Single-arm study: RV/LV ratio fell from 1.5 to 1.1 at 48 h, device-related major AEs 0.8%, and blood return cut procedural blood loss from 340 to 10 mL. No randomized comparison with anticoagulation. PMID 43130538.",
+            "ar": "دراسة أحادية الذراع: انخفضت نسبة RV/LV من 1.5 إلى 1.1 خلال 48 ساعة، والأحداث الكبرى المرتبطة بالجهاز 0.8%، وقلّلت إعادة الدم فقدان الدم الإجرائي من 340 إلى 10 مل. لا توجد مقارنة عشوائية مع مضادات التخثر. PMID 43130538."
+          },
+          "url": "https://doi.org/10.1016/j.jcin.2026.09.029"
+        }
+      ]
+    },
+    {
+      "category": "websites",
+      "sourceId": "ats",
+      "source": "ATS — American Thoracic Society",
+      "items": [
+        {
+          "star": false,
+          "headline": {
+            "en": "No new updates",
+            "ar": "لا توجد تحديثات جديدة"
+          },
+          "summary": {
+            "en": "No new items in the last 24–48 hours.",
+            "ar": "لا توجد مستجدات خلال آخر 24–48 ساعة."
+          },
+          "url": "https://site.thoracic.org/press-releases"
+        }
+      ]
+    },
+    {
+      "category": "websites",
+      "sourceId": "bts",
+      "source": "BTS — British Thoracic Society",
+      "items": [
+        {
+          "star": false,
+          "headline": {
+            "en": "No new updates",
+            "ar": "لا توجد تحديثات جديدة"
+          },
+          "summary": {
+            "en": "No new items in the last 24–48 hours.",
+            "ar": "لا توجد مستجدات خلال آخر 24–48 ساعة."
+          },
+          "url": "https://www.brit-thoracic.org.uk"
+        }
+      ]
+    },
+    {
+      "category": "websites",
+      "sourceId": "ers",
+      "source": "ERS — European Respiratory Society",
+      "items": [
+        {
+          "star": false,
+          "headline": {
+            "en": "No new updates",
+            "ar": "لا توجد تحديثات جديدة"
+          },
+          "summary": {
+            "en": "No new items in the last 24–48 hours.",
+            "ar": "لا توجد مستجدات خلال آخر 24–48 ساعة."
+          },
+          "url": "https://www.ersnet.org"
+        }
+      ]
+    },
+    {
+      "category": "websites",
+      "sourceId": "gina",
+      "source": "GINA — Global Initiative for Asthma",
+      "items": [
+        {
+          "star": false,
+          "headline": {
+            "en": "No new updates",
+            "ar": "لا توجد تحديثات جديدة"
+          },
+          "summary": {
+            "en": "No new items in the last 24–48 hours.",
+            "ar": "لا توجد مستجدات خلال آخر 24–48 ساعة."
+          },
+          "url": "https://ginasthma.org/category/news/"
+        }
+      ]
+    },
+    {
+      "category": "websites",
+      "sourceId": "gold",
+      "source": "GOLD — COPD",
+      "items": [
+        {
+          "star": false,
+          "headline": {
+            "en": "No new updates",
+            "ar": "لا توجد تحديثات جديدة"
+          },
+          "summary": {
+            "en": "No new items in the last 24–48 hours.",
+            "ar": "لا توجد مستجدات خلال آخر 24–48 ساعة."
+          },
+          "url": "https://goldcopd.org"
+        }
+      ]
+    }
+  ]
+}
