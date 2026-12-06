@@ -1,0 +1,252 @@
+{
+  "id": "2026-12-06-daily-digest",
+  "date": "2026-12-06",
+  "taskId": "daily-digest",
+  "generatedAt": "2026-12-06T03:45:00Z",
+  "title": {
+    "en": "EGFR ADC doubles PFS after TKI failure (SYNSTAR01); COPD with near-normal FEV1 still declines faster",
+    "ar": "مقترن دوائي موجّه لـ EGFR يضاعف PFS بعد فشل TKI ‏(SYNSTAR01)؛ وCOPD مع FEV1 شبه طبيعي يتراجع أسرع"
+  },
+  "topPick": {
+    "en": "COPD with FEV1 ≥90% predicted (CHEST): faster lung-function decline and more exacerbations than normal spirometry — don't dismiss obstruction just because FEV1 looks normal.",
+    "ar": "COPD مع FEV1 ‏≥90% من المتوقع (CHEST): تراجع أسرع في وظائف الرئة ونوبات تفاقم أكثر مقارنةً بقياس التنفس الطبيعي — لا تتجاهل الانسداد لمجرد أن FEV1 يبدو طبيعيًا."
+  },
+  "sections": [
+    {
+      "category": "guidelines",
+      "sourceId": "idsa-pids",
+      "source": "IDSA/PIDS — guideline summary (J Hosp Med)",
+      "items": [
+        {
+          "star": false,
+          "headline": {
+            "en": "Hospitalist highlights of the 2026 IDSA/PIDS guideline on complicated community-acquired pneumonia in children",
+            "ar": "أبرز نقاط إرشادات IDSA/PIDS لعام 2026 حول الالتهاب الرئوي المكتسب من المجتمع المعقّد لدى الأطفال للأطباء المقيمين في المستشفى"
+          },
+          "summary": {
+            "en": "A practical digest of the 2026 IDSA/PIDS update (the first in ~15 years) focusing on complicated CAP — parapneumonic effusion/empyema, drainage decisions and antibiotic duration. PMID 43116482.",
+            "ar": "ملخّص عملي لتحديث IDSA/PIDS لعام 2026 (الأول منذ نحو 15 عامًا) يركّز على الالتهاب الرئوي المعقّد: الانصباب جانب الرئوي والدُّبَيلة، وقرارات التصريف، ومدة العلاج بالمضادات الحيوية. PMID 43116482."
+          },
+          "url": "https://doi.org/10.1002/jhm.70567"
+        }
+      ]
+    },
+    {
+      "category": "guidelines",
+      "sourceId": "slipe",
+      "source": "SLIPE Vaccine Committee (Expert Rev Vaccines)",
+      "items": [
+        {
+          "star": false,
+          "headline": {
+            "en": "SLIPE consensus recommendations on paediatric influenza vaccination in Latin America",
+            "ar": "توصيات إجماع SLIPE حول تطعيم الأطفال ضد الإنفلونزا في أمريكا اللاتينية"
+          },
+          "summary": {
+            "en": "Regional expert consensus urging harmonised vaccination of all children aged 6–59 months, wider maternal immunisation, better campaign timing and stronger surveillance. PMID 43129982.",
+            "ar": "إجماع خبراء إقليمي يدعو إلى توحيد تطعيم جميع الأطفال بعمر 6–59 شهرًا، وتوسيع تطعيم الحوامل، وتحسين توقيت الحملات وتعزيز الترصّد. PMID 43129982."
+          },
+          "url": "https://doi.org/10.1080/14760584.2026.2756716"
+        }
+      ]
+    },
+    {
+      "category": "papers",
+      "sourceId": "pubmed",
+      "source": "PubMed — new papers",
+      "items": [
+        {
+          "star": true,
+          "headline": {
+            "en": "SYNSTAR01 phase 3 (Lancet): EGFR-targeted ADC SYS6010 doubles PFS vs chemotherapy after EGFR-TKI failure",
+            "ar": "تجربة SYNSTAR01 من المرحلة 3 (Lancet): مقترن الجسم المضاد بالدواء SYS6010 الموجّه لـ EGFR يضاعف PFS مقارنةً بالعلاج الكيميائي بعد فشل EGFR-TKI"
+          },
+          "summary": {
+            "en": "Open-label RCT, 399 patients with EGFR-mutated advanced NSCLC progressing on TKI (China): median PFS 10.1 vs 5.7 months with pemetrexed-platinum (HR 0.36); grade ≥3 treatment-related AEs 65% vs 34%, mainly cytopenias. A likely new post-osimertinib option. PMID 43139048.",
+            "ar": "تجربة عشوائية مفتوحة شملت 399 مريضًا بـ NSCLC متقدّم حامل لطفرة EGFR بعد تطوّر المرض على TKI (الصين): متوسط PFS ‏10.1 مقابل 5.7 أشهر مع pemetrexed-platinum ‏(HR 0.36)؛ وبلغت الأحداث الضائرة من الدرجة 3 فأكثر 65% مقابل 34%، ومعظمها نقص في خلايا الدم. خيار جديد مرجَّح بعد osimertinib. PMID 43139048."
+          },
+          "url": "https://doi.org/10.1016/S0140-6736(26)02337-8"
+        },
+        {
+          "star": false,
+          "headline": {
+            "en": "COPD with FEV1 ≥90% predicted is not benign: faster FEV1 decline and more exacerbations (CHEST)",
+            "ar": "COPD مع FEV1 ‏≥90% من المتوقع ليس حميدًا: تراجع أسرع في FEV1 ونوبات تفاقم أكثر (CHEST)"
+          },
+          "summary": {
+            "en": "Community cohort of 940 people with FEV1 ≥90%: the 210 with COPD had more emphysema/air trapping, faster pre-BD FEV1 decline (−48 vs −28 mL/yr) and 22% higher exacerbation rate over 3 years than those with normal spirometry. Supports trials in this group, usually excluded. PMID 43139267.",
+            "ar": "أترابية مجتمعية من 940 شخصًا لديهم FEV1 ‏≥90%: أظهر 210 مصابين بـ COPD نفاخًا واحتباسًا هوائيًا أكثر، وتراجعًا أسرع في FEV1 قبل موسّع القصبات (−48 مقابل −28 مل/سنة)، ومعدل تفاقم أعلى بنسبة 22% خلال 3 سنوات مقارنةً بذوي قياس التنفس الطبيعي. يدعم إجراء تجارب على هذه الفئة المستبعدة عادةً. PMID 43139267."
+          },
+          "url": "https://doi.org/10.1016/j.chest.2026.11.035"
+        },
+        {
+          "star": false,
+          "headline": {
+            "en": "RCT in trauma ICU: neither HFNC nor CPAP reduced 72-h reintubation vs conventional oxygen (CHEST)",
+            "ar": "تجربة عشوائية في عناية الإصابات: لا HFNC ولا CPAP خفّضا إعادة التنبيب خلال 72 ساعة مقارنةً بالأكسجين التقليدي (CHEST)"
+          },
+          "summary": {
+            "en": "Pragmatic three-arm trial, 453 trauma patients extubated after a successful SBT: reintubation 6.7% (oxygen), 6.5% (CPAP), 9.9% (HFNC); no signal in TBI subgroup. Underpowered, but no routine benefit in this lower-risk group. PMID 43139269.",
+            "ar": "تجربة براغماتية ثلاثية الأذرع شملت 453 مريض إصابات نُزع أنبوبهم بعد نجاح اختبار التنفس التلقائي: إعادة التنبيب 6.7% (أكسجين) و6.5% (CPAP) و9.9% (HFNC)، دون فرق في فئة إصابات الدماغ. القوة الإحصائية محدودة، لكن لا فائدة روتينية في هذه الفئة الأقل خطورة. PMID 43139269."
+          },
+          "url": "https://doi.org/10.1016/j.chest.2026.11.036"
+        },
+        {
+          "star": false,
+          "headline": {
+            "en": "COMISA raises mortality 46% and MACE 52% vs OSA alone in a nationwide Taiwanese cohort (Sleep Med)",
+            "ar": "COMISA يرفع الوفيات بنسبة 46% والأحداث القلبية الكبرى بنسبة 52% مقارنةً بـ OSA وحده في أترابية وطنية تايوانية (Sleep Med)"
+          },
+          "summary": {
+            "en": "Propensity-matched cohort of 52,214 adults followed 6.3 years: comorbid insomnia + OSA had aHR 1.46 for death and 1.52 for MACE; COMISA ranked second only to age as a predictor. Argues for insomnia screening and CBT-I alongside CPAP. PMID 43138869.",
+            "ar": "أترابية مطابَقة بدرجة الميل شملت 52,214 بالغًا تُوبعوا 6.3 سنوات: ارتبط اجتماع الأرق مع OSA بنسبة خطر معدّلة 1.46 للوفاة و1.52 للأحداث القلبية الكبرى، وجاء COMISA ثانيًا بعد العمر كمؤشر تنبّؤي. يدعم تحرّي الأرق وإضافة CBT-I إلى CPAP. PMID 43138869."
+          },
+          "url": "https://doi.org/10.1016/j.sleep.2026.109412"
+        },
+        {
+          "star": false,
+          "headline": {
+            "en": "CONSTANCES: blood eosinophil/neutrophil phenotypes shift over time and track different asthma expressions (CHEST)",
+            "ar": "دراسة CONSTANCES: الأنماط الالتهابية الدموية (الحمضات/العدلات) تتغير مع الزمن وترتبط بتعبيرات مختلفة للربو (CHEST)"
+          },
+          "summary": {
+            "en": "2,691 French adults with current asthma followed ~5 years: paucigranulocytic (80%) and eosinophilic (58%) phenotypes were most stable; persistent high eosinophils linked to more attacks (OR 1.41), high neutrophils to chronic bronchitis. Supports repeated blood counts. PMID 43139272.",
+            "ar": "تابعت 2,691 بالغًا فرنسيًا مصابًا بالربو نحو 5 سنوات: كان النمطان قليل الخلايا المحببة (80%) والحمضي (58%) الأكثر ثباتًا؛ وارتبط ارتفاع الحمضات المستمر بنوبات أكثر (OR 1.41)، وارتفاع العدلات بالتهاب القصبات المزمن. يدعم تكرار تعداد الدم. PMID 43139272."
+          },
+          "url": "https://doi.org/10.1016/j.chest.2026.11.034"
+        },
+        {
+          "star": false,
+          "headline": {
+            "en": "Extremely preterm survivors have lower exercise capacity at 18 and 25 years, worst with BPD (ERJ)",
+            "ar": "الناجون من الخداج الشديد لديهم قدرة أقل على الجهد بعمر 18 و25 عامًا، وأسوأها مع BPD ‏(ERJ)"
+          },
+          "summary": {
+            "en": "Victorian cohort (born 1991–92, <28 weeks or <1000 g): peak VO2 4.1 mL/kg/min lower at 18 y and 223 m less shuttle distance at 25 y vs term controls; deficits largest in males and those with bronchopulmonary dysplasia. PMID 43132435.",
+            "ar": "أترابية فيكتوريا (مواليد 1991–1992، أقل من 28 أسبوعًا أو أقل من 1000 غ): انخفض VO2 الأقصى بمقدار 4.1 مل/كغ/د بعمر 18 عامًا وقلّت مسافة اختبار المكوك 223 م بعمر 25 عامًا مقارنةً بمواليد التمام؛ وكان العجز أكبر لدى الذكور ومن أصيبوا بخلل التنسج القصبي الرئوي. PMID 43132435."
+          },
+          "url": "https://doi.org/10.1183/13993003.01498-2026"
+        },
+        {
+          "star": false,
+          "headline": {
+            "en": "Tuberculous meningitis: most patients have subtherapeutic CSF drug levels, and low CSF rifampicin tracks poor response",
+            "ar": "التهاب السحايا السلّي: معظم المرضى لديهم مستويات دوائية دون العلاجية في السائل الدماغي الشوكي، وانخفاض rifampicin يرتبط بضعف الاستجابة"
+          },
+          "summary": {
+            "en": "Prospective PK cohort of 40 patients: only 12.5% had all first-line drugs within CSF reference ranges at week 1 and none at week 4; responders had higher CSF rifampicin and CSF/plasma ratio. Adds to the case for high-dose rifampicin in TBM. PMID 43137907.",
+            "ar": "أترابية حرائك دوائية مستقبلية من 40 مريضًا: 12.5% فقط بلغت لديهم جميع أدوية الخط الأول المستويات المرجعية في السائل الدماغي الشوكي في الأسبوع الأول، ولا أحد في الأسبوع الرابع؛ وكان لدى المستجيبين تركيز أعلى من rifampicin ونسبة أعلى إلى البلازما. يعزّز التوجّه نحو rifampicin بجرعة عالية. PMID 43137907."
+          },
+          "url": "https://doi.org/10.1007/s40262-026-01732-3"
+        },
+        {
+          "star": false,
+          "headline": {
+            "en": "Systematic review: photon-counting CT pulmonary angiography cuts dose and contrast, but diagnostic accuracy is untested",
+            "ar": "مراجعة منهجية: تصوير الشرايين الرئوية بالـ CT عدّاد الفوتونات يخفّض الجرعة والتباين، لكن دقته التشخيصية لم تُختبر بعد"
+          },
+          "summary": {
+            "en": "11 studies (1,608 patients): higher vessel attenuation and image quality, 24–46% lower CTDIvol and less iodine vs conventional CT; no study assessed PE diagnostic accuracy; certainty low–moderate. PMID 43134108.",
+            "ar": "11 دراسة (1,608 مرضى): توهين وعائي وجودة صورة أعلى، وانخفاض CTDIvol بنسبة 24–46% وكمية يود أقل مقارنةً بالـ CT التقليدي؛ ولم تقيّم أي دراسة الدقة التشخيصية للانصمام الرئوي؛ ودرجة اليقين منخفضة إلى متوسطة. PMID 43134108."
+          },
+          "url": "https://doi.org/10.1111/1754-9485.70222"
+        }
+      ]
+    },
+    {
+      "category": "websites",
+      "sourceId": "ats",
+      "source": "ATS — American Thoracic Society",
+      "items": [
+        {
+          "star": false,
+          "headline": {
+            "en": "No new updates",
+            "ar": "لا توجد تحديثات جديدة"
+          },
+          "summary": {
+            "en": "No new items found in the last 24–48 hours.",
+            "ar": "لم يُعثر على عناصر جديدة خلال آخر 24–48 ساعة."
+          },
+          "url": "https://site.thoracic.org/press-releases"
+        }
+      ]
+    },
+    {
+      "category": "websites",
+      "sourceId": "bts",
+      "source": "BTS — British Thoracic Society",
+      "items": [
+        {
+          "star": false,
+          "headline": {
+            "en": "No new updates",
+            "ar": "لا توجد تحديثات جديدة"
+          },
+          "summary": {
+            "en": "No new items found in the last 24–48 hours.",
+            "ar": "لم يُعثر على عناصر جديدة خلال آخر 24–48 ساعة."
+          },
+          "url": "https://www.brit-thoracic.org.uk"
+        }
+      ]
+    },
+    {
+      "category": "websites",
+      "sourceId": "ers",
+      "source": "ERS — European Respiratory Society",
+      "items": [
+        {
+          "star": false,
+          "headline": {
+            "en": "No new updates",
+            "ar": "لا توجد تحديثات جديدة"
+          },
+          "summary": {
+            "en": "No new items found in the last 24–48 hours.",
+            "ar": "لم يُعثر على عناصر جديدة خلال آخر 24–48 ساعة."
+          },
+          "url": "https://www.ersnet.org"
+        }
+      ]
+    },
+    {
+      "category": "websites",
+      "sourceId": "gina",
+      "source": "GINA — Global Initiative for Asthma",
+      "items": [
+        {
+          "star": false,
+          "headline": {
+            "en": "No new updates",
+            "ar": "لا توجد تحديثات جديدة"
+          },
+          "summary": {
+            "en": "No new items found in the last 24–48 hours.",
+            "ar": "لم يُعثر على عناصر جديدة خلال آخر 24–48 ساعة."
+          },
+          "url": "https://ginasthma.org/category/news/"
+        }
+      ]
+    },
+    {
+      "category": "websites",
+      "sourceId": "gold",
+      "source": "GOLD — COPD",
+      "items": [
+        {
+          "star": false,
+          "headline": {
+            "en": "No new updates",
+            "ar": "لا توجد تحديثات جديدة"
+          },
+          "summary": {
+            "en": "No new items found in the last 24–48 hours.",
+            "ar": "لم يُعثر على عناصر جديدة خلال آخر 24–48 ساعة."
+          },
+          "url": "https://goldcopd.org"
+        }
+      ]
+    }
+  ]
+}

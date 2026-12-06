@@ -1,6 +1,18 @@
 {
   "digests": [
     {
+      "id": "2026-12-06-daily-digest",
+      "date": "2026-12-06",
+      "taskId": "daily-digest",
+      "file": "2026-12-06-daily-digest.json",
+      "title": {
+        "en": "EGFR ADC doubles PFS after TKI failure (SYNSTAR01); COPD with near-normal FEV1 still declines faster",
+        "ar": "مقترن دوائي موجّه لـ EGFR يضاعف PFS بعد فشل TKI ‏(SYNSTAR01)؛ وCOPD مع FEV1 شبه طبيعي يتراجع أسرع"
+      },
+      "starCount": 1,
+      "itemCount": 15
+    },
+    {
       "id": "2026-12-05-daily-digest",
       "date": "2026-12-05",
       "taskId": "daily-digest",
