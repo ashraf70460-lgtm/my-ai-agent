@@ -1,6 +1,18 @@
 {
   "digests": [
     {
+      "id": "2026-12-07-daily-digest",
+      "date": "2026-12-07",
+      "taskId": "daily-digest",
+      "file": "2026-12-07-daily-digest.json",
+      "title": {
+        "en": "Azithromycin beats roflumilast in real-world COPD; new Chinese consensus on respiratory pathogen NGS",
+        "ar": "azithromycin يتفوق على roflumilast في COPD بالواقع العملي؛ وإجماع صيني جديد حول التسلسل الجيني لمُمرِضات الجهاز التنفسي"
+      },
+      "starCount": 1,
+      "itemCount": 11
+    },
+    {
       "id": "2026-12-06-daily-digest",
       "date": "2026-12-06",
       "taskId": "daily-digest",

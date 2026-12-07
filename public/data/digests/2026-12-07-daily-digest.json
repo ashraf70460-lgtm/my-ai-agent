@@ -1,0 +1,197 @@
+{
+  "id": "2026-12-07-daily-digest",
+  "date": "2026-12-07",
+  "taskId": "daily-digest",
+  "generatedAt": "2026-12-07T03:40:25Z",
+  "title": {
+    "en": "Azithromycin beats roflumilast in real-world COPD; new Chinese consensus on respiratory pathogen NGS",
+    "ar": "azithromycin يتفوق على roflumilast في COPD بالواقع العملي؛ وإجماع صيني جديد حول التسلسل الجيني لمُمرِضات الجهاز التنفسي"
+  },
+  "topPick": {
+    "en": "For uncontrolled COPD on triple therapy, Medicare data favour azithromycin over roflumilast (HR 0.84 for exacerbations) — useful context for the add-on choice, pending trial data.",
+    "ar": "في COPD غير المنضبط رغم العلاج الثلاثي، تُرجّح بيانات Medicare اختيار azithromycin على roflumilast (HR 0.84 للنوبات) — سياق مفيد لقرار العلاج الإضافي ريثما تتوفر بيانات التجارب."
+  },
+  "sections": [
+    {
+      "category": "guidelines",
+      "sourceId": "china-mngs",
+      "source": "Chinese modified-Delphi consensus (J Thorac Dis)",
+      "items": [
+        {
+          "star": true,
+          "headline": {
+            "en": "2026 Chinese consensus on laboratory testing and interpretation of pathogen NGS (mNGS/tNGS) in respiratory infections",
+            "ar": "إجماع خبراء صيني 2026 حول إجراء وتفسير التسلسل الجيني من الجيل التالي للمُمرِضات (mNGS/tNGS) في عدوى الجهاز التنفسي"
+          },
+          "summary": {
+            "en": "63 experts agreed 28 recommendations on test selection, specimen handling, quality control, bioinformatics, resistance markers and reporting. Core message: NGS complements conventional microbiology, and a detected organism (often from oropharyngeal carry-over or colonisation) is not proof of causation. PMID 43141720.",
+            "ar": "اتفق 63 خبيراً على 28 توصية تشمل اختيار الاختبار، والتعامل مع العينات، وضبط الجودة، والمعلوماتية الحيوية، ومؤشرات المقاومة، وكتابة التقرير. الرسالة الأساسية: التسلسل الجيني مكمّل للأحياء الدقيقة التقليدية، واكتشاف كائن ما (غالباً نتيجة التلوث من البلعوم الفموي أو الاستعمار) لا يثبت أنه المسبب. PMID 43141720."
+          },
+          "url": "https://doi.org/10.21037/jtd-2026-2464"
+        }
+      ]
+    },
+    {
+      "category": "papers",
+      "sourceId": "pubmed",
+      "source": "PubMed — new papers",
+      "items": [
+        {
+          "star": false,
+          "headline": {
+            "en": "Medicare cohort: maintenance azithromycin linked to 16% fewer exacerbations than roflumilast in uncontrolled COPD on triple therapy",
+            "ar": "دراسة أترابية من Medicare: azithromycin الوقائي ارتبط بانخفاض النوبات بنسبة 16% مقارنة بـ roflumilast في COPD غير المنضبط رغم العلاج الثلاثي"
+          },
+          "summary": {
+            "en": "Active-comparator new-user study, 1,283 propensity-matched pairs (mean age 71) with ≥1 moderate–severe exacerbation despite triple inhaled therapy. Exacerbation rate 1.71 vs 2.06 per person-year; adjusted HR 0.84 (0.75–0.94). Observational, but the only head-to-head data for this common add-on decision. PMID 43138560.",
+            "ar": "دراسة مقارنة بين مستخدمين جدد شملت 1,283 زوجاً متطابقاً بدرجة الميل (متوسط العمر 71 سنة) لديهم نوبة متوسطة إلى شديدة واحدة على الأقل رغم العلاج الاستنشاقي الثلاثي. معدل النوبات 1.71 مقابل 2.06 لكل شخص-سنة؛ نسبة الخطورة المعدّلة 0.84 (0.75–0.94). دراسة رصدية، لكنها البيانات المقارنة المباشرة الوحيدة لهذا القرار الشائع. PMID 43138560."
+          },
+          "url": "https://doi.org/10.15326/jcopdf.2026.0843"
+        },
+        {
+          "star": false,
+          "headline": {
+            "en": "Incidental pulmonary nodules in two VA systems: only the Brock model performed well; 1 in 4 cancers arose outside the index nodule (CHEST)",
+            "ar": "العقيدات الرئوية العرضية في نظامين صحيين للمحاربين القدامى: نموذج Brock وحده كان أداؤه جيداً، وربع السرطانات نشأ خارج العقيدة الأساسية (CHEST)"
+          },
+          "summary": {
+            "en": "Retrospective cohort of 2,679 patients followed ~5 years; 7.7% developed lung cancer. Brock AUC 0.91–0.92 with good calibration (Gould model weaker). 26% of cancers came from a site other than the most suspicious nodule, and 14% had a potentially consequential delayed diagnosis — supports Brock-based risk estimates plus whole-lung surveillance. PMID 43143174.",
+            "ar": "دراسة أترابية استرجاعية شملت 2,679 مريضاً تمت متابعتهم نحو 5 سنوات؛ أصيب 7.7% بسرطان الرئة. بلغ AUC لنموذج Brock ‏0.91–0.92 مع معايرة جيدة (نموذج Gould أضعف). نشأ 26% من السرطانات من موضع غير العقيدة الأكثر اشتباهاً، وتأخّر التشخيص تأخراً مؤثراً محتملاً لدى 14% — ما يدعم تقدير الخطورة بنموذج Brock مع مراقبة الرئة كاملة. PMID 43143174."
+          },
+          "url": "https://doi.org/10.1016/j.chest.2026.11.038"
+        },
+        {
+          "star": false,
+          "headline": {
+            "en": "Meta-analysis: antibody-drug conjugate–related ILD occurs in 6% overall and ~11% with trastuzumab deruxtecan",
+            "ar": "تحليل تجميعي: مرض الرئة الخلالي المرتبط بالأجسام المضادة المقترنة بالأدوية (ADC) يحدث لدى 6% إجمالاً ونحو 11% مع trastuzumab deruxtecan"
+          },
+          "summary": {
+            "en": "108 studies, 30 ADCs, 16,873 patients. Topoisomerase-I payloads (8%) and deruxtecan agents (10%) carried more risk than microtubule-inhibitor payloads (3%); sacituzumab govitecan lowest (1%); NSCLC 8%. Relevant as pulmonologists increasingly assess new infiltrates in patients on ADCs. PMID 43139330.",
+            "ar": "شمل 108 دراسات و30 دواءً من فئة ADC و16,873 مريضاً. كانت الحمولات المثبطة لـ Topoisomerase I ‏(8%) وأدوية deruxtecan ‏(10%) أعلى خطورة من حمولات مثبطات الأنيبيبات (3%)؛ وكان sacituzumab govitecan الأدنى (1%)؛ وبلغت النسبة في NSCLC ‏8%. مهم لأن أطباء الصدر يُستشارون أكثر فأكثر في الارتشاحات الجديدة لدى المرضى المعالجين بهذه الأدوية. PMID 43139330."
+          },
+          "url": "https://doi.org/10.1016/j.critrevonc.2026.105743"
+        },
+        {
+          "star": false,
+          "headline": {
+            "en": "Visceral pleural invasion worsens survival in node-negative NSCLC, but its effect depends on tumour size (CHEST)",
+            "ar": "غزو الجنبة الحشوية يسوء البقاء في NSCLC دون إصابة العقد، لكن تأثيره يعتمد على حجم الورم (CHEST)"
+          },
+          "summary": {
+            "en": "7,864 resected T1–2N0M0 tumours: VPI independently predicted worse overall (HR 1.42) and recurrence-free survival (HR 1.47); no significant effect at ≤1 cm, strongest at >1–2 cm (HR 2.27). Suggests size-specific upstaging may be more accurate in future TNM revisions. PMID 43139268.",
+            "ar": "في 7,864 ورماً مستأصلاً من المرحلة T1–2N0M0، تنبّأ VPI بشكل مستقل بسوء البقاء الإجمالي (HR 1.42) والبقاء دون نكس (HR 1.47)؛ لم يكن له أثر معنوي في الأورام ≤1 سم، وكان أقوى في الأورام >1–2 سم (HR 2.27). يشير ذلك إلى أن رفع المرحلة بحسب الحجم قد يكون أدق في مراجعات TNM القادمة. PMID 43139268."
+          },
+          "url": "https://doi.org/10.1016/j.chest.2026.11.033"
+        },
+        {
+          "star": false,
+          "headline": {
+            "en": "Systematic review: correct inhaler technique is uncommon in children with asthma, but education reliably improves it",
+            "ar": "مراجعة منهجية: إتقان استخدام البخاخ نادر لدى الأطفال المصابين بالربو، لكن التثقيف يحسّنه بثبات"
+          },
+          "summary": {
+            "en": "72 studies (ages 6–18): 20 of 43 reported correct technique in <30% of children. 77% of 43 intervention studies (teach-back, repeated reinforcement, video, school and digital programmes) improved technique, often with better control and fewer exacerbations. PMID 43129677.",
+            "ar": "شملت 72 دراسة (أعمار 6–18 سنة): أفادت 20 من 43 دراسة بأن أقل من 30% من الأطفال يستخدمون البخاخ بشكل صحيح. حسّنت 77% من 43 دراسة تدخّلية (أسلوب الشرح الراجع، والتعزيز المتكرر، والفيديو، والبرامج المدرسية والرقمية) التقنية، وغالباً مع ضبط أفضل للربو ونوبات أقل. PMID 43129677."
+          },
+          "url": "https://doi.org/10.1016/j.jacig.2026.100801"
+        }
+      ]
+    },
+    {
+      "category": "websites",
+      "sourceId": "ats",
+      "source": "ATS — American Thoracic Society",
+      "items": [
+        {
+          "star": false,
+          "headline": {
+            "en": "No new updates",
+            "ar": "لا توجد تحديثات جديدة"
+          },
+          "summary": {
+            "en": "No new items found in the last 48 hours (checked by web search; the page itself could not be opened this run).",
+            "ar": "لم يُعثر على جديد خلال آخر 48 ساعة (تم التحقق عبر البحث على الويب؛ تعذّر فتح الصفحة نفسها في هذا التشغيل)."
+          },
+          "url": "https://site.thoracic.org/press-releases"
+        }
+      ]
+    },
+    {
+      "category": "websites",
+      "sourceId": "bts",
+      "source": "BTS — British Thoracic Society",
+      "items": [
+        {
+          "star": false,
+          "headline": {
+            "en": "No new updates",
+            "ar": "لا توجد تحديثات جديدة"
+          },
+          "summary": {
+            "en": "No new items found in the last 48 hours (checked by web search; the page itself could not be opened this run).",
+            "ar": "لم يُعثر على جديد خلال آخر 48 ساعة (تم التحقق عبر البحث على الويب؛ تعذّر فتح الصفحة نفسها في هذا التشغيل)."
+          },
+          "url": "https://www.brit-thoracic.org.uk"
+        }
+      ]
+    },
+    {
+      "category": "websites",
+      "sourceId": "ers",
+      "source": "ERS — European Respiratory Society",
+      "items": [
+        {
+          "star": false,
+          "headline": {
+            "en": "No new updates",
+            "ar": "لا توجد تحديثات جديدة"
+          },
+          "summary": {
+            "en": "No new items found in the last 48 hours (checked by web search; the page itself could not be opened this run).",
+            "ar": "لم يُعثر على جديد خلال آخر 48 ساعة (تم التحقق عبر البحث على الويب؛ تعذّر فتح الصفحة نفسها في هذا التشغيل)."
+          },
+          "url": "https://www.ersnet.org"
+        }
+      ]
+    },
+    {
+      "category": "websites",
+      "sourceId": "gina",
+      "source": "GINA — Global Initiative for Asthma",
+      "items": [
+        {
+          "star": false,
+          "headline": {
+            "en": "No new updates",
+            "ar": "لا توجد تحديثات جديدة"
+          },
+          "summary": {
+            "en": "No new items found in the last 48 hours (checked by web search; the page itself could not be opened this run).",
+            "ar": "لم يُعثر على جديد خلال آخر 48 ساعة (تم التحقق عبر البحث على الويب؛ تعذّر فتح الصفحة نفسها في هذا التشغيل)."
+          },
+          "url": "https://ginasthma.org/category/news/"
+        }
+      ]
+    },
+    {
+      "category": "websites",
+      "sourceId": "gold",
+      "source": "GOLD — COPD",
+      "items": [
+        {
+          "star": false,
+          "headline": {
+            "en": "No new updates",
+            "ar": "لا توجد تحديثات جديدة"
+          },
+          "summary": {
+            "en": "No new items found in the last 48 hours (checked by web search; the page itself could not be opened this run).",
+            "ar": "لم يُعثر على جديد خلال آخر 48 ساعة (تم التحقق عبر البحث على الويب؛ تعذّر فتح الصفحة نفسها في هذا التشغيل)."
+          },
+          "url": "https://goldcopd.org"
+        }
+      ]
+    }
+  ]
+}
