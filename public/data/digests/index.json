@@ -1,6 +1,18 @@
 {
   "digests": [
     {
+      "id": "2026-12-08-daily-digest",
+      "date": "2026-12-08",
+      "taskId": "daily-digest",
+      "file": "2026-12-08-daily-digest.json",
+      "title": {
+        "en": "New Chinese CAP and cough guidelines; tiotropium helps mild COPD with poor ventilatory efficiency",
+        "ar": "إرشادات صينية جديدة للالتهاب الرئوي المكتسب والسعال؛ وtiotropium يفيد COPD الخفيف مع ضعف الكفاءة التهوية"
+      },
+      "starCount": 3,
+      "itemCount": 14
+    },
+    {
       "id": "2026-12-07-daily-digest",
       "date": "2026-12-07",
       "taskId": "daily-digest",

@@ -1,0 +1,247 @@
+{
+  "id": "2026-12-08-daily-digest",
+  "date": "2026-12-08",
+  "taskId": "daily-digest",
+  "generatedAt": "2026-12-08T03:39:56Z",
+  "title": {
+    "en": "New Chinese CAP and cough guidelines; tiotropium helps mild COPD with poor ventilatory efficiency",
+    "ar": "إرشادات صينية جديدة للالتهاب الرئوي المكتسب والسعال؛ وtiotropium يفيد COPD الخفيف مع ضعف الكفاءة التهوية"
+  },
+  "topPick": {
+    "en": "Chinese Thoracic Society 2026 CAP guideline — a full revision with updated empiric regimens, molecular diagnostics and post-discharge follow-up.",
+    "ar": "إرشادات الجمعية الصينية لأمراض الصدر 2026 للالتهاب الرئوي المكتسب — مراجعة شاملة بأنظمة علاج تجريبية محدّثة وتشخيص جزيئي ومتابعة بعد الخروج."
+  },
+  "sections": [
+    {
+      "category": "guidelines",
+      "sourceId": "cts-cap",
+      "source": "Chinese Thoracic Society (Zhonghua Jie He He Hu Xi Za Zhi)",
+      "items": [
+        {
+          "star": true,
+          "headline": {
+            "en": "Chinese Thoracic Society 2026 guideline on adult community-acquired pneumonia",
+            "ar": "إرشادات الجمعية الصينية لأمراض الصدر 2026 لعلاج الالتهاب الرئوي المكتسب من المجتمع لدى البالغين"
+          },
+          "summary": {
+            "en": "Full revision of the 2016 guideline: 41 key questions spanning prevention, diagnosis, treatment and long-term follow-up; proposes a three-tier prevention model, standardises use of molecular pathogen tests, updates empiric regimens with newer anti-infectives, and adds monitoring of extrapulmonary (e.g. cardiovascular) complications. PMID 43144860.",
+            "ar": "مراجعة شاملة لإرشادات 2016: 41 سؤالًا سريريًا تغطي الوقاية والتشخيص والعلاج والمتابعة طويلة الأمد؛ تقترح نموذج وقاية ثلاثي المستويات، وتوحّد استخدام الاختبارات الجزيئية للمُمرِضات، وتحدّث الأنظمة العلاجية التجريبية بالمضادات الحديثة، وتضيف مراقبة المضاعفات خارج الرئة (كالقلبية الوعائية). PMID 43144860."
+          },
+          "url": "https://doi.org/10.3760/cma.j.cn112147-20260930-00594"
+        }
+      ]
+    },
+    {
+      "category": "guidelines",
+      "sourceId": "cts-cough",
+      "source": "Chinese Thoracic Society (Zhonghua Jie He He Hu Xi Za Zhi)",
+      "items": [
+        {
+          "star": true,
+          "headline": {
+            "en": "Chinese national guideline on cough, 2026 edition",
+            "ar": "الإرشادات الوطنية الصينية لتشخيص السعال وعلاجه، إصدار 2026"
+          },
+          "summary": {
+            "en": "Update of the 2021 guideline, streamlined to 28 recommendations; new content on cough reflex sensitivity assessment, management of refractory chronic cough, and principles for antitussive and antibiotic use in children with chronic cough. PMID 43144861.",
+            "ar": "تحديث لإرشادات 2021 مُختصر إلى 28 توصية؛ يتضمن محتوى جديدًا حول تقييم حساسية منعكس السعال، وعلاج السعال المزمن المعنّد، ومبادئ استخدام مثبطات السعال والمضادات الحيوية لدى الأطفال المصابين بسعال مزمن. PMID 43144861."
+          },
+          "url": "https://doi.org/10.3760/cma.j.cn112147-20260820-00492"
+        }
+      ]
+    },
+    {
+      "category": "guidelines",
+      "sourceId": "idsa",
+      "source": "IDSA (Clin Infect Dis)",
+      "items": [
+        {
+          "star": true,
+          "headline": {
+            "en": "IDSA 2026 focused update: antivirals for mild–moderate COVID-19 in infants, children and adolescents",
+            "ar": "تحديث IDSA المركّز 2026: مضادات الفيروسات لـ COVID-19 الخفيف إلى المتوسط لدى الرضّع والأطفال والمراهقين"
+          },
+          "summary": {
+            "en": "Eight new GRADE-based recommendations on nirmatrelvir/ritonavir and remdesivir in paediatric outpatients with mild to moderate COVID-19. Relevant mainly to paediatric and transition clinics. PMID 43147590.",
+            "ar": "ثماني توصيات جديدة مبنية على منهجية GRADE حول استخدام nirmatrelvir/ritonavir وremdesivir لدى الأطفال المصابين بـ COVID-19 الخفيف إلى المتوسط. تهمّ أساسًا عيادات الأطفال وعيادات الانتقال إلى رعاية البالغين. PMID 43147590."
+          },
+          "url": "https://doi.org/10.1093/cid/ciag616"
+        }
+      ]
+    },
+    {
+      "category": "papers",
+      "sourceId": "pubmed",
+      "source": "PubMed — new papers",
+      "items": [
+        {
+          "star": false,
+          "headline": {
+            "en": "Crossover RCT: roflumilast does not improve quality of life in bronchiectasis but raises FVC (Lung)",
+            "ar": "تجربة عشوائية تبادلية: roflumilast لا يحسّن جودة الحياة في توسع القصبات لكنه يرفع FVC ‏(Lung)"
+          },
+          "summary": {
+            "en": "Double-blind placebo-controlled crossover trial in Brazil (30 randomised, 22 completed; 12 weeks per arm) in non-CF bronchiectasis. No SGRQ benefit (−2.1 points, p=0.50), but FVC improved by 170 mL (95% CI 30–309); more fatigue and GI side effects. Small and short — no case yet for routine use. PMID 43147331.",
+            "ar": "تجربة مزدوجة التعمية تبادلية مقابل الدواء الوهمي في البرازيل (30 مريضًا عُشوائيًا، أكمل 22؛ 12 أسبوعًا لكل ذراع) في توسع القصبات غير الناتج عن التليف الكيسي. لا فائدة في SGRQ ‏(−2.1 نقطة، p=0.50)، لكن تحسّن FVC بمقدار 170 مل (95% CI ‏30–309)؛ مع زيادة الإرهاق والأعراض الهضمية. دراسة صغيرة وقصيرة — لا تدعم الاستخدام الروتيني بعد. PMID 43147331."
+          },
+          "url": "https://doi.org/10.1007/s00408-026-00969-w"
+        },
+        {
+          "star": false,
+          "headline": {
+            "en": "Tie-COPD secondary analysis: tiotropium cuts exacerbations by 65% in mild–moderate COPD with poor ventilatory efficiency",
+            "ar": "تحليل ثانوي لـ Tie-COPD: tiotropium يخفض التفاقمات 65% في COPD الخفيف–المتوسط مع ضعف الكفاءة التهوية"
+          },
+          "summary": {
+            "en": "In 122 patients with nadir VE/VCO2 ≥ ULN on CPET, tiotropium vs placebo gave +183 mL pre-BD FEV1 at 24 months and an exacerbation rate ratio of 0.35 (0.22–0.58); FEV1 decline 39 vs 67 mL/yr (p=0.07). Supports early LAMA in a CPET-defined high-risk subgroup; post-hoc, small. PMID 43141900.",
+            "ar": "لدى 122 مريضًا لديهم أدنى VE/VCO2 ≥ الحد الأعلى للطبيعي في CPET، أعطى tiotropium مقابل الدواء الوهمي زيادة 183 مل في FEV1 قبل موسّع القصبات عند 24 شهرًا، ونسبة معدل تفاقمات 0.35 ‏(0.22–0.58)؛ وتراجع FEV1 بمعدل 39 مقابل 67 مل/سنة (p=0.07). يدعم البدء المبكر بـ LAMA في فئة عالية الخطورة تُحدَّد بـ CPET؛ تحليل لاحق وعيّنة صغيرة. PMID 43141900."
+          },
+          "url": "https://doi.org/10.2147/COPD.S637420"
+        },
+        {
+          "star": false,
+          "headline": {
+            "en": "Meta-analysis of 20 RCTs: remote monitoring trims COPD admissions, with low certainty",
+            "ar": "تحليل تلوي لـ 20 تجربة عشوائية: المراقبة عن بُعد تقلّل دخول المستشفى في COPD بيقين منخفض"
+          },
+          "summary": {
+            "en": "Remote health monitoring plus usual care reduced COPD-related hospitalisation counts (RR 0.77, 0.64–0.92; low certainty; trim-and-fill 0.87, non-significant) but not the proportion admitted at least once (RR 0.84) or disease-specific QoL. Value depends on programme design and team response capacity. PMID 43145852.",
+            "ar": "خفّضت المراقبة الصحية عن بُعد مع الرعاية المعتادة عدد مرات الدخول المرتبطة بـ COPD ‏(RR 0.77؛ 0.64–0.92؛ يقين منخفض؛ وبعد تصحيح trim-and-fill ‏0.87 غير دال)، لكنها لم تقلّل نسبة من دخلوا مرة واحدة على الأقل (RR 0.84) ولا جودة الحياة النوعية. تعتمد الفائدة على تصميم البرنامج وقدرة الفريق على الاستجابة. PMID 43145852."
+          },
+          "url": "https://doi.org/10.1111/crj.70257"
+        },
+        {
+          "star": false,
+          "headline": {
+            "en": "Lung ultrasound (≥5 B-lines) is a good rule-out screen for RA-associated ILD (meta-analysis)",
+            "ar": "الموجات فوق الصوتية للرئة (≥5 خطوط B) أداة جيدة لاستبعاد ILD المرتبط بالتهاب المفاصل الروماتويدي (تحليل تلوي)"
+          },
+          "summary": {
+            "en": "14 studies vs HRCT: pooled sensitivity 84%, specificity 76%, AUC 0.86, LR− 0.21. Useful as a bedside screen in RA clinics; a positive scan still needs HRCT. PMID 43145474.",
+            "ar": "14 دراسة مقارنة بـ HRCT: الحساسية المجمّعة 84%، والنوعية 76%، وAUC ‏0.86، وLR− ‏0.21. مفيدة كأداة فحص سريري في عيادات الروماتويد؛ والنتيجة الإيجابية تتطلب تأكيدًا بـ HRCT. PMID 43145474."
+          },
+          "url": "https://doi.org/10.1186/s13075-026-03890-y"
+        },
+        {
+          "star": false,
+          "headline": {
+            "en": "Meta-analysis: about three-quarters of severe asthma is type 2–high, but prevalence varies by definition",
+            "ar": "تحليل تلوي: نحو ثلاثة أرباع حالات الربو الشديد من النمط T2 المرتفع، مع تفاوت حسب التعريف"
+          },
+          "summary": {
+            "en": "52 studies: T2 prevalence 77% with composite criteria, 71% by blood eosinophils, 64% by FeNO and 48% by sputum eosinophils alone; extreme heterogeneity. Reinforces using more than one biomarker, repeated, before labelling T2-low. PMID 43134443.",
+            "ar": "52 دراسة: انتشار النمط T2 ‏77% بالمعايير المركّبة، و71% بحسب الحمضات في الدم، و64% بحسب FeNO، و48% بحسب حمضات القشع وحدها؛ مع تباين شديد. يؤكد ضرورة استخدام أكثر من مؤشر حيوي ومع التكرار قبل تصنيف المريض T2 منخفض. PMID 43134443."
+          },
+          "url": "https://doi.org/10.3389/fimmu.2026.1989771"
+        },
+        {
+          "star": false,
+          "headline": {
+            "en": "Depression roughly triples the odds of non-adherence and poor outcomes in TB treatment (meta-analysis)",
+            "ar": "الاكتئاب يضاعف تقريبًا ثلاث مرات احتمال عدم الالتزام وسوء النتائج في علاج السل (تحليل تلوي)"
+          },
+          "summary": {
+            "en": "13 observational studies: depression linked to unfavourable end-of-treatment outcomes (OR 3.66) and non-compliance (adjusted OR 3.48, I² 0%). Supports routine depression screening in TB programmes. PMID 43133385.",
+            "ar": "13 دراسة رصدية: ارتبط الاكتئاب بنتائج علاجية غير مواتية (OR 3.66) وبعدم الالتزام (OR المعدّل 3.48، I² ‏0%). يدعم الفحص الروتيني للاكتئاب ضمن برامج السل. PMID 43133385."
+          },
+          "url": "https://doi.org/10.1186/s12888-026-08627-4"
+        }
+      ]
+    },
+    {
+      "category": "websites",
+      "sourceId": "ats",
+      "source": "ATS — American Thoracic Society",
+      "items": [
+        {
+          "star": false,
+          "headline": {
+            "en": "No new updates",
+            "ar": "لا تحديثات جديدة"
+          },
+          "summary": {
+            "en": "No new items found on this site in the last 24–48 h.",
+            "ar": "لم تُرصد مواد جديدة على هذا الموقع خلال آخر 24–48 ساعة."
+          },
+          "url": "https://site.thoracic.org/press-releases"
+        }
+      ]
+    },
+    {
+      "category": "websites",
+      "sourceId": "bts",
+      "source": "BTS — British Thoracic Society",
+      "items": [
+        {
+          "star": false,
+          "headline": {
+            "en": "No new updates",
+            "ar": "لا تحديثات جديدة"
+          },
+          "summary": {
+            "en": "No new items found on this site in the last 24–48 h.",
+            "ar": "لم تُرصد مواد جديدة على هذا الموقع خلال آخر 24–48 ساعة."
+          },
+          "url": "https://www.brit-thoracic.org.uk"
+        }
+      ]
+    },
+    {
+      "category": "websites",
+      "sourceId": "ers",
+      "source": "ERS — European Respiratory Society",
+      "items": [
+        {
+          "star": false,
+          "headline": {
+            "en": "No new updates",
+            "ar": "لا تحديثات جديدة"
+          },
+          "summary": {
+            "en": "No new items found on this site in the last 24–48 h.",
+            "ar": "لم تُرصد مواد جديدة على هذا الموقع خلال آخر 24–48 ساعة."
+          },
+          "url": "https://www.ersnet.org"
+        }
+      ]
+    },
+    {
+      "category": "websites",
+      "sourceId": "gina",
+      "source": "GINA — Global Initiative for Asthma",
+      "items": [
+        {
+          "star": false,
+          "headline": {
+            "en": "No new updates",
+            "ar": "لا تحديثات جديدة"
+          },
+          "summary": {
+            "en": "No new items found on this site in the last 24–48 h.",
+            "ar": "لم تُرصد مواد جديدة على هذا الموقع خلال آخر 24–48 ساعة."
+          },
+          "url": "https://ginasthma.org/category/news/"
+        }
+      ]
+    },
+    {
+      "category": "websites",
+      "sourceId": "gold",
+      "source": "GOLD — COPD",
+      "items": [
+        {
+          "star": false,
+          "headline": {
+            "en": "No new updates",
+            "ar": "لا تحديثات جديدة"
+          },
+          "summary": {
+            "en": "No new items found on this site in the last 24–48 h.",
+            "ar": "لم تُرصد مواد جديدة على هذا الموقع خلال آخر 24–48 ساعة."
+          },
+          "url": "https://goldcopd.org"
+        }
+      ]
+    }
+  ]
+}
