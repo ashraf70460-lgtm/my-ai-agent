@@ -1,0 +1,221 @@
+{
+  "id": "2026-12-09-daily-digest",
+  "date": "2026-12-09",
+  "taskId": "daily-digest",
+  "generatedAt": "2026-12-09T03:40:34Z",
+  "title": {
+    "en": "Stopping asthma biologics: 1 in 3 relapse within a year; sex differences in severe asthma (U-BIOPRED)",
+    "ar": "إيقاف العلاجات البيولوجية للربو: ثلث المرضى ينتكسون خلال عام؛ وفروق بين الجنسين في الربو الشديد (U-BIOPRED)"
+  },
+  "topPick": {
+    "en": "Biologic withdrawal in severe asthma: about one-third of responders exacerbate within 12 months of stopping, but nearly all regain control on restarting — supervised, stepwise interval extension looks safer than abrupt discontinuation or dose cuts.",
+    "ar": "سحب العلاج البيولوجي في الربو الشديد: نحو ثلث المستجيبين يصابون بنوبة خلال 12 شهرًا من الإيقاف، لكن جميعهم تقريبًا يستعيدون السيطرة عند إعادة العلاج؛ ويبدو تمديد الفاصل بين الجرعات تدريجيًا تحت الإشراف أكثر أمانًا من الإيقاف المفاجئ أو خفض الجرعة."
+  },
+  "sections": [
+    {
+      "category": "guidelines",
+      "sourceId": "guidelines-scan",
+      "source": "Guidelines scan (PubMed + web)",
+      "items": [
+        {
+          "star": false,
+          "headline": {
+            "en": "No new respiratory guidelines beyond those already reported this week",
+            "ar": "لا إرشادات تنفسية جديدة غير تلك التي وردت في تقارير هذا الأسبوع"
+          },
+          "summary": {
+            "en": "The PubMed and web scan for 1–9 December found only items already covered (Chinese CAP and cough guidelines, IDSA paediatric COVID-19 update, 2026 AHA/ACC acute PE guideline summary, Chinese ARDS-trial and pathogen-NGS consensus statements).",
+            "ar": "لم يكشف مسح PubMed والويب للفترة من 1 إلى 9 ديسمبر إلا عن عناصر سبق عرضها (إرشادات CAP والسعال الصينية، وتحديث IDSA بشأن COVID-19 لدى الأطفال، وملخّص إرشادات AHA/ACC 2026 للانصمام الرئوي الحاد، وبيانا الإجماع الصينيان حول تجارب ARDS وتسلسل NGS للعوامل الممرضة)."
+          },
+          "url": "https://pubmed.ncbi.nlm.nih.gov/?term=%28%22Practice+Guideline%22%5Bpt%5D+OR+guideline%5Bti%5D%29+AND+respiratory"
+        }
+      ]
+    },
+    {
+      "category": "papers",
+      "sourceId": "pubmed",
+      "source": "PubMed — new papers",
+      "items": [
+        {
+          "star": false,
+          "headline": {
+            "en": "Meta-analysis: about 1 in 3 adults relapse within a year of stopping a severe-asthma biologic, but control is almost always regained (J Asthma)",
+            "ar": "تحليل تجميعي: نحو ثلث البالغين ينتكسون خلال عام من إيقاف العلاج البيولوجي للربو الشديد، لكن السيطرة تُستعاد في الغالب (J Asthma)"
+          },
+          "summary": {
+            "en": "21 studies (18 on discontinuation, 6153 patients). Pooled exacerbation rate after stopping was 38% at 12 months (35% at 24 months); two RCTs confirmed higher risk (RR 1.29 and 1.59). 42 of 46 who restarted regained control; neither remission nor eosinophils predicted relapse. Interval extension looked better tolerated than dose reduction. Very low GRADE certainty, mostly omalizumab data. PMID 43147152.",
+            "ar": "21 دراسة (18 منها عن الإيقاف، 6153 مريضًا). بلغ معدل النوبات المجمّع بعد الإيقاف 38% عند 12 شهرًا (35% عند 24 شهرًا)، وأكدت تجربتان معشّاتان ارتفاع الخطر (RR 1.29 و1.59). استعاد 42 من أصل 46 مريضًا أعادوا العلاج السيطرة، ولم تتنبأ الهدأة ولا الحمضات بالانتكاس. بدا تمديد الفاصل بين الجرعات أفضل تحمّلًا من خفض الجرعة. اليقين منخفض جدًا وفق GRADE، ومعظم البيانات عن omalizumab. PMID 43147152."
+          },
+          "url": "https://doi.org/10.1080/02770903.2026.2776534"
+        },
+        {
+          "star": false,
+          "headline": {
+            "en": "U-BIOPRED multi-omics: women with severe asthma have more exacerbations and adaptive-immune activation; men have worse lung function (ERJ)",
+            "ar": "دراسة U-BIOPRED متعددة الأوميكس: النساء المصابات بالربو الشديد لديهن نوبات أكثر وتنشيط مناعي تكيّفي أكبر، والرجال وظيفة رئوية أسوأ (ERJ)"
+          },
+          "summary": {
+            "en": "568 non-smoking adults with bronchial, blood, urine and sputum omics, validated in RASP-UK and Leicester. In severe asthma, women had more exacerbations, symptoms and comorbidities (GORD, rhinitis, psychiatric), epithelial remodelling with impaired ciliary/mitochondrial function, higher TSLP and CCL11, and more Haemophilus/Moraxella; men had lower FEV1. Supports sex-aware phenotyping. PMID 43149339.",
+            "ar": "شملت 568 بالغًا غير مدخّن مع تحليل أوميكس للخزعات القصبية والدم والبول والقشع، مع تحقّق في مجموعتي RASP-UK وLeicester. في الربو الشديد كانت لدى النساء نوبات وأعراض ومراضات مصاحبة أكثر (الارتجاع المعدي المريئي، التهاب الأنف، الاضطرابات النفسية)، وإعادة تشكّل ظهاري مع خلل في وظيفة الأهداب والمتقدّرات، وارتفاع TSLP وCCL11، ووفرة أعلى من Haemophilus وMoraxella، بينما كان FEV1 أدنى لدى الرجال. تدعم النتائج مراعاة الجنس في تحديد النمط الظاهري. PMID 43149339."
+          },
+          "url": "https://doi.org/10.1183/13993003.00635-2026"
+        },
+        {
+          "star": false,
+          "headline": {
+            "en": "Linezolid-containing DR-TB regimens triple the risk of peripheral neuropathy (meta-analysis)",
+            "ar": "الأنظمة المحتوية على linezolid لعلاج السل المقاوم تضاعف خطر الاعتلال العصبي المحيطي ثلاث مرات (تحليل تجميعي)"
+          },
+          "summary": {
+            "en": "10 controlled studies, 2685 patients: any-grade peripheral neuropathy RR 3.06 (95% CI 1.73–5.41) vs control regimens, with no significant rise in grade 3–4 neuropathy; optic neuropathy showed a non-significant trend (RR 4.38). Reinforces scheduled neurological and visual monitoring during BPaL/BPaLM-type therapy. PMID 43151710.",
+            "ar": "10 دراسات مضبوطة شملت 2685 مريضًا: ارتفع خطر الاعتلال العصبي المحيطي بأي درجة (RR 3.06، فاصل الثقة 95%: 1.73–5.41) مقارنة بالأنظمة الضابطة، دون زيادة معنوية في الدرجتين 3–4، مع اتجاه غير معنوي لاعتلال العصب البصري (RR 4.38). يعزّز ذلك ضرورة المراقبة العصبية والبصرية المنتظمة أثناء أنظمة BPaL/BPaLM. PMID 43151710."
+          },
+          "url": "https://doi.org/10.1016/j.jctube.2026.100651"
+        },
+        {
+          "star": false,
+          "headline": {
+            "en": "Pulmonary TB survivors keep excess mortality for a decade after diagnosis (Epidemiology, matched Taiwanese cohort)",
+            "ar": "الناجون من السل الرئوي يبقون معرّضين لوفيات زائدة لعقد بعد التشخيص (Epidemiology، مجموعة تايوانية متطابقة)"
+          },
+          "summary": {
+            "en": "2038 TB patients vs 6114 controls matched for age, sex, BMI, comorbidities, smoking and education. Mortality hazard was 7.8-fold in year 1 and 1.4–2.1-fold in years 2–10, a 17-point fall in 10-year survival, one-third of it after the first year. Argues for post-TB follow-up of lung and cardiovascular health. PMID 43148174.",
+            "ar": "قارنت 2038 مريضًا بالسل بـ6114 شاهدًا متطابقين في العمر والجنس وBMI والمراضات والتدخين والتعليم. كان خطر الوفاة أعلى 7.8 مرة في السنة الأولى و1.4–2.1 مرة في السنوات 2–10، أي انخفاض البقاء لعشر سنوات بمقدار 17 نقطة مئوية، ثلثها بعد السنة الأولى. يدعم ذلك متابعة صحة الرئة والقلب بعد السل. PMID 43148174."
+          },
+          "url": "https://doi.org/10.1097/EDE.0000000000002069"
+        },
+        {
+          "star": false,
+          "headline": {
+            "en": "Adjunctive aspirin in tuberculous meningitis: fewer MRI infarcts but no proven mortality benefit (updated meta-analysis)",
+            "ar": "الأسبرين المساعد في التهاب السحايا السلي: احتشاءات أقل بالرنين دون فائدة مثبتة على الوفيات (تحليل تجميعي محدَّث)"
+          },
+          "summary": {
+            "en": "6 RCTs (757 patients). Mortality RR 0.71 (95% CI 0.49–1.02, low certainty); new MRI infarcts RR 0.61 (0.38–0.99, 3 trials); no clear effect on disability or bleeding. Evidence remains insufficient to make aspirin routine. PMID 43146839.",
+            "ar": "6 تجارب معشّاة (757 مريضًا). نسبة خطر الوفاة 0.71 (فاصل الثقة 95%: 0.49–1.02، يقين منخفض)، والاحتشاءات الجديدة بالرنين 0.61 (0.38–0.99، من 3 تجارب)، دون أثر واضح على الإعاقة أو النزف. الأدلة غير كافية لجعل الأسبرين علاجًا روتينيًا. PMID 43146839."
+          },
+          "url": "https://doi.org/10.4103/neurol-india.Neurol-India-D-26-00445"
+        },
+        {
+          "star": false,
+          "headline": {
+            "en": "AJRCCM review: weaning-induced pulmonary oedema causes up to a third of weaning failures",
+            "ar": "مراجعة في AJRCCM: الوذمة الرئوية الناجمة عن الفطام مسؤولة عن نحو ثلث حالات فشل الفطام"
+          },
+          "summary": {
+            "en": "Narrative review of mechanisms (negative intrathoracic pressure, adrenergic stress), key risk factors (COPD, pre-existing heart disease), bedside diagnosis (echocardiography, BNP, haemoconcentration, lung ultrasound) and management centred on negative fluid balance, with nitrates as an option. Useful for ICU weaning in COPD. PMID 43152628.",
+            "ar": "مراجعة سردية للآليات (الضغط السلبي داخل الصدر والإجهاد الأدريناليني)، وعوامل الخطر الرئيسة (COPD وأمراض القلب السابقة)، والتشخيص بجانب السرير (تخطيط صدى القلب، BNP، تركيز الدم، الموجات فوق الصوتية للرئة)، والعلاج القائم على توازن سوائل سلبي مع النترات خيارًا. مفيدة لفطام مرضى COPD في العناية المركزة. PMID 43152628."
+          },
+          "url": "https://doi.org/10.1093/ajrccm/aamag614"
+        },
+        {
+          "star": false,
+          "headline": {
+            "en": "Chinese PCD referral cohort: 130 confirmed cases, 64 novel variants and a sizeable diagnostic grey zone (PLoS Med)",
+            "ar": "مجموعة صينية لخلل الحركة الهدبية الأولي: 130 حالة مؤكدة و64 متغيرًا جديدًا ومنطقة رمادية تشخيصية واسعة (PLoS Med)"
+          },
+          "summary": {
+            "en": "651 suspected patients assessed with TEM, high-speed video microscopy and exome sequencing under the 2025 ERS/ATS PCD guideline: 155 met diagnostic categories and 37 more were 'probable'. Situs inversus ~40% and hearing loss ~39%; gene distribution differed from Western cohorts. Highlights the value of combined testing. PMID 43153480.",
+            "ar": "قُيّم 651 مريضًا مشتبهًا بالمجهر الإلكتروني النافذ والتصوير المجهري عالي السرعة وتسلسل الإكسوم وفق إرشادات ERS/ATS 2025: استوفى 155 فئات التشخيص، وصُنّف 37 آخرون «محتملين». بلغ انقلاب الأحشاء نحو 40% وضعف السمع نحو 39%، واختلف توزيع الجينات عن المجموعات الغربية. تبرز الدراسة قيمة الجمع بين الفحوص. PMID 43153480."
+          },
+          "url": "https://doi.org/10.1371/journal.pmed.1005041"
+        }
+      ]
+    },
+    {
+      "category": "websites",
+      "sourceId": "ats",
+      "source": "ATS — American Thoracic Society",
+      "items": [
+        {
+          "star": false,
+          "headline": {
+            "en": "No new updates",
+            "ar": "لا توجد تحديثات جديدة"
+          },
+          "summary": {
+            "en": "No new items from the last 48 hours were found (site could not be read directly this run; web search showed nothing new).",
+            "ar": "لم يُعثر على عناصر جديدة خلال آخر 48 ساعة (تعذّرت قراءة الموقع مباشرةً في هذه الدورة، ولم يُظهر البحث على الويب أي جديد)."
+          },
+          "url": "https://site.thoracic.org/press-releases"
+        }
+      ]
+    },
+    {
+      "category": "websites",
+      "sourceId": "bts",
+      "source": "BTS — British Thoracic Society",
+      "items": [
+        {
+          "star": false,
+          "headline": {
+            "en": "No new updates",
+            "ar": "لا توجد تحديثات جديدة"
+          },
+          "summary": {
+            "en": "No new items from the last 48 hours were found (site could not be read directly this run; web search showed nothing new).",
+            "ar": "لم يُعثر على عناصر جديدة خلال آخر 48 ساعة (تعذّرت قراءة الموقع مباشرةً في هذه الدورة، ولم يُظهر البحث على الويب أي جديد)."
+          },
+          "url": "https://www.brit-thoracic.org.uk"
+        }
+      ]
+    },
+    {
+      "category": "websites",
+      "sourceId": "ers",
+      "source": "ERS — European Respiratory Society",
+      "items": [
+        {
+          "star": false,
+          "headline": {
+            "en": "No new updates",
+            "ar": "لا توجد تحديثات جديدة"
+          },
+          "summary": {
+            "en": "No new items from the last 48 hours were found (site could not be read directly this run; web search showed nothing new).",
+            "ar": "لم يُعثر على عناصر جديدة خلال آخر 48 ساعة (تعذّرت قراءة الموقع مباشرةً في هذه الدورة، ولم يُظهر البحث على الويب أي جديد)."
+          },
+          "url": "https://www.ersnet.org"
+        }
+      ]
+    },
+    {
+      "category": "websites",
+      "sourceId": "gina",
+      "source": "GINA — Global Initiative for Asthma",
+      "items": [
+        {
+          "star": false,
+          "headline": {
+            "en": "No new updates",
+            "ar": "لا توجد تحديثات جديدة"
+          },
+          "summary": {
+            "en": "No new items from the last 48 hours were found (site could not be read directly this run; web search showed nothing new).",
+            "ar": "لم يُعثر على عناصر جديدة خلال آخر 48 ساعة (تعذّرت قراءة الموقع مباشرةً في هذه الدورة، ولم يُظهر البحث على الويب أي جديد)."
+          },
+          "url": "https://ginasthma.org/category/news/"
+        }
+      ]
+    },
+    {
+      "category": "websites",
+      "sourceId": "gold",
+      "source": "GOLD — COPD",
+      "items": [
+        {
+          "star": false,
+          "headline": {
+            "en": "No new updates",
+            "ar": "لا توجد تحديثات جديدة"
+          },
+          "summary": {
+            "en": "No new items from the last 48 hours were found (site could not be read directly this run; web search showed nothing new).",
+            "ar": "لم يُعثر على عناصر جديدة خلال آخر 48 ساعة (تعذّرت قراءة الموقع مباشرةً في هذه الدورة، ولم يُظهر البحث على الويب أي جديد)."
+          },
+          "url": "https://goldcopd.org"
+        }
+      ]
+    }
+  ]
+}

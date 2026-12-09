@@ -1,6 +1,18 @@
 {
   "digests": [
     {
+      "id": "2026-12-09-daily-digest",
+      "date": "2026-12-09",
+      "taskId": "daily-digest",
+      "file": "2026-12-09-daily-digest.json",
+      "title": {
+        "en": "Stopping asthma biologics: 1 in 3 relapse within a year; sex differences in severe asthma (U-BIOPRED)",
+        "ar": "إيقاف العلاجات البيولوجية للربو: ثلث المرضى ينتكسون خلال عام؛ وفروق بين الجنسين في الربو الشديد (U-BIOPRED)"
+      },
+      "starCount": 0,
+      "itemCount": 13
+    },
+    {
       "id": "2026-12-08-daily-digest",
       "date": "2026-12-08",
       "taskId": "daily-digest",
