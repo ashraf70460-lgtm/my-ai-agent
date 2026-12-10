@@ -1,0 +1,232 @@
+{
+  "id": "2026-12-10-daily-digest",
+  "date": "2026-12-10",
+  "taskId": "daily-digest",
+  "generatedAt": "2026-12-10T03:40:00Z",
+  "title": {
+    "en": "GOLD Science Committee report on mild (GOLD-1) COPD; BPA plus riociguat beats riociguat alone in CTEPH",
+    "ar": "تقرير اللجنة العلمية لـ GOLD حول COPD الخفيف (GOLD-1)؛ وBPA مع riociguat يتفوّق على riociguat وحده في CTEPH"
+  },
+  "topPick": {
+    "en": "GOLD Science Committee (Lancet Respir Med): GOLD-1 COPD is often symptomatic and exacerbation-prone. Give all patients smoking-cessation support and vaccines, start a LAMA when symptoms are low, follow standard GOLD treatment for high symptoms or exacerbations, and repeat spirometry every year.",
+    "ar": "اللجنة العلمية لـ GOLD (Lancet Respir Med): مرضى COPD من الدرجة GOLD-1 كثيرًا ما تكون لديهم أعراض ونوبات تفاقم. يُقدَّم لجميع المرضى دعم الإقلاع عن التدخين واللقاحات، ويُبدأ بـ LAMA عند قلة الأعراض، وتُتَّبع توصيات GOLD المعتادة عند شدة الأعراض أو وجود نوبات تفاقم، مع إعادة قياس التنفس سنويًا."
+  },
+  "sections": [
+    {
+      "category": "guidelines",
+      "sourceId": "gold-science",
+      "source": "GOLD Science Committee (Lancet Respir Med)",
+      "items": [
+        {
+          "star": true,
+          "headline": {
+            "en": "GOLD Science Committee report: managing COPD with mild airflow obstruction (GOLD-1)",
+            "ar": "تقرير اللجنة العلمية لـ GOLD: علاج COPD مع انسداد خفيف في مجرى الهواء (GOLD-1)"
+          },
+          "summary": {
+            "en": "Report with a systematic review on FEV1 ≥80% COPD. Many such patients have symptoms, exacerbations and structural changes out of proportion to their spirometry. Recommendations: smoking cessation and vaccines for all; initial LAMA monotherapy if symptom burden is low; standard GOLD pathway if symptoms are high or exacerbations occur; annual spirometry to track progression or reversal. PMID 43154164.",
+            "ar": "تقرير مع مراجعة منهجية حول COPD مع FEV1 ≥80%. كثير من هؤلاء المرضى لديهم أعراض ونوبات تفاقم وتغيّرات بنيوية أكبر مما يوحي به قياس التنفس. التوصيات: الإقلاع عن التدخين واللقاحات للجميع؛ وعلاج أولي أحادي بـ LAMA عند قلة الأعراض؛ واتباع مسار GOLD المعتاد عند شدة الأعراض أو حدوث نوبات تفاقم؛ وقياس التنفس سنويًا لرصد التقدّم أو التراجع. PMID 43154164."
+          },
+          "url": "https://doi.org/10.1016/S2213-2600(26)00319-X"
+        }
+      ]
+    },
+    {
+      "category": "guidelines",
+      "sourceId": "pe-cdt-delphi",
+      "source": "Multinational Delphi consensus (Cardiovasc Intervent Radiol)",
+      "items": [
+        {
+          "star": false,
+          "headline": {
+            "en": "Expert consensus defines procedural success for catheter-directed therapy in acute PE",
+            "ar": "إجماع خبراء يحدّد معايير نجاح العلاج عبر القثطار في الانصمام الرئوي الحاد"
+          },
+          "summary": {
+            "en": "16 US and European experts agreed on 14 of 27 statements in a modified Delphi process. Success should combine physiological improvement (lower mPAP, higher cardiac index, lower RV/LV ratio) with clinical recovery within 24–48 h (normal heart and respiratory rates, weaning to room air). Complete angiographic clot clearance should not be required. PMID 43155209.",
+            "ar": "اتفق 16 خبيرًا من الولايات المتحدة وأوروبا على 14 من 27 بندًا في دراسة Delphi معدّلة. ينبغي أن يجمع النجاح بين تحسّن فسيولوجي (انخفاض mPAP وارتفاع المؤشر القلبي وانخفاض نسبة RV/LV) وتعافٍ سريري خلال 24–48 ساعة (عودة النبض ومعدل التنفس إلى الطبيعي والاستغناء عن الأكسجين). ولا يُشترط الزوال الكامل للخثرة في التصوير الوعائي. PMID 43155209."
+          },
+          "url": "https://doi.org/10.1007/s00270-026-04718-7"
+        }
+      ]
+    },
+    {
+      "category": "guidelines",
+      "sourceId": "india-ild-mdm",
+      "source": "Indian expert consensus (BMC Pulm Med)",
+      "items": [
+        {
+          "star": false,
+          "headline": {
+            "en": "Consensus recommendations to standardise ILD multidisciplinary discussions (India)",
+            "ar": "توصيات إجماع لتوحيد النقاشات متعددة التخصصات لأمراض الرئة الخلالية (الهند)"
+          },
+          "summary": {
+            "en": "19 experts set out practical rules for ILD-MDMs in a resource-varied system: DLCO not mandatory in primary care, tele-follow-up only for stable patients with an established diagnosis, quarterly regional MDMs with ad hoc review, standardised datasets and annual quality audits. A useful template for building ILD-MDM networks. PMID 43155595.",
+            "ar": "وضع 19 خبيرًا قواعد عملية للنقاشات متعددة التخصصات لأمراض الرئة الخلالية في نظام صحي متفاوت الموارد: DLCO غير إلزامي في الرعاية الأولية، والمتابعة عن بُعد للمرضى المستقرين ذوي التشخيص المؤكد فقط، واجتماعات إقليمية فصلية مع مراجعات طارئة، وقواعد بيانات موحّدة، وتدقيق سنوي للجودة. نموذج مفيد لبناء شبكات ILD-MDM. PMID 43155595."
+          },
+          "url": "https://doi.org/10.1186/s12890-026-04751-9"
+        }
+      ]
+    },
+    {
+      "category": "papers",
+      "sourceId": "pubmed",
+      "source": "PubMed — new papers",
+      "items": [
+        {
+          "star": false,
+          "headline": {
+            "en": "PRACTICE RCT: BPA plus riociguat lowers PVR more than riociguat alone in inoperable CTEPH (Respir Res)",
+            "ar": "تجربة PRACTICE العشوائية: BPA مع riociguat يخفض PVR أكثر من riociguat وحده في CTEPH غير القابل للجراحة (Respir Res)"
+          },
+          "summary": {
+            "en": "Single-centre Chinese RCT, 86 patients randomised 2:1. At 12 months PVR fell by 5.0 vs 2.6 WU (difference −2.97 WU, p=0.007) and mPAP by 16.1 vs 8.2 mmHg. Clinical worsening occurred in 1 vs 7 patients. The cost was more haemoptysis or lung bleeding (30% vs 3%) and complications in 8% of BPA sessions. This supports combined therapy in experienced centres. PMID 43150079.",
+            "ar": "تجربة عشوائية في مركز صيني واحد، شملت 86 مريضًا بنسبة 2:1. بعد 12 شهرًا انخفض PVR بمقدار 5.0 مقابل 2.6 WU (الفرق −2.97 WU، p=0.007)، وانخفض mPAP بمقدار 16.1 مقابل 8.2 ملم زئبق. حدث تدهور سريري لدى مريض واحد مقابل 7 مرضى. وكان الثمن زيادة نفث الدم أو النزف الرئوي (30% مقابل 3%) ومضاعفات في 8% من جلسات BPA. تدعم النتائج العلاج المشترك في المراكز ذات الخبرة. PMID 43150079."
+          },
+          "url": "https://doi.org/10.1186/s12931-026-03842-9"
+        },
+        {
+          "star": false,
+          "headline": {
+            "en": "High-risk weaning: pressure-support SBT speeds extubation without more reintubation than a T-piece (CHEST)",
+            "ar": "الفطام عالي الخطورة: تجربة التنفس التلقائي بدعم الضغط تسرّع نزع الأنبوب دون زيادة إعادة التنبيب مقارنةً بـ T-piece (CHEST)"
+          },
+          "summary": {
+            "en": "Post hoc analysis of two multicentre trials (1,610 patients aged >65 or with cardiac/respiratory disease). Successful extubation within 24 h of the first SBT, without reintubation or death by day 7, was 66.0% with PSV vs 59.7% with a T-piece (+6.3%). Day-7 reintubation was similar (15.3% vs 14.1%). PMID 43154276.",
+            "ar": "تحليل لاحق لتجربتين متعددتي المراكز (1610 مرضى أعمارهم فوق 65 عامًا أو لديهم مرض قلبي أو تنفسي). بلغ نزع الأنبوب الناجح خلال 24 ساعة من أول تجربة، دون إعادة تنبيب أو وفاة حتى اليوم السابع، 66.0% مع PSV مقابل 59.7% مع T-piece (+6.3%). وتشابهت إعادة التنبيب في اليوم السابع (15.3% مقابل 14.1%). PMID 43154276."
+          },
+          "url": "https://doi.org/10.1016/j.chest.2026.11.041"
+        },
+        {
+          "star": false,
+          "headline": {
+            "en": "cfDNA multi-omics added to the Brock model refines risk of Lung-RADS 4B/4X nodules (CHEST)",
+            "ar": "إضافة تحليل cfDNA متعدد الأوميكس إلى نموذج Brock تحسّن تقدير خطر عُقيدات Lung-RADS 4B/4X (CHEST)"
+          },
+          "summary": {
+            "en": "Prospective multicentre study, 310 screening-eligible smokers. Adding a whole-genome methylation, fragmentation and copy-number score to Brock raised the AUC from 0.76 to 0.80 in the held-out test set. It also split most Brock intermediate-risk nodules into low- and high-risk groups, with no clear gain over the Mayo model. Promising, but needs external validation. PMID 43154274.",
+            "ar": "دراسة استباقية متعددة المراكز شملت 310 مدخنين مؤهلين للمسح. أدت إضافة درجة تجمع المثيلة الجينومية الكاملة والتجزّؤ وتغيّر عدد النسخ إلى نموذج Brock إلى رفع AUC من 0.76 إلى 0.80 في مجموعة الاختبار. كما قسّمت معظم العُقيدات متوسطة الخطورة حسب Brock إلى فئتين منخفضة ومرتفعة الخطورة، دون فائدة واضحة مقارنةً بنموذج Mayo. نتائج واعدة تحتاج إلى تحقق خارجي. PMID 43154274."
+          },
+          "url": "https://doi.org/10.1016/j.chest.2026.12.005"
+        },
+        {
+          "star": false,
+          "headline": {
+            "en": "COPD exacerbations linked to a doubled risk of incident type 2 diabetes (TriNetX cohort)",
+            "ar": "ارتباط نوبات تفاقم COPD بتضاعف خطر الإصابة بداء السكري من النوع الثاني (دراسة أترابية TriNetX)"
+          },
+          "summary": {
+            "en": "250,101 COPD patients without diabetes. Exacerbations, modelled as a time-varying exposure, were associated with incident T2DM (aHR 2.06), with a dose-response up to aHR 2.52 for ≥3 events and the highest 1-year risk after severe events. The association weakened in matched analyses. Consider glucose screening after exacerbations, especially those treated with steroids. PMID 43157449.",
+            "ar": "شملت 250101 مريض COPD غير مصابين بالسكري. ارتبطت نوبات التفاقم، بوصفها تعرّضًا متغيرًا مع الزمن، بالإصابة بالسكري من النوع الثاني (aHR 2.06)، مع علاقة جرعة-استجابة تصل إلى aHR 2.52 عند ثلاث نوبات أو أكثر، وكان أعلى خطر خلال السنة الأولى بعد النوبات الشديدة. ضعف الارتباط في التحليلات المطابَقة. يُستحسن فحص سكر الدم بعد نوبات التفاقم، خاصة المعالَجة بالستيرويدات. PMID 43157449."
+          },
+          "url": "https://doi.org/10.2147/COPD.S641170"
+        },
+        {
+          "star": false,
+          "headline": {
+            "en": "Tuberculosis linked to an 80% higher long-term cancer risk, with lung cancer risk more than tripled (Korean nationwide cohort)",
+            "ar": "ارتباط السل بزيادة خطر السرطان على المدى البعيد بنسبة 80%، مع تضاعف خطر سرطان الرئة أكثر من ثلاث مرات (دراسة أترابية وطنية كورية)"
+          },
+          "summary": {
+            "en": "72,542 TB patients and matched controls followed for up to 10 years. Overall malignancy aHR was 1.81. Risk was highest for lung cancer (aHR 3.65), followed by haematological (2.47), gynaecological, colorectal and upper GI cancers, and stayed raised throughout follow-up. This adds to the case for lung-cancer vigilance in TB survivors. PMID 43154272.",
+            "ar": "شملت 72542 مريض سل ومجموعة ضابطة مطابِقة تابعتهم حتى 10 سنوات. بلغ aHR للأورام عمومًا 1.81. وكان الخطر أعلى ما يكون لسرطان الرئة (aHR 3.65)، يليه السرطانات الدموية (2.47) والنسائية والقولونية والهضمية العلوية، وظل مرتفعًا طوال المتابعة. يعزّز ذلك ضرورة اليقظة لسرطان الرئة لدى الناجين من السل. PMID 43154272."
+          },
+          "url": "https://doi.org/10.1016/j.ijid.2026.109336"
+        },
+        {
+          "star": false,
+          "headline": {
+            "en": "Meta-analysis: aerobic training does not reliably lower airway or blood eosinophilic markers in adult asthma (Front Immunol)",
+            "ar": "تحليل تجميعي: التدريب الهوائي لا يخفض المؤشرات الحمضية في المجاري الهوائية أو الدم بشكل موثوق لدى البالغين المصابين بالربو (Front Immunol)"
+          },
+          "summary": {
+            "en": "9 RCTs. Effects on FeNO (−3.2 ppb) and sputum eosinophils were very uncertain, and blood eosinophils probably did not change (moderate certainty). Exercise remains worthwhile for fitness and symptoms, but should not be expected to act as an anti-inflammatory therapy. PMID 43156556.",
+            "ar": "شمل 9 تجارب عشوائية. كانت التأثيرات على FeNO (−3.2 ppb) وحمضات القشع غير مؤكدة إلى حد كبير، ولم تتغير حمضات الدم على الأرجح (يقين متوسط). تبقى الرياضة مفيدة للياقة والأعراض، لكن لا ينبغي توقّع أن تعمل كعلاج مضاد للالتهاب. PMID 43156556."
+          },
+          "url": "https://doi.org/10.3389/fimmu.2026.1986220"
+        }
+      ]
+    },
+    {
+      "category": "websites",
+      "sourceId": "ats",
+      "source": "ATS — American Thoracic Society",
+      "items": [
+        {
+          "star": false,
+          "headline": { "en": "No new updates", "ar": "لا توجد تحديثات جديدة" },
+          "summary": {
+            "en": "The page could not be read directly today, and a web search found no new press release from the last 48 h.",
+            "ar": "تعذّرت قراءة الصفحة مباشرة اليوم، ولم يُظهر البحث على الويب أي بيان صحفي جديد خلال آخر 48 ساعة."
+          },
+          "url": "https://site.thoracic.org/press-releases"
+        }
+      ]
+    },
+    {
+      "category": "websites",
+      "sourceId": "bts",
+      "source": "BTS — British Thoracic Society",
+      "items": [
+        {
+          "star": false,
+          "headline": { "en": "No new updates", "ar": "لا توجد تحديثات جديدة" },
+          "summary": {
+            "en": "The page could not be read directly today, and a web search found no new guideline or news from the last 48 h.",
+            "ar": "تعذّرت قراءة الصفحة مباشرة اليوم، ولم يُظهر البحث على الويب أي إرشاد أو خبر جديد خلال آخر 48 ساعة."
+          },
+          "url": "https://www.brit-thoracic.org.uk"
+        }
+      ]
+    },
+    {
+      "category": "websites",
+      "sourceId": "ers",
+      "source": "ERS — European Respiratory Society",
+      "items": [
+        {
+          "star": false,
+          "headline": { "en": "No new updates", "ar": "لا توجد تحديثات جديدة" },
+          "summary": {
+            "en": "The page could not be read directly today, and a web search found no new news from the last 48 h.",
+            "ar": "تعذّرت قراءة الصفحة مباشرة اليوم، ولم يُظهر البحث على الويب أي خبر جديد خلال آخر 48 ساعة."
+          },
+          "url": "https://www.ersnet.org"
+        }
+      ]
+    },
+    {
+      "category": "websites",
+      "sourceId": "gina",
+      "source": "GINA — Global Initiative for Asthma",
+      "items": [
+        {
+          "star": false,
+          "headline": { "en": "No new updates", "ar": "لا توجد تحديثات جديدة" },
+          "summary": {
+            "en": "The page could not be read directly today, and a web search found no new GINA news from the last 48 h.",
+            "ar": "تعذّرت قراءة الصفحة مباشرة اليوم، ولم يُظهر البحث على الويب أي خبر جديد من GINA خلال آخر 48 ساعة."
+          },
+          "url": "https://ginasthma.org/category/news/"
+        }
+      ]
+    },
+    {
+      "category": "websites",
+      "sourceId": "gold",
+      "source": "GOLD — COPD",
+      "items": [
+        {
+          "star": false,
+          "headline": { "en": "No new updates on the website", "ar": "لا توجد تحديثات جديدة على الموقع" },
+          "summary": {
+            "en": "The page could not be read directly today, and a web search found nothing new beyond the GOLD 2027 report. The new GOLD Science Committee paper on GOLD-1 COPD is listed under Guidelines.",
+            "ar": "تعذّرت قراءة الصفحة مباشرة اليوم، ولم يُظهر البحث على الويب جديدًا سوى تقرير GOLD 2027. أمّا ورقة اللجنة العلمية الجديدة حول GOLD-1 فمدرجة في قسم الإرشادات."
+          },
+          "url": "https://goldcopd.org"
+        }
+      ]
+    }
+  ]
+}

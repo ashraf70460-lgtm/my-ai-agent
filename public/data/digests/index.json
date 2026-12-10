@@ -1,6 +1,18 @@
 {
   "digests": [
     {
+      "id": "2026-12-10-daily-digest",
+      "date": "2026-12-10",
+      "taskId": "daily-digest",
+      "file": "2026-12-10-daily-digest.json",
+      "title": {
+        "en": "GOLD Science Committee report on mild (GOLD-1) COPD; BPA plus riociguat beats riociguat alone in CTEPH",
+        "ar": "تقرير اللجنة العلمية لـ GOLD حول COPD الخفيف (GOLD-1)؛ وBPA مع riociguat يتفوّق على riociguat وحده في CTEPH"
+      },
+      "starCount": 1,
+      "itemCount": 14
+    },
+    {
       "id": "2026-12-09-daily-digest",
       "date": "2026-12-09",
       "taskId": "daily-digest",
