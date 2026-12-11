@@ -1,6 +1,18 @@
 {
   "digests": [
     {
+      "id": "2026-12-11-daily-digest",
+      "date": "2026-12-11",
+      "taskId": "daily-digest",
+      "file": "2026-12-11-daily-digest.json",
+      "title": {
+        "en": "Higher PEEP in ARDS: no generalisable benefit in IPD analysis; new Chinese cryptococcosis guideline",
+        "ar": "PEEP المرتفع في ARDS: لا فائدة معمّمة في تحليل البيانات الفردية؛ وإرشادات صينية جديدة لداء المستخفيات"
+      },
+      "starCount": 2,
+      "itemCount": 14
+    },
+    {
       "id": "2026-12-10-daily-digest",
       "date": "2026-12-10",
       "taskId": "daily-digest",

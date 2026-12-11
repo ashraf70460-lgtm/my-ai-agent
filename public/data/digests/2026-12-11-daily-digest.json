@@ -1,0 +1,240 @@
+{
+  "id": "2026-12-11-daily-digest",
+  "date": "2026-12-11",
+  "taskId": "daily-digest",
+  "generatedAt": "2026-12-11T03:40:00Z",
+  "title": {
+    "en": "Higher PEEP in ARDS: no generalisable benefit in IPD analysis; new Chinese cryptococcosis guideline",
+    "ar": "PEEP المرتفع في ARDS: لا فائدة معمّمة في تحليل البيانات الفردية؛ وإرشادات صينية جديدة لداء المستخفيات"
+  },
+  "topPick": {
+    "en": "AJRCCM individual-patient analysis of 6 PEEP trials (n=3,622): the 'P/F <200 benefits from higher PEEP' signal appears only when P/F is measured at PEEP ≤8 cmH2O — titrate PEEP on physiology, not on a P/F taken at arbitrary PEEP.",
+    "ar": "تحليل AJRCCM للبيانات الفردية من 6 تجارب PEEP (3622 مريضًا): إشارة الفائدة من PEEP المرتفع عند P/F أقل من 200 لا تظهر إلا إذا قيست النسبة على PEEP لا يتجاوز 8 cmH2O؛ لذا تُعاير PEEP وفق الفيزيولوجيا لا وفق P/F مقيس على PEEP عشوائي."
+  },
+  "sections": [
+    {
+      "category": "guidelines",
+      "sourceId": "china-cryptococcosis",
+      "source": "Chinese multidisciplinary panel (Biomed Environ Sci)",
+      "items": [
+        {
+          "star": true,
+          "headline": {
+            "en": "Chinese 2026 guideline on diagnosis and treatment of cryptococcosis in adults, including pulmonary disease",
+            "ar": "الإرشادات الصينية 2026 لتشخيص وعلاج داء المستخفيات (cryptococcosis) لدى البالغين، بما في ذلك الإصابة الرئوية"
+          },
+          "summary": {
+            "en": "GRADE-based guideline with 37 recommendations, stratified by immune risk: targeted screening, pathogen testing, pulmonary and CNS disease, antifungal therapy, IRIS and follow-up. Useful framework for pulmonary cryptococcosis in immunocompetent and immunocompromised patients. PMID 43164591.",
+            "ar": "إرشادات مبنية على منهجية GRADE تضم 37 توصية مصنّفة حسب درجة الخطورة المناعية: الفحص الموجّه، واختبارات الكشف عن العامل الممرض، والإصابة الرئوية والعصبية المركزية، والعلاج المضاد للفطريات، ومتلازمة IRIS، والمتابعة. إطار مفيد للتعامل مع داء المستخفيات الرئوي لدى المرضى سليمي المناعة ومثبّطيها. PMID 43164591."
+          },
+          "url": "https://doi.org/10.3967/bes2026.097"
+        }
+      ]
+    },
+    {
+      "category": "guidelines",
+      "sourceId": "severe-asthma-delphi",
+      "source": "Multinational Delphi consensus (NPJ Prim Care Respir Med)",
+      "items": [
+        {
+          "star": false,
+          "headline": {
+            "en": "Delphi consensus proposes an 18-week target from referral to biologic start in severe asthma",
+            "ar": "إجماع Delphi يقترح هدفًا زمنيًا قدره 18 أسبوعًا من الإحالة حتى بدء العلاج البيولوجي في الربو الشديد"
+          },
+          "summary": {
+            "en": "500 clinicians in France, Germany, Italy, Spain and the US agreed 53 of 63 statements (85%); 95% backed 'time-clocked' care and an aspirational 18-week pathway from referral to full treatment, including biologics. A practical benchmark for severe-asthma services. PMID 43161280.",
+            "ar": "وافق 500 طبيب من فرنسا وألمانيا وإيطاليا وإسبانيا والولايات المتحدة على 53 من أصل 63 بيانًا (85%)، وأيّد 95% منهم رعاية محددة بإطار زمني، مع مسار طموح مدته 18 أسبوعًا من الإحالة حتى اكتمال العلاج بما فيه العلاجات البيولوجية. معيار عملي لخدمات الربو الشديد. PMID 43161280."
+          },
+          "url": "https://doi.org/10.1038/s41533-026-00552-z"
+        }
+      ]
+    },
+    {
+      "category": "papers",
+      "sourceId": "pubmed",
+      "source": "PubMed — new papers",
+      "items": [
+        {
+          "star": true,
+          "headline": {
+            "en": "IPD analysis of 6 RCTs (AJRCCM): no generalisable benefit of higher PEEP in ARDS; the P/F <200 signal holds only when measured at low PEEP",
+            "ar": "تحليل بيانات فردية من 6 تجارب عشوائية (AJRCCM): لا فائدة معمّمة لـ PEEP المرتفع في ARDS، وإشارة P/F أقل من 200 لا تصحّ إلا عند قياسها على PEEP منخفض"
+          },
+          "summary": {
+            "en": "Individual-patient data from 6 RCTs (n=3,622): no heterogeneity of 28-day mortality effect by PEEP titration method or recruitment manoeuvre. Greater benefit with PaO2/FiO2 <200 was confirmed only when P/F was measured at PEEP ≤8 cmH2O; pre-registered predictive models failed external validation. Qualifies the common 'higher PEEP for moderate–severe ARDS' rule. PMID 43161986.",
+            "ar": "بيانات فردية من 6 تجارب عشوائية (3622 مريضًا): لم يختلف أثر PEEP المرتفع على الوفيات خلال 28 يومًا باختلاف طريقة المعايرة أو مناورة التجنيد. تأكدت الفائدة الأكبر عند PaO2/FiO2 أقل من 200 فقط إذا قيست النسبة على PEEP لا يتجاوز 8 cmH2O، وفشلت النماذج التنبؤية المسجّلة مسبقًا في التحقق الخارجي. يقيّد ذلك القاعدة الشائعة بإعطاء PEEP مرتفع في ARDS المتوسط والشديد. PMID 43161986."
+          },
+          "url": "https://doi.org/10.1093/ajrccm/aamag664"
+        },
+        {
+          "star": false,
+          "headline": {
+            "en": "Meta-analysis of 13 RCTs: adjunctive corticosteroids cut 30-day mortality in severe CAP, not in non-severe CAP",
+            "ar": "تحليل تجميعي لـ 13 تجربة عشوائية: الكورتيكوستيرويدات المساعدة تخفض الوفيات خلال 30 يومًا في الالتهاب الرئوي المكتسب الشديد فقط"
+          },
+          "summary": {
+            "en": "13 RCTs, 4,172 adults: overall 30-day mortality 5.0% vs 7.4% (RR 0.65); benefit confined to severe CAP (RR 0.73), mainly with IV hydrocortisone/methylprednisolone. Faster clinical stability and ~2 days shorter stay, but more hyperglycaemia (RR 1.68) and readmissions (RR 1.35). Supports steroids for severe CAP only. PMID 43154674.",
+            "ar": "شمل 13 تجربة و4172 بالغًا: الوفيات خلال 30 يومًا 5.0% مقابل 7.4% (RR 0.65)، واقتصرت الفائدة على الحالات الشديدة (RR 0.73) ولا سيما مع hydrocortisone أو methylprednisolone الوريديين. استقرار سريري أسرع وإقامة أقصر بنحو يومين، لكن مع زيادة ارتفاع السكر (RR 1.68) وإعادة الدخول (RR 1.35). يدعم استخدام الستيرويدات في CAP الشديد فقط. PMID 43154674."
+          },
+          "url": "https://doi.org/10.3760/cma.j.cn121430-20260331-00149"
+        },
+        {
+          "star": false,
+          "headline": {
+            "en": "TB-PRACTECAL genomic analysis (Lancet Microbe): acquired resistance to BPaL-based regimens is very rare, but bedaquiline resistance emerged in two BPaL relapses",
+            "ar": "تحليل جيني لتجربة TB-PRACTECAL (Lancet Microbe): المقاومة المكتسبة لأنظمة BPaL نادرة جدًا، لكن ظهرت مقاومة لـ bedaquiline في حالتي انتكاس ضمن ذراع BPaL"
+          },
+          "summary": {
+            "en": "Baseline isolates from 470 patients: no resistance to linezolid, pretomanid or clofazimine; 20% moxifloxacin-resistant; 1% bedaquiline-resistant (mmpR5 variants). No acquired resistance to moxifloxacin, linezolid or pretomanid; two BPaL relapses acquired bedaquiline (±clofazimine) resistance. Reinforces baseline DST and the case for BPaLM. PMID 43160239.",
+            "ar": "عزلات 470 مريضًا عند البدء: لا مقاومة لـ linezolid أو pretomanid أو clofazimine، و20% مقاومة لـ moxifloxacin، و1% لـ bedaquiline (متغيرات mmpR5). لم تُرصد مقاومة مكتسبة لـ moxifloxacin أو linezolid أو pretomanid، بينما اكتسبت حالتا انتكاس في ذراع BPaL مقاومة لـ bedaquiline (مع clofazimine في إحداهما). يعزّز أهمية اختبار الحساسية الأولي وتفضيل BPaLM. PMID 43160239."
+          },
+          "url": "https://doi.org/10.1016/j.lanmic.2026.101590"
+        },
+        {
+          "star": false,
+          "headline": {
+            "en": "RCT in India: an AECOPD discharge care bundle was feasible and linked to lower 1-year mortality (BMJ Open Respir Res)",
+            "ar": "تجربة عشوائية في الهند: حزمة رعاية لتفاقم COPD عند الخروج كانت ممكنة وارتبطت بانخفاض الوفيات خلال عام (BMJ Open Respir Res)"
+          },
+          "summary": {
+            "en": "Assessor-blind RCT, 110 patients hospitalised with AECOPD: 1-year mortality 2.4% with the bundle vs 15.4% with usual care, with better pulmonary rehabilitation uptake; no difference in exacerbations or length of stay. Small single-centre trial—encouraging but hypothesis-generating. PMID 43160788.",
+            "ar": "تجربة عشوائية بتقييم معمّى شملت 110 مرضى منوّمين بسبب تفاقم COPD: الوفيات خلال عام 2.4% مع الحزمة مقابل 15.4% مع الرعاية المعتادة، مع التزام أفضل بإعادة التأهيل الرئوي، دون فرق في التفاقمات أو مدة الإقامة. تجربة صغيرة أحادية المركز؛ نتيجة مشجعة لكنها تحتاج إلى تأكيد. PMID 43160788."
+          },
+          "url": "https://doi.org/10.1136/bmjresp-2026-004322"
+        },
+        {
+          "star": false,
+          "headline": {
+            "en": "Network meta-analysis of 78 RCTs: exercise and respiratory-muscle training add to PAP in OSA",
+            "ar": "تحليل شبكي لـ 78 تجربة عشوائية: التمارين وتدريب عضلات التنفس تضيف فائدة إلى PAP في انقطاع النفس الانسدادي النومي"
+          },
+          "summary": {
+            "en": "4,798 adults, 16 non-invasive interventions: PAP and respiratory-muscle rehabilitation + PAP had high-certainty AHI benefit; HIIT gave the largest AHI drop (−37/h, low certainty); aerobic/resistance training improved fitness. Supports exercise as an adjunct, not a replacement, for PAP. PMID 43156776.",
+            "ar": "4798 بالغًا و16 تدخلًا غير جراحي: أظهر PAP وإعادة تأهيل عضلات التنفس مع PAP فائدة عالية اليقين في مؤشر AHI، وحقق التدريب المتقطع عالي الشدة (HIIT) أكبر انخفاض (−37 حدثًا/ساعة، يقين منخفض)، وحسّنت التمارين الهوائية وتمارين المقاومة اللياقة. يدعم التمارين كعلاج مساعد لا بديل عن PAP. PMID 43156776."
+          },
+          "url": "https://doi.org/10.3389/fmed.2026.1990773"
+        },
+        {
+          "star": false,
+          "headline": {
+            "en": "Systematic review: evidence for pneumococcal vaccination in chronic lung disease is low certainty and mostly PPV23 in COPD (Int J Infect Dis)",
+            "ar": "مراجعة منهجية: أدلة التطعيم ضد المكورات الرئوية في أمراض الرئة المزمنة منخفضة اليقين ومعظمها عن PPV23 في COPD (Int J Infect Dis)"
+          },
+          "summary": {
+            "en": "31 studies (5 RCTs): vaccination may reduce hospitalisations and exacerbations, with no effect on all-cause mortality; almost no head-to-head PCV vs PPV23 data. Current recommendations rest on general-population evidence; trials of higher-valency PCVs in CRD are needed. PMID 43160633.",
+            "ar": "31 دراسة (منها 5 تجارب عشوائية): قد يقلّل التطعيم من دخول المستشفى والتفاقمات دون أثر على الوفيات الكلية، مع شبه غياب للمقارنات المباشرة بين PCV وPPV23. التوصيات الحالية مستندة إلى أدلة عموم السكان، والحاجة قائمة لتجارب على PCV الأعلى تكافؤًا في أمراض الرئة المزمنة. PMID 43160633."
+          },
+          "url": "https://doi.org/10.1016/j.ijid.2026.109321"
+        },
+        {
+          "star": false,
+          "headline": {
+            "en": "Phase I: nebulised nintedanib (AP02) gives ~26-fold higher lung exposure with ≥10-fold lower systemic levels in IPF (Respir Res)",
+            "ar": "المرحلة الأولى: nintedanib المُستنشق (AP02) يحقق تعرّضًا رئويًا أعلى بنحو 26 ضعفًا مع مستويات جهازية أقل بعشرة أضعاف على الأقل في IPF (Respir Res)"
+          },
+          "summary": {
+            "en": "Two randomised phase I studies (healthy volunteers and 6 IPF patients): no serious adverse events up to 8 mg twice daily; systemic exposure at least 10× below oral 150 mg, predicted lung-lining fluid levels ~26× higher. A possible route around GI intolerance of oral nintedanib—efficacy trials pending. PMID 43161860.",
+            "ar": "دراستان عشوائيتان من المرحلة الأولى (متطوعون أصحاء و6 مرضى IPF): لا أحداث ضائرة خطيرة حتى 8 ملغ مرتين يوميًا، والتعرّض الجهازي أقل بعشرة أضعاف على الأقل من الجرعة الفموية 150 ملغ، مع مستويات متوقعة في سائل بطانة الرئة أعلى بنحو 26 ضعفًا. قد يكون حلًا لعدم تحمّل nintedanib الفموي هضميًا، وتجارب الفعالية لم تُجرَ بعد. PMID 43161860."
+          },
+          "url": "https://doi.org/10.1186/s12931-026-03910-0"
+        }
+      ]
+    },
+    {
+      "category": "websites",
+      "sourceId": "ats",
+      "source": "ATS — American Thoracic Society",
+      "items": [
+        {
+          "star": false,
+          "headline": {
+            "en": "No new updates",
+            "ar": "لا توجد تحديثات جديدة"
+          },
+          "summary": {
+            "en": "The page could not be read directly today, and a web search found no items dated in the last 48 hours.",
+            "ar": "تعذّرت قراءة الصفحة مباشرة اليوم، ولم يُظهر البحث على الويب أي عناصر مؤرخة خلال آخر 48 ساعة."
+          },
+          "url": "https://site.thoracic.org/press-releases"
+        }
+      ]
+    },
+    {
+      "category": "websites",
+      "sourceId": "bts",
+      "source": "BTS — British Thoracic Society",
+      "items": [
+        {
+          "star": false,
+          "headline": {
+            "en": "No new updates",
+            "ar": "لا توجد تحديثات جديدة"
+          },
+          "summary": {
+            "en": "The page could not be read directly today, and a web search found no items dated in the last 48 hours.",
+            "ar": "تعذّرت قراءة الصفحة مباشرة اليوم، ولم يُظهر البحث على الويب أي عناصر مؤرخة خلال آخر 48 ساعة."
+          },
+          "url": "https://www.brit-thoracic.org.uk"
+        }
+      ]
+    },
+    {
+      "category": "websites",
+      "sourceId": "ers",
+      "source": "ERS — European Respiratory Society",
+      "items": [
+        {
+          "star": false,
+          "headline": {
+            "en": "No new updates",
+            "ar": "لا توجد تحديثات جديدة"
+          },
+          "summary": {
+            "en": "The page could not be read directly today, and a web search found no items dated in the last 48 hours.",
+            "ar": "تعذّرت قراءة الصفحة مباشرة اليوم، ولم يُظهر البحث على الويب أي عناصر مؤرخة خلال آخر 48 ساعة."
+          },
+          "url": "https://www.ersnet.org"
+        }
+      ]
+    },
+    {
+      "category": "websites",
+      "sourceId": "gina",
+      "source": "GINA — Global Initiative for Asthma",
+      "items": [
+        {
+          "star": false,
+          "headline": {
+            "en": "No new updates",
+            "ar": "لا توجد تحديثات جديدة"
+          },
+          "summary": {
+            "en": "The page could not be read directly today, and a web search found no items dated in the last 48 hours.",
+            "ar": "تعذّرت قراءة الصفحة مباشرة اليوم، ولم يُظهر البحث على الويب أي عناصر مؤرخة خلال آخر 48 ساعة."
+          },
+          "url": "https://ginasthma.org/category/news/"
+        }
+      ]
+    },
+    {
+      "category": "websites",
+      "sourceId": "gold",
+      "source": "GOLD — COPD",
+      "items": [
+        {
+          "star": false,
+          "headline": {
+            "en": "No new updates",
+            "ar": "لا توجد تحديثات جديدة"
+          },
+          "summary": {
+            "en": "The page could not be read directly today, and a web search found no items dated in the last 48 hours.",
+            "ar": "تعذّرت قراءة الصفحة مباشرة اليوم، ولم يُظهر البحث على الويب أي عناصر مؤرخة خلال آخر 48 ساعة."
+          },
+          "url": "https://goldcopd.org"
+        }
+      ]
+    }
+  ]
+}
