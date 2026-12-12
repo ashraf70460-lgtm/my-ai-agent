@@ -1,6 +1,18 @@
 {
   "digests": [
     {
+      "id": "2026-12-12-daily-digest",
+      "date": "2026-12-12",
+      "taskId": "daily-digest",
+      "file": "2026-12-12-daily-digest.json",
+      "title": {
+        "en": "New ERS statement on post-COVID ILD; EIT-guided PEEP fails in the PET ARDS trial",
+        "ar": "بيان ERS جديد حول مرض الرئة الخلالي بعد COVID-19؛ وفشل PEEP الموجَّه بـ EIT في تجربة PET لـ ARDS"
+      },
+      "starCount": 4,
+      "itemCount": 12
+    },
+    {
       "id": "2026-12-11-daily-digest",
       "date": "2026-12-11",
       "taskId": "daily-digest",

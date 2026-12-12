@@ -1,0 +1,216 @@
+{
+  "id": "2026-12-12-daily-digest",
+  "date": "2026-12-12",
+  "taskId": "daily-digest",
+  "generatedAt": "2026-12-12T03:55:00Z",
+  "title": {
+    "en": "New ERS statement on post-COVID ILD; EIT-guided PEEP fails in the PET ARDS trial",
+    "ar": "بيان ERS جديد حول مرض الرئة الخلالي بعد COVID-19؛ وفشل PEEP الموجَّه بـ EIT في تجربة PET لـ ARDS"
+  },
+  "topPick": {
+    "en": "The ERS Statement on post-COVID ILD is the first international consensus on terminology, MDD, steroid/antifibrotic use and follow-up — worth reading for clinic patients with persistent post-COVID abnormalities.",
+    "ar": "بيان ERS حول مرض الرئة الخلالي بعد COVID-19 هو أول إجماع دولي حول المصطلحات والنقاش متعدد التخصصات واستخدام الستيرويدات ومضادات التليّف والمتابعة، ويستحق القراءة لمرضى العيادة الذين لديهم تغيّرات مستمرة بعد COVID-19."
+  },
+  "sections": [
+    {
+      "category": "guidelines",
+      "sourceId": "ers",
+      "source": "ERS Task Force (Eur Respir J)",
+      "items": [
+        {
+          "star": true,
+          "headline": {
+            "en": "ERS Statement on the diagnosis and management of post-COVID interstitial lung disease",
+            "ar": "بيان ERS حول تشخيص وعلاج مرض الرئة الخلالي التالي لـ COVID-19"
+          },
+          "summary": {
+            "en": "First international consensus document on post-COVID ILD. A multidisciplinary Task Force used systematic reviews to answer 10 questions: definition and CT terminology, role of MDD, need for invasive procedures, evidence for glucocorticoids, immunomodulators and antifibrotics, rehabilitation, and functional and radiological follow-up, with research priorities. PMID 43166925.",
+            "ar": "أول وثيقة إجماع دولية حول مرض الرئة الخلالي بعد COVID-19. أجابت فرقة عمل متعددة التخصصات، استنادًا إلى مراجعات منهجية، عن 10 أسئلة تشمل: التعريف ومصطلحات CT، ودور النقاش متعدد التخصصات (MDD)، والحاجة إلى الإجراءات الباضعة، والأدلة على الكورتيكوستيرويدات الجهازية ومعدّلات المناعة ومضادات التليّف، والتأهيل، والمتابعة الوظيفية والشعاعية، مع تحديد أولويات البحث. PMID 43166925."
+          },
+          "url": "https://doi.org/10.1183/13993003.00172-2026"
+        }
+      ]
+    },
+    {
+      "category": "guidelines",
+      "sourceId": "esmo",
+      "source": "ESMO (ESMO Open)",
+      "items": [
+        {
+          "star": true,
+          "headline": {
+            "en": "ESMO Clinical Practice Guideline: thymic epithelial tumours — diagnosis, treatment and follow-up",
+            "ar": "إرشادات ESMO للممارسة السريرية: أورام الغدة الزعترية الظهارية — التشخيص والعلاج والمتابعة"
+          },
+          "summary": {
+            "en": "Updated ESMO guideline covering staging, multidisciplinary management, surgery, radiotherapy, systemic therapy and follow-up of thymoma and thymic carcinoma — relevant to anterior mediastinal mass work-up. PMID 43165941.",
+            "ar": "إرشادات محدّثة من ESMO تغطي التصنيف المرحلي والتدبير متعدد التخصصات والجراحة والعلاج الإشعاعي والعلاج الجهازي ومتابعة الورم الزعتري وسرطانة الغدة الزعترية، وهي مهمة عند تقييم كتل المنصف الأمامي. PMID 43165941."
+          },
+          "url": "https://doi.org/10.1016/j.esmoop.2026.108635"
+        }
+      ]
+    },
+    {
+      "category": "papers",
+      "sourceId": "pubmed",
+      "source": "PubMed — new papers",
+      "items": [
+        {
+          "star": true,
+          "headline": {
+            "en": "PET RCT (AJRCCM): EIT-guided PEEP titration did not lower 28-day mortality vs the low PEEP/FiO2 table in ARDS",
+            "ar": "تجربة PET العشوائية (AJRCCM): ضبط PEEP بتوجيه EIT لم يخفّض وفيات 28 يومًا مقارنةً بجدول PEEP/FiO2 المنخفض في ARDS"
+          },
+          "summary": {
+            "en": "Multicentre RCT, 676 ventilated patients with mild-to-severe ARDS in 17 Chinese ICUs. 28-day mortality 30.4% (EIT) vs 30.0% (control); HR 1.01 (0.77–1.33). No difference in ventilator-free days or ICU stay; the EIT arm had higher plateau and driving pressures at 1 h. Does not support routine EIT-guided PEEP with this protocol. PMID 43167983.",
+            "ar": "تجربة عشوائية متعددة المراكز شملت 676 مريضًا على التهوية الآلية مصابين بـ ARDS خفيف إلى شديد في 17 وحدة عناية مركزة في الصين. بلغت وفيات 28 يومًا 30.4% (EIT) مقابل 30.0% (الشاهد)؛ HR 1.01 (0.77–1.33). لا فرق في الأيام الخالية من التهوية أو مدة البقاء في العناية؛ وكانت ضغوط plateau وdriving أعلى في مجموعة EIT بعد ساعة. لا تدعم النتائج الاستخدام الروتيني لـ PEEP الموجَّه بـ EIT وفق هذا البروتوكول. PMID 43167983."
+          },
+          "url": "https://doi.org/10.1093/ajrccm/aamag668"
+        },
+        {
+          "star": true,
+          "headline": {
+            "en": "RSI trial secondary analysis (AJRCCM): ketamine causes more peri-intubation hypotension and collapse than etomidate",
+            "ar": "تحليل ثانوي لتجربة RSI (AJRCCM): الكيتامين يسبب هبوط ضغط وانهيارًا قلبيًا وعائيًا أكثر من الإيتوميدات عند التنبيب"
+          },
+          "summary": {
+            "en": "2,535 emergency intubations of critically ill adults. Ketamine vs etomidate: SBP <80 mmHg 14.6% vs 10.1%, SBP fall >30 mmHg 23.9% vs 14.7%, cardiovascular collapse 24.1% vs 17.5%. The excess persisted after adjusting for vasopressors, across all induction doses, and was largest in sicker, shocked patients — favours etomidate for haemodynamically fragile patients. PMID 43167986.",
+            "ar": "2535 عملية تنبيب طارئ لبالغين في حالة حرجة. الكيتامين مقابل الإيتوميدات: ضغط انقباضي <80 ملم زئبق 14.6% مقابل 10.1%، وانخفاض الضغط الانقباضي >30 ملم زئبق 23.9% مقابل 14.7%، والانهيار القلبي الوعائي 24.1% مقابل 17.5%. استمر الفرق بعد التعديل لاستخدام الرافعات الوعائية وعبر جميع الجرعات، وكان أكبر لدى المرضى الأشد مرضًا والمصابين بالصدمة، ما يرجّح الإيتوميدات للمرضى غير المستقرين دمويًا. PMID 43167986."
+          },
+          "url": "https://doi.org/10.1093/ajrccm/aamag666"
+        },
+        {
+          "star": false,
+          "headline": {
+            "en": "Thorax (Tucson cohort): low lung-function trajectories between ages 25 and 50 predict premature death",
+            "ar": "Thorax (مجموعة Tucson): مسارات وظائف الرئة المنخفضة بين عمر 25 و50 عامًا تتنبأ بالوفاة المبكرة"
+          },
+          "summary": {
+            "en": "1,325 adults with repeated spirometry; 7 joint FVC–FEV1/FVC trajectories. Versus the reference, the low-FVC trajectory carried the highest risk of premature mortality (aHR 3.05) followed by low ratio (aHR 2.58); low ratio predicted COPD deaths, low FVC cardiovascular deaths. Supports early-adult spirometry, including attention to restrictive/PRISm-like patterns. PMID 43167081.",
+            "ar": "1325 بالغًا خضعوا لقياس التنفس بشكل متكرر؛ حُدّدت 7 مسارات مشتركة لـ FVC وFEV1/FVC. مقارنةً بالمسار المرجعي، حمل مسار FVC المنخفض أعلى خطر للوفاة المبكرة (aHR 3.05) يليه مسار النسبة المنخفضة (aHR 2.58)؛ وارتبطت النسبة المنخفضة بوفيات COPD، وFVC المنخفض بالوفيات القلبية الوعائية. يدعم ذلك إجراء قياس التنفس في مطلع البلوغ والانتباه للأنماط المقيِّدة وشبيهة PRISm. PMID 43167081."
+          },
+          "url": "https://doi.org/10.1136/thorax-2025-224542"
+        },
+        {
+          "star": false,
+          "headline": {
+            "en": "PURE (ERJ): a lower respiratory infection doubles long-term mortality and cardiovascular events across 25 countries",
+            "ar": "دراسة PURE (ERJ): عدوى الجهاز التنفسي السفلي تضاعف الوفيات طويلة الأمد والأحداث القلبية الوعائية في 25 دولة"
+          },
+          "summary": {
+            "en": "Prospective community cohort of 173,813 adults followed 13.6 years; 5,475 LRIs. Risk factors: older age, smoking, underweight, low grip strength, diabetes, COPD and low FEV1. LRI was linked to a ~2-fold rise in later mortality and cardiovascular events, consistent across income levels and severity; fatality was higher in low/middle-income and rural settings. PMID 43166926.",
+            "ar": "مجموعة مجتمعية مستقبلية من 173813 بالغًا تمت متابعتهم 13.6 سنة؛ سُجّلت 5475 عدوى تنفسية سفلية. عوامل الخطر: التقدم في العمر والتدخين ونقص الوزن وضعف قبضة اليد والسكري وCOPD وانخفاض FEV1. ارتبطت العدوى بتضاعف تقريبي في الوفيات اللاحقة والأحداث القلبية الوعائية، بثبات عبر مستويات الدخل والشدة؛ وكانت نسبة الإماتة أعلى في الدول منخفضة ومتوسطة الدخل والمناطق الريفية. PMID 43166926."
+          },
+          "url": "https://doi.org/10.1183/13993003.00701-2025"
+        },
+        {
+          "star": false,
+          "headline": {
+            "en": "Deep learning separates diffuse cystic lung disease from emphysema on CT, often years before diagnosis (CHEST)",
+            "ar": "التعلم العميق يميّز أمراض الرئة الكيسية المنتشرة عن النفاخ في CT، وغالبًا قبل التشخيص بسنوات (CHEST)"
+          },
+          "summary": {
+            "en": "Multicentre retrospective study (five expert centres plus COPDGene). External validation: sensitivity 70.2%, specificity 98.0%, PPV 89.2%, AUC 0.92; it flagged DCLD in 57% of CTs taken ≥1 year before clinical diagnosis. A rule-in tool to prompt LAM/BHD/PLCH referral — a negative result does not exclude DCLD. PMID 43166793.",
+            "ar": "دراسة استعادية متعددة المراكز (خمسة مراكز خبرة إضافةً إلى COPDGene). في التحقق الخارجي: الحساسية 70.2% والنوعية 98.0% والقيمة التنبؤية الإيجابية 89.2% وAUC 0.92؛ وكشف النموذج المرض في 57% من صور CT المأخوذة قبل التشخيص السريري بسنة أو أكثر. أداة لتأكيد الاشتباه وتحفيز الإحالة (LAM وBHD وPLCH)، ولا تنفي النتيجة السلبية وجود المرض. PMID 43166793."
+          },
+          "url": "https://doi.org/10.1016/j.chest.2026.11.045"
+        }
+      ]
+    },
+    {
+      "category": "websites",
+      "sourceId": "ats",
+      "source": "ATS — American Thoracic Society",
+      "items": [
+        {
+          "star": false,
+          "headline": {
+            "en": "No new updates",
+            "ar": "لا توجد تحديثات جديدة"
+          },
+          "summary": {
+            "en": "No new news, statements or guidelines in the last 48 hours.",
+            "ar": "لا أخبار أو بيانات أو إرشادات جديدة خلال آخر 48 ساعة."
+          },
+          "url": "https://site.thoracic.org/press-releases"
+        }
+      ]
+    },
+    {
+      "category": "websites",
+      "sourceId": "bts",
+      "source": "BTS — British Thoracic Society",
+      "items": [
+        {
+          "star": false,
+          "headline": {
+            "en": "No new updates",
+            "ar": "لا توجد تحديثات جديدة"
+          },
+          "summary": {
+            "en": "No new news, statements or guidelines in the last 48 hours.",
+            "ar": "لا أخبار أو بيانات أو إرشادات جديدة خلال آخر 48 ساعة."
+          },
+          "url": "https://www.brit-thoracic.org.uk"
+        }
+      ]
+    },
+    {
+      "category": "websites",
+      "sourceId": "ers",
+      "source": "ERS — European Respiratory Society",
+      "items": [
+        {
+          "star": false,
+          "headline": {
+            "en": "No new updates",
+            "ar": "لا توجد تحديثات جديدة"
+          },
+          "summary": {
+            "en": "No new news, statements or guidelines in the last 48 hours.",
+            "ar": "لا أخبار أو بيانات أو إرشادات جديدة خلال آخر 48 ساعة."
+          },
+          "url": "https://www.ersnet.org"
+        }
+      ]
+    },
+    {
+      "category": "websites",
+      "sourceId": "gina",
+      "source": "GINA — Global Initiative for Asthma",
+      "items": [
+        {
+          "star": false,
+          "headline": {
+            "en": "No new updates",
+            "ar": "لا توجد تحديثات جديدة"
+          },
+          "summary": {
+            "en": "No new news, statements or guidelines in the last 48 hours.",
+            "ar": "لا أخبار أو بيانات أو إرشادات جديدة خلال آخر 48 ساعة."
+          },
+          "url": "https://ginasthma.org/category/news/"
+        }
+      ]
+    },
+    {
+      "category": "websites",
+      "sourceId": "gold",
+      "source": "GOLD — COPD",
+      "items": [
+        {
+          "star": false,
+          "headline": {
+            "en": "No new updates",
+            "ar": "لا توجد تحديثات جديدة"
+          },
+          "summary": {
+            "en": "No new news, statements or guidelines in the last 48 hours.",
+            "ar": "لا أخبار أو بيانات أو إرشادات جديدة خلال آخر 48 ساعة."
+          },
+          "url": "https://goldcopd.org"
+        }
+      ]
+    }
+  ]
+}
