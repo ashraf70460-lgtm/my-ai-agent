@@ -1,0 +1,225 @@
+{
+  "id": "2026-12-13-daily-digest",
+  "date": "2026-12-13",
+  "taskId": "daily-digest",
+  "generatedAt": "2026-12-13T03:55:00Z",
+  "title": {
+    "en": "GINA 2026 executive summary in Respirology; astegolimab meta-analysis and a pharmacist-led RCT in asthma/COPD",
+    "ar": "الملخص التنفيذي لتقرير GINA 2026 في مجلة Respirology؛ وتحليل تجميعي لـ astegolimab وتجربة عشوائية لدور الصيدلي في الربو وCOPD"
+  },
+  "topPick": {
+    "en": "Read the GINA 2026 executive summary (Respirology) for the expanded anti-inflammatory reliever options, revised biologic-selection guidance and the substantially updated acute asthma section.",
+    "ar": "اقرأ الملخص التنفيذي لتقرير GINA 2026 (Respirology) للاطلاع على الخيارات الموسّعة للمسعف المضاد للالتهاب (AIR)، والإرشادات المعدّلة لاختيار العلاجات البيولوجية، والتحديث الجوهري لقسم نوبات الربو الحادة."
+  },
+  "sections": [
+    {
+      "category": "guidelines",
+      "sourceId": "gina-respirology",
+      "source": "GINA (Respirology)",
+      "items": [
+        {
+          "star": true,
+          "headline": {
+            "en": "2026 GINA Strategy Report: executive summary and key changes published in Respirology",
+            "ar": "تقرير استراتيجية GINA لعام 2026: نشر الملخص التنفيذي وأبرز التغييرات في مجلة Respirology"
+          },
+          "summary": {
+            "en": "A peer-reviewed summary of GINA 2026: ICS-containing treatment for all ages, no SABA-only therapy, Track 1 low-dose ICS-formoterol (AIR-only or MART) preferred. Key 2026 changes are expanded AIR options for adults and children, revised severe-asthma and biologic-selection guidance, and a substantially updated acute asthma section with post-discharge reassessment. PMID 43162116.",
+            "ar": "ملخص محكَّم لتقرير GINA 2026: علاج يحتوي على ICS لجميع الأعمار، ولا علاج بـ SABA وحده، مع تفضيل المسار الأول بجرعة منخفضة من ICS-formoterol (كمسعف فقط AIR أو كعلاج صيانة ومسعف MART). أبرز تغييرات 2026: توسيع خيارات AIR للبالغين والأطفال، وتعديل إرشادات الربو الشديد واختيار العلاج البيولوجي، وتحديث جوهري لعلاج النوبات الحادة مع إعادة التقييم بعد الخروج. PMID 43162116."
+          },
+          "url": "https://doi.org/10.1002/resp.70343"
+        }
+      ]
+    },
+    {
+      "category": "guidelines",
+      "sourceId": "china-ngs-consensus",
+      "source": "Chinese expert consensus (J Thorac Dis)",
+      "items": [
+        {
+          "star": false,
+          "headline": {
+            "en": "2026 Chinese Delphi consensus on lab testing and interpretation of pathogen NGS in respiratory infections",
+            "ar": "إجماع صيني بطريقة Delphi لعام 2026 حول الفحص المخبري وتفسير تسلسل الجيل التالي (NGS) للمُمْرِضات في عدوى الجهاز التنفسي"
+          },
+          "summary": {
+            "en": "63 experts produced 28 recommendations on test choice, specimen handling, quality control, bioinformatics, organism and resistance-marker interpretation and reporting. Core message: NGS complements, not replaces, conventional microbiology; use validated tNGS when expected pathogens are covered and mNGS for unexplained or complex infection, and separate detection from causation. PMID 43141720.",
+            "ar": "أصدر 63 خبيرًا 28 توصية تشمل اختيار الفحص، وتداول العيّنات، وضبط الجودة، والمعلوماتية الحيوية، وتفسير الكائنات الممرضة وواسمات المقاومة، وكتابة التقرير. الرسالة الأساسية: يُكمِّل NGS الأحياءَ الدقيقة التقليدية ولا يحلّ محلها؛ يُستخدم tNGS المُتحقَّق منه عندما تكون المُمْرِضات المتوقعة مشمولة، وmNGS للعدوى غير المفسَّرة أو المعقدة، مع التمييز بين الكشف المخبري والسببية السريرية. PMID 43141720."
+          },
+          "url": "https://doi.org/10.21037/jtd-2026-2464"
+        }
+      ]
+    },
+    {
+      "category": "papers",
+      "sourceId": "pubmed",
+      "source": "PubMed",
+      "items": [
+        {
+          "star": false,
+          "headline": {
+            "en": "Meta-analysis of 3 RCTs (n=2,757): anti-ST2 astegolimab modestly cuts COPD exacerbations, but signals weaken under Bayesian analysis",
+            "ar": "تحليل تجميعي لثلاث تجارب عشوائية (2,757 مريضًا): astegolimab المضاد لـ ST2 يخفّض نوبات COPD بشكل متواضع، لكن الإشارات تضعف في التحليل البايزي"
+          },
+          "summary": {
+            "en": "Pooling COPD-ST2OP, ALIENTO and ARNASA: every-2-week dosing reduced moderate-to-severe exacerbations (RR 0.85, 95% CI 0.76–0.96) and severe exacerbations (RR 0.69); every-4-week dosing was non-significant (RR 0.87). Effects were independent of eosinophils but not robust — a larger trial is needed before use in eosinophil-low exacerbators (Pulm Pharmacol Ther). PMID 43172442.",
+            "ar": "بتجميع تجارب COPD-ST2OP وALIENTO وARNASA: خفّضت الجرعة كل أسبوعين النوبات المتوسطة إلى الشديدة (RR 0.85، 95% CI 0.76–0.96) والنوبات الشديدة (RR 0.69)، بينما لم تكن الجرعة كل 4 أسابيع ذات دلالة (RR 0.87). التأثير مستقل عن الحمضات لكنه غير متين؛ ويلزم إجراء تجربة أكبر قبل استخدامه لدى المرضى منخفضي الحمضات كثيري النوبات (Pulm Pharmacol Ther). PMID 43172442."
+          },
+          "url": "https://doi.org/10.1016/j.pupt.2026.102464"
+        },
+        {
+          "star": false,
+          "headline": {
+            "en": "Pragmatic RCT in 100 pharmacies: pharmacist-led medicines use review improves asthma/COPD control and is likely cost-effective (BJGP)",
+            "ar": "تجربة عشوائية عملية في 100 صيدلية: مراجعة الأدوية بقيادة الصيدلي تحسّن السيطرة على الربو وCOPD ويُرجَّح أنها فعّالة من حيث التكلفة (BJGP)"
+          },
+          "summary": {
+            "en": "835 adults in Sicily randomised 2:1 to two medicines-use reviews (baseline, 6 months) vs usual care. Control (ACT ≥20 or CCQ <2) rose 6.3 points vs fell 1.4 points; adjusted OR at 12 months 1.41 (95% CI 1.01–1.98), with 81.6% probability of cost-effectiveness. Supports structured inhaler/adherence review outside clinic. PMID 43172896.",
+            "ar": "وُزِّع 835 بالغًا في صقلية عشوائيًا بنسبة 2:1 إلى جلستَي مراجعة للأدوية (عند البداية وبعد 6 أشهر) مقابل الرعاية المعتادة. ارتفعت نسبة السيطرة (ACT ≥20 أو CCQ <2) بمقدار 6.3 نقطة مئوية مقابل انخفاض 1.4 نقطة؛ وبلغت نسبة الأرجحية المعدّلة عند 12 شهرًا 1.41 (95% CI 1.01–1.98)، مع احتمال 81.6% لأن تكون فعّالة من حيث التكلفة. تدعم المراجعة المنظَّمة لتقنية الاستنشاق والالتزام خارج العيادة. PMID 43172896."
+          },
+          "url": "https://doi.org/10.3399/BJGP.2025.0521"
+        },
+        {
+          "star": false,
+          "headline": {
+            "en": "Clinicians misjudge inspiratory effort during pressure support ventilation; P0.1 performs better (AJRCCM)",
+            "ar": "تقدير الأطباء لجهد الشهيق أثناء التهوية بدعم الضغط غير دقيق؛ ومؤشر P0.1 أداؤه أفضل (AJRCCM)"
+          },
+          "summary": {
+            "en": "Two prospective cohorts (80 and 73 patients) compared bedside grading with oesophageal PTP or occlusion pressure. Accuracy was 60% and 36%; AUROC for excessive effort 0.78 and 0.53, interrater agreement poor (α 0.45). Objective measures such as P0.1 or ΔPocc are needed to detect over- or under-assistance. PMID 43168452.",
+            "ar": "قارنت دراستان أترابيتان استباقيتان (80 و73 مريضًا) التقييم السريري بجانب السرير مع ناتج ضغط المريء-الزمن أو ضغط الانسداد. بلغت الدقة 60% و36%، وAUROC للجهد المفرط 0.78 و0.53، مع اتفاق ضعيف بين المقيّمين (α 0.45). يلزم استخدام مقاييس موضوعية مثل P0.1 أو ΔPocc لاكتشاف الدعم الزائد أو الناقص. PMID 43168452."
+          },
+          "url": "https://doi.org/10.1093/ajrccm/aamag667"
+        },
+        {
+          "star": false,
+          "headline": {
+            "en": "Bronchiectasis develops in ~9% of patients within 4 years of CAR-T therapy, linked to low IgG (CHEST)",
+            "ar": "توسّع القصبات يظهر لدى نحو 9% من المرضى خلال 4 سنوات من علاج CAR-T، ويرتبط بانخفاض IgG (CHEST)"
+          },
+          "summary": {
+            "en": "Single-centre cohort of 887 CAR-T recipients: 8.5% had bronchiectasis, mostly radiographically severe; 4-year incidence 9.1%. Nadir IgG <700 mg/dL raised risk (HR 1.32), especially IgG <200 mg/dL; Pseudomonas and H. influenzae predominated. Consider CT surveillance and immunoglobulin monitoring after CAR-T. PMID 43172355.",
+            "ar": "في دراسة أترابية بمركز واحد شملت 887 متلقيًا لعلاج CAR-T: أُصيب 8.5% بتوسّع القصبات، وكان معظمه شديدًا شعاعيًا؛ وبلغ معدل الحدوث خلال 4 سنوات 9.1%. ارتبط أدنى مستوى لـ IgG أقل من 700 mg/dL بزيادة الخطر (HR 1.32)، ولا سيما IgG أقل من 200 mg/dL، وكانت Pseudomonas وH. influenzae الأكثر شيوعًا. يُستحسن النظر في المتابعة بالتصوير المقطعي ومراقبة الغلوبولينات المناعية بعد CAR-T. PMID 43172355."
+          },
+          "url": "https://doi.org/10.1016/j.chest.2026.11.040"
+        },
+        {
+          "star": false,
+          "headline": {
+            "en": "Largest OSA GWAS (Nature Genetics): 147 loci, heritability beyond BMI and neural-circuit pathways",
+            "ar": "أكبر دراسة ارتباط جينومي لانقطاع النفس الانسدادي النومي (Nature Genetics): 147 موقعًا جينيًا ووراثة تتجاوز BMI ومسارات في الدوائر العصبية"
+          },
+          "summary": {
+            "en": "Meta-analysis of 232,292 OSA cases and 1.26 million controls (European ancestry) found 147 independent loci (SNP heritability 16%), plus 6 loci in African ancestry. Genes implicate synaptic GABA/glutamate signalling; polygenic scores predicted clinical OSA, and causal links with depression, ADHD, chronic pain and BMI were suggested. PMID 43167359.",
+            "ar": "حلّل التحليل التجميعي 232,292 حالة OSA و1.26 مليون شاهد (أصول أوروبية) ووجد 147 موقعًا مستقلًا (وراثية SNP بنسبة 16%)، إضافة إلى 6 مواقع لدى ذوي الأصول الأفريقية. تشير الجينات إلى إشارات GABA والغلوتامات المشبكية؛ وتنبأت درجات الخطر متعددة الجينات بـ OSA المشخَّص سريريًا، مع اقتراح علاقات سببية مع الاكتئاب وADHD والألم المزمن وBMI. PMID 43167359."
+          },
+          "url": "https://doi.org/10.1038/s41588-026-02881-8"
+        },
+        {
+          "star": false,
+          "headline": {
+            "en": "Korean nationwide case-crossover study: PM2.5–COPD exacerbation link reversed during the pandemic (CHEST)",
+            "ar": "دراسة وطنية كورية بتصميم الحالة-التقاطع: انعكاس العلاقة بين PM2.5 ونوبات COPD الشديدة خلال الجائحة (CHEST)"
+          },
+          "summary": {
+            "en": "Among 1.43 million patients with 992,814 severe exacerbations (2010–2022), higher PM2.5 raised risk before COVID-19 (OR 1.015) but showed an inverse association during the pandemic (OR 0.918), likely reflecting behaviour change and missed recording. A reminder that pollution-risk estimates depend on context. PMID 43166792.",
+            "ar": "بين 1.43 مليون مريض سُجّلت لديهم 992,814 نوبة شديدة (2010–2022)، ارتبط ارتفاع PM2.5 بزيادة الخطر قبل COVID-19 (OR 1.015)، بينما ظهرت علاقة عكسية خلال الجائحة (OR 0.918)، ويُرجَّح أن ذلك يعكس تغيّر السلوك ونقص تسجيل النوبات. تذكير بأن تقديرات خطر التلوث تعتمد على السياق. PMID 43166792."
+          },
+          "url": "https://doi.org/10.1016/j.chest.2026.12.008"
+        },
+        {
+          "star": false,
+          "headline": {
+            "en": "Low serum secondary bile acids track with cough hypersensitivity in asthma — a gut–lung target? (Thorax)",
+            "ar": "انخفاض الأحماض الصفراوية الثانوية في المصل يرتبط بفرط حساسية السعال في الربو: هدف علاجي عبر محور الأمعاء-الرئة؟ (Thorax)"
+          },
+          "summary": {
+            "en": "In 49 adults with asthma, lower glycodeoxycholic acid correlated with cough severity (ρ −0.41) and capsaicin sensitivity, especially with functional dyspepsia; oral TDCA reduced airway nerve remodelling and substance P in mice. Hypothesis-generating for refractory asthmatic cough. PMID 43167080.",
+            "ar": "لدى 49 بالغًا مصابًا بالربو، ارتبط انخفاض حمض glycodeoxycholic بشدة السعال (ρ −0.41) وبالحساسية للكابسيسين، خصوصًا مع عسر الهضم الوظيفي؛ وقلّل TDCA الفموي إعادة تشكّل الأعصاب في المجاري الهوائية ومستوى المادة P لدى الفئران. نتائج مولِّدة لفرضيات بشأن سعال الربو المعنّد. PMID 43167080."
+          },
+          "url": "https://doi.org/10.1136/thorax-2026-225818"
+        }
+      ]
+    },
+    {
+      "category": "websites",
+      "sourceId": "ats",
+      "source": "ATS — American Thoracic Society",
+      "items": [
+        {
+          "star": false,
+          "headline": { "en": "No new updates", "ar": "لا توجد تحديثات جديدة" },
+          "summary": {
+            "en": "No press releases in the last 48 h; the latest (30 Nov) was on TB treatment access for people with HIV.",
+            "ar": "لا بيانات صحفية خلال آخر 48 ساعة؛ وكان آخرها (30 نوفمبر) حول إتاحة علاج السل للمصابين بفيروس HIV."
+          },
+          "url": "https://site.thoracic.org/press-releases"
+        }
+      ]
+    },
+    {
+      "category": "websites",
+      "sourceId": "bts",
+      "source": "BTS — British Thoracic Society",
+      "items": [
+        {
+          "star": false,
+          "headline": { "en": "No new updates", "ar": "لا توجد تحديثات جديدة" },
+          "summary": {
+            "en": "Site could not be read directly; a web search found no new clinical news or guidelines in the last 48 h.",
+            "ar": "تعذّرت قراءة الموقع مباشرة؛ ولم يجد البحث على الويب أخبارًا سريرية أو إرشادات جديدة خلال آخر 48 ساعة."
+          },
+          "url": "https://www.brit-thoracic.org.uk"
+        }
+      ]
+    },
+    {
+      "category": "websites",
+      "sourceId": "ers",
+      "source": "ERS — European Respiratory Society",
+      "items": [
+        {
+          "star": false,
+          "headline": { "en": "No new updates", "ar": "لا توجد تحديثات جديدة" },
+          "summary": {
+            "en": "Site could not be read directly; no new items found by web search. The ERS post-COVID ILD statement was covered yesterday.",
+            "ar": "تعذّرت قراءة الموقع مباشرة، ولم يُعثر على جديد بالبحث على الويب. وقد عُرض بيان ERS حول مرض الرئة الخلالي بعد COVID أمس."
+          },
+          "url": "https://www.ersnet.org"
+        }
+      ]
+    },
+    {
+      "category": "websites",
+      "sourceId": "gina",
+      "source": "GINA — Global Initiative for Asthma",
+      "items": [
+        {
+          "star": false,
+          "headline": { "en": "No new updates on the website", "ar": "لا توجد تحديثات جديدة على الموقع" },
+          "summary": {
+            "en": "Nothing new on the news page; the GINA 2026 executive summary in Respirology is listed under Guidelines.",
+            "ar": "لا جديد في صفحة الأخبار؛ والملخص التنفيذي لتقرير GINA 2026 في Respirology مدرج ضمن قسم الإرشادات."
+          },
+          "url": "https://ginasthma.org/category/news/"
+        }
+      ]
+    },
+    {
+      "category": "websites",
+      "sourceId": "gold",
+      "source": "GOLD — COPD",
+      "items": [
+        {
+          "star": false,
+          "headline": { "en": "No new updates", "ar": "لا توجد تحديثات جديدة" },
+          "summary": {
+            "en": "Nothing new beyond the GOLD 2027 report already covered.",
+            "ar": "لا جديد بعد تقرير GOLD 2027 الذي سبق عرضه."
+          },
+          "url": "https://goldcopd.org"
+        }
+      ]
+    }
+  ]
+}

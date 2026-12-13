@@ -1,6 +1,18 @@
 {
   "digests": [
     {
+      "id": "2026-12-13-daily-digest",
+      "date": "2026-12-13",
+      "taskId": "daily-digest",
+      "file": "2026-12-13-daily-digest.json",
+      "title": {
+        "en": "GINA 2026 executive summary in Respirology; astegolimab meta-analysis and a pharmacist-led RCT in asthma/COPD",
+        "ar": "الملخص التنفيذي لتقرير GINA 2026 في مجلة Respirology؛ وتحليل تجميعي لـ astegolimab وتجربة عشوائية لدور الصيدلي في الربو وCOPD"
+      },
+      "starCount": 1,
+      "itemCount": 14
+    },
+    {
       "id": "2026-12-12-daily-digest",
       "date": "2026-12-12",
       "taskId": "daily-digest",
