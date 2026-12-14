@@ -1,6 +1,18 @@
 {
   "digests": [
     {
+      "id": "2026-12-14-daily-digest",
+      "date": "2026-12-14",
+      "taskId": "daily-digest",
+      "file": "2026-12-14-daily-digest.json",
+      "title": {
+        "en": "GOLD's 'new narrative' on COPD published in AJRCCM; EIT-guided PEEP meta-analysis and CPAP sleepiness response as a cardiovascular marker",
+        "ar": "نشر «الرواية الجديدة» لـ GOLD عن COPD في AJRCCM؛ وتحليل تجميعي لضبط PEEP بتوجيه EIT، والاستجابة للنعاس مع CPAP كمؤشر قلبي وعائي"
+      },
+      "starCount": 1,
+      "itemCount": 14
+    },
+    {
       "id": "2026-12-13-daily-digest",
       "date": "2026-12-13",
       "taskId": "daily-digest",

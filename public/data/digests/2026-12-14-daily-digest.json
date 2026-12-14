@@ -1,0 +1,240 @@
+{
+  "id": "2026-12-14-daily-digest",
+  "date": "2026-12-14",
+  "taskId": "daily-digest",
+  "generatedAt": "2026-12-14T03:55:00Z",
+  "title": {
+    "en": "GOLD's 'new narrative' on COPD published in AJRCCM; EIT-guided PEEP meta-analysis and CPAP sleepiness response as a cardiovascular marker",
+    "ar": "نشر «الرواية الجديدة» لـ GOLD عن COPD في AJRCCM؛ وتحليل تجميعي لضبط PEEP بتوجيه EIT، والاستجابة للنعاس مع CPAP كمؤشر قلبي وعائي"
+  },
+  "topPick": {
+    "en": "Read the CHEST OSA cohort: a >2-point fall in Epworth score after 6 months of adherent CPAP marked a 23% lower 10-year risk of cardiovascular events — a simple follow-up check for your sleep clinic.",
+    "ar": "اقرأ دراسة CHEST عن انقطاع النفس النومي: انخفاض مقياس Epworth بأكثر من نقطتين بعد 6 أشهر من الالتزام بـ CPAP ارتبط بانخفاض خطر الأحداث القلبية الوعائية على مدى 10 سنوات بنسبة 23% — فحص متابعة بسيط لعيادة النوم."
+  },
+  "sections": [
+    {
+      "category": "guidelines",
+      "sourceId": "gold-ajrccm",
+      "source": "GOLD Board (Am J Respir Crit Care Med)",
+      "items": [
+        {
+          "star": true,
+          "headline": {
+            "en": "GOLD publishes its 'New Narrative on COPD and a Call to Action' in AJRCCM",
+            "ar": "GOLD تنشر «رواية جديدة عن COPD ودعوة إلى العمل» في مجلة AJRCCM"
+          },
+          "summary": {
+            "en": "The GOLD statement that accompanied the 2027 report is now formally published. It replaces the smoking-centred view of COPD with one built on multiple lifetime risk factors, and calls for earlier and accurate diagnosis, prevention beyond tobacco, earlier personalised treatment, attention to cardiovascular and other comorbidities, and prevention of exacerbations. GOLD describes it as aspirational, not a guideline. PMID 43179212.",
+            "ar": "نُشر رسميًا بيان GOLD المرافق لتقرير 2027. يستبدل البيان التصوّر المتمحور حول التدخين لمرض COPD بتصوّر يقوم على عوامل خطر متعددة على امتداد العمر، ويدعو إلى تشخيص أبكر وأدق، والوقاية بما يتجاوز التبغ، وعلاج مبكر مُخصَّص، والاهتمام بالأمراض المصاحبة القلبية الوعائية وغيرها، والوقاية من النوبات. وتصفه GOLD بأنه رؤية طموحة وليس دليلًا إرشاديًا. PMID 43179212."
+          },
+          "url": "https://doi.org/10.1093/ajrccm/aamag670"
+        }
+      ]
+    },
+    {
+      "category": "guidelines",
+      "sourceId": "guidelines-scan",
+      "source": "Guidelines scan (PubMed + web)",
+      "items": [
+        {
+          "star": false,
+          "headline": {
+            "en": "No other new respiratory guidelines this week beyond those already reported",
+            "ar": "لا توجد إرشادات تنفسية جديدة أخرى هذا الأسبوع غير ما سبق عرضه"
+          },
+          "summary": {
+            "en": "PubMed (guideline/consensus/statement, entered 9–14 Dec) and web searches found only items already covered (ERS post-COVID ILD statement, ESMO thymic tumours, Chinese cryptococcosis guideline, PE catheter-therapy Delphi, Indian ILD MDD consensus, severe-asthma pathway Delphi). The BIA/BTS/NICE joint TB guideline is still in development.",
+            "ar": "لم يُظهر البحث في PubMed (إرشادات/إجماع/بيانات مُدرجة بين 9 و14 ديسمبر) والبحث على الويب سوى عناصر سبق عرضها (بيان ERS عن ILD بعد COVID، وإرشادات ESMO لأورام التوتة، والدليل الصيني لداء المستخفيات، وإجماع Delphi للعلاج بالقسطرة في PE، والإجماع الهندي لنقاشات ILD متعددة التخصصات، ومسار الربو الشديد). ولا يزال الدليل المشترك للسل من BIA/BTS/NICE قيد الإعداد."
+          },
+          "url": "https://pubmed.ncbi.nlm.nih.gov/?term=%28%22Practice+Guideline%22%5Bpt%5D+OR+guideline%5Bti%5D+OR+consensus%5Bti%5D%29+AND+%28lung+OR+respiratory%29"
+        }
+      ]
+    },
+    {
+      "category": "papers",
+      "sourceId": "pubmed",
+      "source": "PubMed",
+      "items": [
+        {
+          "star": false,
+          "headline": {
+            "en": "Updated meta-analysis of 5 RCTs: EIT-guided PEEP improves mechanics but not mortality in ARDS (J Intensive Care Med)",
+            "ar": "تحليل تجميعي محدَّث لخمس تجارب عشوائية: ضبط PEEP بتوجيه EIT يحسّن ميكانيكا التنفس دون خفض الوفيات في ARDS"
+          },
+          "summary": {
+            "en": "Five RCTs (n=526) comparing EIT-guided PEEP with PEEP/FiO2 tables or P–V curves: mortality 38% vs 46%, RR 0.83 (95% CI 0.56–1.22), not significant; driving pressure fell and compliance rose, with no change in P/F, ventilator-free days or ICU stay. Low-certainty evidence that, with the PET trial, argues against routine EIT-guided PEEP outside research. PMID 43181028.",
+            "ar": "شملت خمس تجارب عشوائية (526 مريضًا) قارنت ضبط PEEP بتوجيه EIT بجداول PEEP/FiO2 أو منحنيات الضغط-الحجم: الوفيات 38% مقابل 46%، RR 0.83 (فاصل الثقة 95%: 0.56–1.22) دون دلالة إحصائية؛ انخفض ضغط القيادة وتحسّنت المطاوعة دون تغيّر في نسبة P/F أو الأيام الخالية من التهوية أو مدة البقاء في العناية المركزة. دليل منخفض اليقين يدعم، مع تجربة PET، عدم استخدام EIT روتينيًا لضبط PEEP خارج إطار البحث. PMID 43181028."
+          },
+          "url": "https://doi.org/10.1177/08850666261495925"
+        },
+        {
+          "star": false,
+          "headline": {
+            "en": "OSA on CPAP: early fall in sleepiness (ΔESS >2 at 6 months) predicts fewer cardiovascular events over 10 years (CHEST)",
+            "ar": "انقطاع النفس الانسدادي النومي مع CPAP: التحسّن المبكر في النعاس (انخفاض ESS بأكثر من نقطتين خلال 6 أشهر) ينبئ بأحداث قلبية وعائية أقل على مدى 10 سنوات"
+          },
+          "summary": {
+            "en": "Pays de la Loire cohort of 1,986 CPAP-adherent patients (≥4 h/night), median follow-up 10 years: 58% improved ESS by >2 points, and they had fewer MACE (adjusted HR 0.77, 95% CI 0.63–0.93), with ~11% lower risk per 3-point ESS fall. Observational, but a simple bedside marker of who gains most from long-term CPAP. PMID 43180103.",
+            "ar": "في أترابية Pays de la Loire التي ضمّت 1,986 مريضًا ملتزمًا بـ CPAP (4 ساعات أو أكثر ليلًا) ومتابعة وسيطة 10 سنوات: حقّق 58% تحسنًا في ESS بأكثر من نقطتين، وكانت لديهم أحداث قلبية وعائية كبرى أقل (HR المعدّلة 0.77، فاصل الثقة 95%: 0.63–0.93)، مع انخفاض الخطر بنحو 11% لكل 3 نقاط تحسّن في ESS. دراسة رصدية، لكنها تقدّم مؤشرًا سريريًا بسيطًا لتحديد من يستفيد أكثر من CPAP طويل الأمد. PMID 43180103."
+          },
+          "url": "https://doi.org/10.1016/j.chest.2026.12.011"
+        },
+        {
+          "star": false,
+          "headline": {
+            "en": "Can-Prevent-Lung (Nature Medicine): canakinumab for persistent lung nodules misses its regression endpoint at interim analysis",
+            "ar": "تجربة Can-Prevent-Lung (Nature Medicine): canakinumab للعقيدات الرئوية المستمرة لا يحقق هدف التراجع في التحليل المرحلي"
+          },
+          "summary": {
+            "en": "Single-arm phase 2 trial of IL-1β blockade in persistent or growing nodules (precursors of adenocarcinoma): among the first 15 patients no partial response (≥30% shrinkage) occurred, so the futility rule was met; 10 had some shrinkage and there were no grade ≥3 adverse events. The endpoint was changed to non-progression and the trial continues — not yet clinically applicable. PMID 43167390.",
+            "ar": "تجربة من المرحلة الثانية بذراع واحدة لتثبيط IL-1β لدى مرضى عقيدات رئوية مستمرة أو متنامية (سلائف السرطانة الغدية): لم تحدث استجابة جزئية (انكماش 30% أو أكثر) لدى أول 15 مريضًا، فتحقّق معيار عدم الجدوى؛ وأظهر 10 مرضى بعض الانكماش دون أحداث سلبية من الدرجة 3 أو أعلى. عُدّلت نقطة النهاية إلى عدم التقدّم وتستمر التجربة — ولا تطبيق سريري بعد. PMID 43167390."
+          },
+          "url": "https://doi.org/10.1038/s41591-026-04780-1"
+        },
+        {
+          "star": false,
+          "headline": {
+            "en": "Systematic review of 72 studies: no score reliably predicts early deterioration in 'stable' acute PE (Clin Ter)",
+            "ar": "مراجعة منهجية لـ 72 دراسة: لا توجد أداة تتنبأ بدقة بالتدهور المبكر في الانصمام الرئوي الحاد «المستقر»"
+          },
+          "summary": {
+            "en": "PE-SCORE reached AUC 0.75–0.77 and the Composite PE Shock score 0.68–0.71; the Calgary score failed external validation (C 0.57), and in the largest validation (5,036 patients) no model exceeded C 0.72. Over half the model studies were at high risk of bias. High NLR was linked to 30-day mortality (OR 3.28) but with a very wide prediction interval. Clinical monitoring remains essential. PMID 43170633.",
+            "ar": "بلغت المساحة تحت المنحنى لـ PE-SCORE بين 0.75 و0.77، ولمقياس Composite PE Shock بين 0.68 و0.71؛ وأخفق مقياس Calgary في التحقق الخارجي (C = 0.57)، ولم يتجاوز أي نموذج C = 0.72 في أكبر دراسة تحقق (5,036 مريضًا). وكان أكثر من نصف دراسات النماذج عالي خطر التحيز. وارتبط ارتفاع NLR بوفيات 30 يومًا (OR 3.28) لكن بفاصل تنبؤ واسع جدًا. تبقى المراقبة السريرية أساسية. PMID 43170633."
+          },
+          "url": "https://doi.org/10.7417/CT.2027.1547"
+        },
+        {
+          "star": false,
+          "headline": {
+            "en": "PROGRESS cohort (n=2,005): SOFA/SOFA-2 outperform CURB-65-type scores for predicting ICU need or death in CAP (BMC Pulm Med)",
+            "ar": "أترابية PROGRESS (2,005 مرضى): مقياسا SOFA وSOFA-2 يتفوقان في التنبؤ بالحاجة إلى العناية المركزة أو الوفاة في الالتهاب الرئوي المكتسب من المجتمع"
+          },
+          "summary": {
+            "en": "Of 11 severity scores, SOFA-2 and SOFA best predicted pneumonia-specific ICU admission or 28-day death (AUC 0.81 and 0.80), ahead of SCAP (0.75). Decision-curve analysis favoured SOFA at low thresholds (screening for closer monitoring) and SCAP at higher thresholds. Pre-COVID German data. PMID 43180472.",
+            "ar": "من بين 11 مقياسًا للشدة، كان SOFA-2 وSOFA الأفضل في التنبؤ بالدخول إلى العناية المركزة بسبب الالتهاب الرئوي أو الوفاة خلال 28 يومًا (AUC 0.81 و0.80)، متقدمَين على SCAP (0.75). وفضّل تحليل منحنى القرار SOFA عند العتبات المنخفضة (للفرز من أجل مراقبة أدق) وSCAP عند العتبات الأعلى. بيانات ألمانية من حقبة ما قبل COVID. PMID 43180472."
+          },
+          "url": "https://doi.org/10.1186/s12890-026-04845-4"
+        },
+        {
+          "star": false,
+          "headline": {
+            "en": "IPF on antifibrotics: ACE inhibitor use does not slow FVC decline or improve survival in two cohorts (Respir Med Res)",
+            "ar": "التليف الرئوي مجهول السبب مع مضادات التليف: استخدام مثبطات ACE لا يبطئ تراجع FVC ولا يحسّن البقاء في أترابيتين"
+          },
+          "summary": {
+            "en": "TriNetX (n=373) and single-centre (n=174) cohorts on pirfenidone or nintedanib: no significant difference in annual FVC % decline (+0.66 and +1.74 %/year) or mortality (HR 0.87 and 0.79, both non-significant). Earlier signals of lower mortality with ACEi are not confirmed; no reason to start or stop ACEi for IPF. PMID 43172139.",
+            "ar": "في أترابية TriNetX (373 مريضًا) وأترابية مركز واحد (174 مريضًا) يتلقون pirfenidone أو nintedanib: لا فرق دال في معدل تراجع FVC% السنوي (+0.66 و+1.74%/سنة) ولا في الوفيات (HR 0.87 و0.79 دون دلالة). لم تتأكد الإشارات السابقة إلى انخفاض الوفيات مع مثبطات ACE؛ ولا مبرر لبدئها أو إيقافها من أجل IPF. PMID 43172139."
+          },
+          "url": "https://doi.org/10.1016/j.resmer.2026.101343"
+        },
+        {
+          "star": false,
+          "headline": {
+            "en": "Systematic review: high-flow nasal therapy is better tolerated than CPAP in OSA but leaves AHI clearly higher (Sleep Med)",
+            "ar": "مراجعة منهجية: العلاج بالتدفق الأنفي العالي أفضل تحمّلًا من CPAP في انقطاع النفس النومي لكنه يُبقي AHI أعلى بوضوح"
+          },
+          "summary": {
+            "en": "Five studies (n=370; ambulatory, perioperative and post-stroke OSA): HFNT lowered AHI from 25–35 to ~9–15/h versus 2–6/h with CPAP, with inconsistent effects on oxygenation; comfort and nightly use favoured HFNT. Low-to-moderate certainty — a possible fallback for CPAP-intolerant patients, not a substitute. PMID 43172001.",
+            "ar": "شملت خمس دراسات (370 مريضًا؛ في العيادات الخارجية وحول الجراحة وبعد السكتة): خفّض HFNT مؤشر AHI من 25–35 إلى نحو 9–15/ساعة مقابل 2–6/ساعة مع CPAP، مع تأثيرات غير متسقة على الأكسجة؛ وكانت الراحة وساعات الاستخدام في صالح HFNT. يقين منخفض إلى متوسط — خيار احتياطي محتمل لمن لا يتحملون CPAP، وليس بديلًا عنه. PMID 43172001."
+          },
+          "url": "https://doi.org/10.1016/j.sleep.2026.109434"
+        }
+      ]
+    },
+    {
+      "category": "websites",
+      "sourceId": "ats",
+      "source": "ATS — American Thoracic Society",
+      "items": [
+        {
+          "star": false,
+          "headline": {
+            "en": "No new updates",
+            "ar": "لا توجد تحديثات جديدة"
+          },
+          "summary": {
+            "en": "Latest press release is from 30 Nov (TB treatment access for people with HIV).",
+            "ar": "آخر بيان صحفي بتاريخ 30 نوفمبر (إتاحة علاج السل للمصابين بفيروس HIV)."
+          },
+          "url": "https://site.thoracic.org/press-releases"
+        }
+      ]
+    },
+    {
+      "category": "websites",
+      "sourceId": "bts",
+      "source": "BTS — British Thoracic Society",
+      "items": [
+        {
+          "star": false,
+          "headline": {
+            "en": "No new updates",
+            "ar": "لا توجد تحديثات جديدة"
+          },
+          "summary": {
+            "en": "No news dated 12–14 December.",
+            "ar": "لا أخبار بتاريخ 12–14 ديسمبر."
+          },
+          "url": "https://www.brit-thoracic.org.uk"
+        }
+      ]
+    },
+    {
+      "category": "websites",
+      "sourceId": "ers",
+      "source": "ERS — European Respiratory Society",
+      "items": [
+        {
+          "star": false,
+          "headline": {
+            "en": "No new updates",
+            "ar": "لا توجد تحديثات جديدة"
+          },
+          "summary": {
+            "en": "No new dated news on the homepage.",
+            "ar": "لا أخبار جديدة مؤرخة على الصفحة الرئيسية."
+          },
+          "url": "https://www.ersnet.org"
+        }
+      ]
+    },
+    {
+      "category": "websites",
+      "sourceId": "gina",
+      "source": "GINA — Global Initiative for Asthma",
+      "items": [
+        {
+          "star": false,
+          "headline": {
+            "en": "No new updates",
+            "ar": "لا توجد تحديثات جديدة"
+          },
+          "summary": {
+            "en": "Latest news item is from 1 December.",
+            "ar": "آخر خبر بتاريخ 1 ديسمبر."
+          },
+          "url": "https://ginasthma.org/category/news/"
+        }
+      ]
+    },
+    {
+      "category": "websites",
+      "sourceId": "gold",
+      "source": "GOLD — COPD",
+      "items": [
+        {
+          "star": false,
+          "headline": {
+            "en": "No new updates",
+            "ar": "لا توجد تحديثات جديدة"
+          },
+          "summary": {
+            "en": "The website could not be read today; web searches found nothing new beyond the GOLD 2027 report and the AJRCCM statement above.",
+            "ar": "تعذّرت قراءة الموقع اليوم؛ ولم يُظهر البحث على الويب جديدًا بعد تقرير GOLD 2027 وبيان AJRCCM المذكور أعلاه."
+          },
+          "url": "https://goldcopd.org"
+        }
+      ]
+    }
+  ]
+}
