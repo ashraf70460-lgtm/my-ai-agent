@@ -1,7 +1,7 @@
 // Research engine: Clinical Intelligence, Deep Research (plan → search → synthesise), article appraisal,
 // guideline comparison, briefings and suggestions. All actions share one set of evidence rules.
 // POST { action, ...} (PIN)  ->  { text | plan | items, references, webSources, model, at }
-import { checkPin } from './_pubmed.js';
+import { requirePin } from './_auth.js';
 import { runClaude, claudeConfigured, DEEP_MODEL } from './_claude.js';
 import { multiSearch, dedupe, rank } from './search.js';
 
@@ -215,7 +215,7 @@ export default async function handler(req, res) {
     if (!fn) return res.status(400).json({ error: 'unknown-action' });
     if (body.action === 'search') return res.status(200).json({ ...(await fn(body)), at: new Date().toISOString() });
     if (!claudeConfigured()) return res.status(501).json({ error: 'no-key' });
-    if (!checkPin(req)) return res.status(401).json({ error: 'bad-pin' });
+    if (!(await requirePin(req, res))) return;
     const out = await fn(body);
     return res.status(200).json({ ...out, at: new Date().toISOString() });
   } catch (e) {

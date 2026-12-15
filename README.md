@@ -30,7 +30,7 @@ Live from the server: PubMed (NCBI E-utilities), Europe PMC (incl. preprints, op
 | Variable | Needed for |
 |---|---|
 | `BLOB_READ_WRITE_TOKEN` | Set. Sync across devices, library documents and PDFs. |
-| `APP_PIN` | Set. Required for saving, uploads and AI; enter it in Settings. |
+| `APP_PIN` | Set. Required for reading and saving your synced data and library, uploads and AI; enter it in Settings. Without it, `/api/state` returns only the agent's tasks and topics. 8 wrong PINs in 15 minutes lock that device out for 30 minutes. Use 6 digits or more. |
 | `ANTHROPIC_API_KEY` | **Required for** deep research, clinical intelligence, appraisal, guideline comparison, AI summaries, briefings-now, suggestions. |
 | `CLAUDE_MODEL` / `CLAUDE_MODEL_DEEP` | Optional; default `claude-sonnet-5-5`. |
 | `NCBI_API_KEY` | Optional; higher PubMed rate limit. |

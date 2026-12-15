@@ -61,6 +61,12 @@
     },
     "api/docs.js": {
       "maxDuration": 30
+    },
+    "api/news.js": {
+      "maxDuration": 60
+    },
+    "api/state.js": {
+      "maxDuration": 30
     }
   }
 }

@@ -1,4 +1,5 @@
 // Personal library documents (AI reports, uploaded PDFs, long notes) stored privately-by-URL in Vercel Blob.
+// Every call needs the app PIN (reads too).
 // GET            -> { docs:[{id,title,kind,size,uploadedAt}] }
 // GET ?id=ID     -> the stored JSON document (reports/notes) or { url } for PDFs
 // PUT { id?, title, kind:"report"|"note", content }          (PIN)  -> { id }
@@ -6,7 +7,7 @@
 // DELETE ?id=ID                                               (PIN)
 import { put, list, del } from '@vercel/blob';
 import crypto from 'node:crypto';
-import { checkPin } from './_pubmed.js';
+import { requirePin } from './_auth.js';
 
 const PREFIX = 'library/';
 const safeId = (s) => String(s || '').replace(/[^a-zA-Z0-9_-]/g, '').slice(0, 64);
@@ -14,6 +15,7 @@ export default async function handler(req, res) {
   res.setHeader('Cache-Control', 'no-store');
   if (!process.env.BLOB_READ_WRITE_TOKEN) return res.status(501).json({ error: 'storage-not-configured' });
   try {
+    if (!(await requirePin(req, res))) return;
     const id = safeId(req.query && req.query.id);
     if (req.method === 'GET') {
       const { blobs } = await list({ prefix: PREFIX, limit: 1000 });
@@ -26,7 +28,6 @@ export default async function handler(req, res) {
       }
       return res.status(200).json({ docs: blobs.map((b) => ({ id: b.pathname.slice(PREFIX.length).replace(/\.(json|pdf)$/, ''), file: b.pathname, size: b.size, uploadedAt: b.uploadedAt })) });
     }
-    if (!checkPin(req)) return res.status(401).json({ error: 'bad-pin' });
     if (req.method === 'PUT' || req.method === 'POST') {
       const body = typeof req.body === 'string' ? JSON.parse(req.body) : req.body || {};
       const nid = safeId(body.id) || crypto.randomBytes(9).toString('base64url');

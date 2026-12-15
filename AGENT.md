@@ -2,9 +2,17 @@
 
 The app is a static site plus a few Vercel Functions. Each agent run **adds one report file and updates the index**, then commits and pushes to `main`. Vercel redeploys within about a minute.
 
+## 0. How to reach the app and the society sites
+
+Scheduled runs **cannot use WebFetch** for these addresses: it is refused in unattended runs, which is why the websites
+section was empty from 4 to 15 Dec 2026. Read the app's endpoints with the **Vercel connector's `web_fetch_vercel_url`**
+tool instead (full URL, e.g. `https://my-ai-agent-coral.vercel.app/api/news?days=3`). Only if that tool is missing or
+fails, try WebFetch, then WebSearch.
+
 ## 1. Read the current settings
 
-`https://my-ai-agent-coral.vercel.app/api/state` → `{ "state": { "tasks": [...], "topics": [...] } }`.
+`https://my-ai-agent-coral.vercel.app/api/state` (no PIN needed) → `{ "state": { "tasks": [...], "topics": [...] } }`.
+Only tasks and topics are returned without the PIN; that is all a run needs.
 If it fails or `state` is null, use `public/data/config.json` in this repo.
 
 - Use only tasks with `"enabled": true`. The main task is `daily-digest`.
@@ -14,11 +22,34 @@ If it fails or `state` is null, use `public/data/config.json` in this repo.
 
 ## 2. Research, by section
 
-**websites** — each site in `task.sources`: new items from roughly the last 24–48 h (WebFetch the news page; if unreadable, WebSearch `site:<domain>` with the current month). Prioritise guidelines, statements and practice-changing news over awards and elections. Nothing new → one item "No new updates".
+**websites** — read `https://my-ai-agent-coral.vercel.app/api/news?days=3` (Vercel connector, see §0). The server fetches
+every site in `task.sources` and returns, per source, `status`, `via` (feed, page or google-news) and `items[]`
+(`title`, `url`, `date` or null).
+- Report items dated in the last 3 days, plus undated items whose URL does not appear in the previous 7 reports (at most 2 undated per site).
+- Skip anything already reported in the previous 7 reports (compare URLs and headlines).
+- Prioritise guidelines, statements and practice-changing news over awards, elections, congress logistics and fundraising.
+- `status: "ok"` and nothing new → one item "No new updates".
+- `status: "unreachable"` → one item "Site could not be checked today" (never "No new updates", which would be untrue).
+- If the endpoint itself fails, use WebSearch `site:<domain>` with the current month and say in the summary that the site was not read directly.
 
 **guidelines** — new or updated guidelines, official statements, technical standards and major reports in respiratory medicine published in the last ~7 days (GOLD, GINA, ERS, ATS, BTS, ACCP/CHEST, NICE, WHO, ESC for PE/PH, IDSA/ATS for infections, AASM for sleep, Saudi Thoracic Society). Use WebSearch and the PubMed connector (`"Practice Guideline"[pt] OR guideline[ti] OR consensus[ti]` with respiratory terms, last 14 days). Don't repeat items from the previous 7 reports unless something changed.
 
-**papers** — the most important new papers (last ~3 days) on the active topics: use the PubMed connector, newest first. Favour RCTs, meta-analyses and papers in NEJM, Lancet, Lancet Respir Med, AJRCCM, ERJ, Thorax, CHEST, JAMA, BMJ. 4–8 items; summary = design, population, main result with numbers, why it matters. Put `PMID` and the DOI link in `url`.
+**Guideline tracker** — when a starred guideline item comes from one of the major bodies above (not a national
+consensus from a single country, unless it is Saudi), also add it to `public/data/guidelines.js` (the app's Guidelines tab):
+- Add one object at the top of `window.PA_GUIDES`, in the same format as the entries there: `id`, `org`, `title`, `short`,
+  `year`, `date`, `status:"current"`, `areas` (use the area codes already used in the file), `url` (doi.org link), `doi`,
+  `pmid`, `evidence`, `verified` (today), `source`, `changes[]`.
+- Confirm the PMID and DOI with the PubMed connector first. Fill `changes[]` only with what the abstract or the official
+  page states; never guess a recommendation. If it replaces an older edition in the file, set `supersedes` on the new
+  entry and `status:"superseded"`, `supersededBy` on the old one.
+- Set `window.PA_GUIDES_VERIFIED` to today's date.
+- Check the file with `node --check public/data/guidelines.js` and commit it together with the report.
+
+**papers** — the most important new papers (last ~3 days) on the active topics: use the PubMed connector, newest first. 4–8 items; summary = design, population, main result with numbers, why it matters. Put `PMID` and the DOI link in `url`.
+- Journals, in order of preference: NEJM, Lancet, Lancet Respir Med, JAMA, JAMA Intern Med, BMJ, Nat Med, AJRCCM, Eur Respir J, Thorax, CHEST, Lancet Infect Dis, Clin Infect Dis, Intensive Care Med, Crit Care Med, Ann Am Thorac Soc, Eur Respir Rev, Respirology, ERJ Open Res, J Heart Lung Transplant, J Thorac Oncol, Sleep, J Clin Sleep Med, Cochrane Database Syst Rev.
+- A paper from any other journal is allowed only if it is an RCT or a meta-analysis that could change practice, and its journal is indexed in MEDLINE. Never use Cureus, Medicine (Baltimore) or other mega-journals with light peer review, and never case reports, narrative reviews, protocols or preprints.
+- If fewer than 4 papers qualify, publish fewer. Do not fill the list with weaker papers.
+- Never repeat a PMID that appeared in the previous 7 reports.
 
 
 ## 3. Write the report file
@@ -70,7 +101,7 @@ Validate both files with `python3 -m json.tool` before committing.
 ## 5. Commit and push
 
 ```bash
-git add public/data/digests
+git add public/data/digests public/data/guidelines.js
 git commit -m "Report <YYYY-MM-DD> (<taskId>)"
 git -c push.negotiate=true push origin main
 ```

@@ -1,16 +1,16 @@
 // Pulmonologist app: Claude (briefings, explanations, suggestions, chat).
-// GET  -> { configured, pinRequired }
+// GET  -> { configured, pinRequired }   (no PIN check here, so it can't be used to test PINs)
 // POST { system, messages:[{role,content}], tools:true|false, maxTokens } -> { text }
-import { checkPin } from './_pubmed.js';
+import { requirePin, pinRequired } from './_auth.js';
 import { runClaude, claudeConfigured } from './_claude.js';
 
 export default async function handler(req, res) {
   res.setHeader('Cache-Control', 'no-store');
   const configured = claudeConfigured();
-  if (req.method === 'GET') return res.status(200).json({ configured, pinRequired: Boolean(process.env.APP_PIN), pinOk: checkPin(req) });
+  if (req.method === 'GET') return res.status(200).json({ configured, pinRequired: pinRequired() });
   if (req.method !== 'POST') { res.setHeader('Allow', 'GET, POST'); return res.status(405).json({ error: 'method-not-allowed' }); }
   if (!configured) return res.status(501).json({ error: 'no-key' });
-  if (!checkPin(req)) return res.status(401).json({ error: 'bad-pin' });
+  if (!(await requirePin(req, res))) return;
   try {
     const body = typeof req.body === 'string' ? JSON.parse(req.body) : req.body || {};
     const messages = (Array.isArray(body.messages) ? body.messages : [])

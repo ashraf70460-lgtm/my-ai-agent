@@ -123,7 +123,3 @@ export async function runSearches(list) {
   return arts.map((a) => ({ ...a, topic: tagged.get(a.pmid) || '' }));
 }
 
-export function checkPin(req) {
-  const need = process.env.APP_PIN;
-  return !need || (req.headers['x-app-pin'] || '') === need;
-}

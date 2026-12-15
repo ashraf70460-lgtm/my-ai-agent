@@ -2,8 +2,20 @@
    Change tables summarise the official documents and published summaries; wording is paraphrased.
    "verified" = date the citation/changes were checked. Always confirm against the original document (url/doi).
    importance: High | Moderate | Low; practice:true = potentially practice-changing. */
-window.PA_GUIDES_VERIFIED = "2026-11-26";
+window.PA_GUIDES_VERIFIED = "2026-12-15";
 window.PA_GUIDES = [
+{id:"ers-postcovid-ild-2026",org:"ERS",title:"ERS Statement on diagnosis and management of post-COVID interstitial lung disease",short:"ERS post-COVID ILD 2026",year:2026,date:"2026-12-10",status:"current",areas:["ild","fibrosis"],url:"https://doi.org/10.1183/13993003.00172-2026",doi:"10.1183/13993003.00172-2026",pmid:"43166925",evidence:"ERS Task Force statement: systematic literature reviews plus multidisciplinary expert consensus on 10 clinical questions (not a GRADE guideline).",verified:"2026-12-15",
+ source:"Eur Respir J, published online 10 Dec 2026 (PubMed abstract). First international consensus document on post-COVID ILD; read the full statement for the individual recommendations.",
+ changes:[
+  {area:"Scope",prev:"No international consensus document on post-COVID ILD",latest:"Statements on definition and CT terminology, multidisciplinary discussion, invasive procedures, glucocorticoids and immunomodulators, antifibrotics, non-drug care, and functional and radiological follow-up",what:"New document",importance:"Moderate",practice:false}
+ ]},
+{id:"gold-sc-gold1-2026",org:"GOLD",title:"Clinical implications and management of COPD with mild airflow obstruction: a report from the GOLD Science Committee",short:"GOLD report: GOLD-1 COPD (2026)",year:2026,date:"2026-12-08",status:"current",areas:["copd"],url:"https://doi.org/10.1016/S2213-2600(26)00319-X",doi:"10.1016/S2213-2600(26)00319-X",pmid:"43154164",evidence:"GOLD Science Committee report with a systematic review (not a GRADE guideline).",verified:"2026-12-15",
+ source:"Lancet Respir Med, published online 8 Dec 2026 (PubMed abstract).",
+ changes:[
+  {area:"GOLD-1 COPD (FEV1 ≥80%), low symptom burden",prev:"No specific guidance for mild airflow obstruction",latest:"Initial monotherapy with a LAMA; smoking cessation and vaccinations for all",what:"Explicit advice for GOLD-1 patients",importance:"Moderate",practice:false},
+  {area:"GOLD-1 COPD, high symptoms or exacerbations",prev:"Follow GOLD groups",latest:"Follow current GOLD recommendations",what:"Unchanged",importance:"Low",practice:false},
+  {area:"Monitoring",prev:"Spirometry at diagnosis and as needed",latest:"Repeated annual spirometry suggested to track progression or reversal",what:"Annual spirometry suggested",importance:"Moderate",practice:false}
+ ]},
 {id:"gold-2027",org:"GOLD",title:"Global Strategy for the Diagnosis, Management and Prevention of COPD — 2027 Report",short:"GOLD 2027",year:2027,date:"2026-11-18",status:"current",supersedes:"gold-2026",areas:["copd"],url:"https://goldcopd.org/",evidence:"GOLD evidence categories A–D (narrative strategy report, not a GRADE guideline).",verified:"2026-11-26",
  source:"Official report (released on World COPD Day, 18 Nov 2026) and published summaries (Healio, HCPLive, AJMC, Nov 2026).",
  changes:[

@@ -53,9 +53,10 @@ async function runTool(name, input, log) {
   throw new Error('unknown tool ' + name);
 }
 
-async function callClaude(payload) {
+async function callClaude(payload, ms) {
   const r = await fetch('https://api.anthropic.com/v1/messages', {
     method: 'POST',
+    signal: AbortSignal.timeout(Math.max(10000, ms || 240000)),
     headers: { 'content-type': 'application/json', 'x-api-key': process.env.ANTHROPIC_API_KEY, 'anthropic-version': '2023-06-01' },
     body: JSON.stringify(payload)
   });
@@ -67,8 +68,12 @@ async function callClaude(payload) {
 /**
  * runClaude({ system, messages, tools, web, maxTokens, model, maxTurns }) -> { text, references, webSources, toolCalls }
  * tools: true for the research tools; web: true to add Anthropic's web search (falls back silently if not allowed).
+ * budgetMs: total time allowed (the functions that call this have a 300 s limit). When too little time is left for
+ * another search round, Claude is told to write the final answer from what it already has, so long deep-research
+ * runs finish with an answer instead of being cut off by the platform.
  */
-export async function runClaude({ system = '', messages, tools = false, web = false, maxTokens = 1200, model, maxTurns = 6 }) {
+export async function runClaude({ system = '', messages, tools = false, web = false, maxTokens = 1200, model, maxTurns = 6, budgetMs = 270000 }) {
+  const deadline = Date.now() + budgetMs;
   const payload = { model: model || MODEL(), max_tokens: Math.min(Math.max(parseInt(maxTokens, 10) || 1200, 200), 16000), messages };
   if (system) payload.system = String(system).slice(0, 30000);
   const tl = [];
@@ -78,14 +83,29 @@ export async function runClaude({ system = '', messages, tools = false, web = fa
   if (tl.length) payload.tools = tl;
   const log = [], webSources = [];
   let toolCalls = 0, convo = messages, textParts = [];
+  // Time needed to write the final answer: about 12 ms per output token plus a margin.
+  const reserve = Math.min(160000, 20000 + payload.max_tokens * 12);
+  const partial = (why) => ({ text: (textParts.join('\n') + '\n\n' + why).trim(), references: log, webSources, toolCalls, webUsed: useWeb, partial: true });
   for (let turn = 0; turn < maxTurns; turn++) {
+    const left = deadline - Date.now();
+    const last = turn === maxTurns - 1 || (turn > 0 && left < reserve);
+    const req = { ...payload, messages: convo };
+    if (last && turn > 0 && payload.tools) {
+      req.tool_choice = { type: 'none' };
+      const tail = convo[convo.length - 1];
+      if (tail && tail.role === 'user' && Array.isArray(tail.content)) req.messages = [...convo.slice(0, -1), { role: 'user', content: [...tail.content, { type: 'text', text: 'Time is nearly up: do not search any more. Write the complete final answer now from what you already have.' }] }];
+    }
     let out;
-    try { out = await callClaude({ ...payload, messages: convo }); }
+    try { out = await callClaude(req, left - 5000); }
     catch (e) {
+      if (e && (e.name === 'TimeoutError' || e.name === 'AbortError')) {
+        if (textParts.length) return partial('(Stopped at the time limit; this answer may be incomplete.)');
+        const err = new Error('The request took too long. Try the concise depth or a narrower question.'); err.status = 504; throw err;
+      }
       if (useWeb && /web_search|tool/i.test(e.message) && e.status === 400) {
-        useWeb = false; payload.tools = tl.filter((t) => t.name !== 'web_search');
-        if (!payload.tools.length) delete payload.tools;
-        out = await callClaude({ ...payload, messages: convo });
+        useWeb = false; req.tools = payload.tools = tl.filter((t) => t.name !== 'web_search');
+        if (!payload.tools.length) { delete payload.tools; delete req.tools; delete req.tool_choice; }
+        out = await callClaude(req, deadline - Date.now() - 5000);
       } else throw e;
     }
     for (const b of out.content || []) {

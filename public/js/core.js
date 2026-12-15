@@ -14,8 +14,8 @@ const PURGE = /belalfadel|t\.me\//i;
 const T = { en: {}, ar: {} };
 function i18n(dict) { for (const l of ['en', 'ar']) Object.assign(T[l], dict[l] || {}); }
 i18n({
-  en: { home: 'Today', research: 'Research', radar: 'Radar', guidelines: 'Guidelines', trials: 'Trials', topics: 'Topics', briefings: 'Briefings', library: 'Library', books: 'Books', more: 'More', settings: 'Settings', save: 'Save', saved: 'Saved', open: 'Open', remove: 'Remove', add: 'Add', close: 'Close', cancel: 'Cancel', back: 'Back', pdf: 'PDF', copy: 'Copy', copied: 'Copied', run: 'Run', search: 'Search', thinking: 'Working…', all: 'All', none: 'None', days: 'days', today: 'Today', new: 'New', loading: 'Loading…', noResults: 'Nothing found.', error: 'Error', verify: 'Verify', appraise: 'Appraise', explain: 'Explain', saveLib: 'Save to library', noAI: 'This needs Claude: add ANTHROPIC_API_KEY in Vercel. Searches and lists work without it.', badPin: 'Wrong or missing PIN. Enter your app PIN in Settings.', offline: "You're offline. Showing saved results.", lastUpdated: 'Last updated', sourcesLbl: 'Sources', abstractOnly: 'Abstract only', openAccess: 'Open access', preprint: 'Preprint — not peer reviewed', retracted: 'RETRACTED', erratum: 'Correction published', conference: 'Conference abstract', dupMerged: 'merged from', online: 'online', published: 'published', citations: 'citations', educational: 'Educational research support — not individualised patient management.', concise: 'Concise', comprehensive: 'Comprehensive', topJournal: 'Top journal', install: 'Install', greet: ['Good morning, Dr. Ashraf.', 'Good afternoon, Dr. Ashraf.', 'Good evening, Dr. Ashraf.'] },
-  ar: { home: 'اليوم', research: 'البحث', radar: 'الرادار', guidelines: 'الإرشادات', trials: 'التجارب', topics: 'التخصصات', briefings: 'الملخصات', library: 'المكتبة', books: 'الكتب', more: 'المزيد', settings: 'الإعدادات', save: 'حفظ', saved: 'محفوظ', open: 'فتح', remove: 'حذف', add: 'إضافة', close: 'إغلاق', cancel: 'إلغاء', back: 'رجوع', pdf: 'PDF', copy: 'نسخ', copied: 'تم النسخ', run: 'تشغيل', search: 'بحث', thinking: 'جارٍ العمل…', all: 'الكل', none: 'لا شيء', days: 'يوم', today: 'اليوم', new: 'جديد', loading: 'جارٍ التحميل…', noResults: 'لا توجد نتائج.', error: 'خطأ', verify: 'تحقّق', appraise: 'تقييم نقدي', explain: 'اشرح', saveLib: 'حفظ في المكتبة', noAI: 'هذه الميزة تحتاج Claude: أضف ANTHROPIC_API_KEY في Vercel. البحث والقوائم تعمل بدونه.', badPin: 'الرمز غير صحيح أو مفقود. أدخل رمز التطبيق في الإعدادات.', offline: 'أنت غير متصل. تُعرض النتائج المحفوظة.', lastUpdated: 'آخر تحديث', sourcesLbl: 'المصادر', abstractOnly: 'الملخص فقط', openAccess: 'وصول مفتوح', preprint: 'نسخة أولية — غير محكّمة', retracted: 'مسحوب', erratum: 'نُشر تصحيح', conference: 'ملخص مؤتمر', dupMerged: 'مدمج من', online: 'إلكترونيًا', published: 'نُشر', citations: 'استشهاد', educational: 'دعم بحثي تعليمي — وليس إدارة علاجية فردية.', concise: 'مختصر', comprehensive: 'شامل', topJournal: 'مجلة كبرى', install: 'تثبيت', greet: ['صباح الخير د. أشرف.', 'مساء الخير د. أشرف.', 'مساء الخير د. أشرف.'] }
+  en: { home: 'Today', research: 'Research', radar: 'Radar', guidelines: 'Guidelines', trials: 'Trials', topics: 'Topics', briefings: 'Briefings', library: 'Library', books: 'Books', more: 'More', settings: 'Settings', save: 'Save', saved: 'Saved', open: 'Open', remove: 'Remove', add: 'Add', close: 'Close', cancel: 'Cancel', back: 'Back', pdf: 'PDF', copy: 'Copy', copied: 'Copied', run: 'Run', search: 'Search', thinking: 'Working…', all: 'All', none: 'None', days: 'days', today: 'Today', new: 'New', loading: 'Loading…', noResults: 'Nothing found.', error: 'Error', verify: 'Verify', appraise: 'Appraise', explain: 'Explain', saveLib: 'Save to library', noAI: 'This needs Claude: add ANTHROPIC_API_KEY in Vercel. Searches and lists work without it.', badPin: 'Wrong or missing PIN. Enter your app PIN in Settings.', locked: 'Too many wrong PINs. Try again in 30 minutes.', offline: "You're offline. Showing saved results.", lastUpdated: 'Last updated', sourcesLbl: 'Sources', abstractOnly: 'Abstract only', openAccess: 'Open access', preprint: 'Preprint — not peer reviewed', retracted: 'RETRACTED', erratum: 'Correction published', conference: 'Conference abstract', dupMerged: 'merged from', online: 'online', published: 'published', citations: 'citations', educational: 'Educational research support — not individualised patient management.', concise: 'Concise', comprehensive: 'Comprehensive', topJournal: 'Top journal', install: 'Install', greet: ['Good morning, Dr. Ashraf.', 'Good afternoon, Dr. Ashraf.', 'Good evening, Dr. Ashraf.'] },
+  ar: { home: 'اليوم', research: 'البحث', radar: 'الرادار', guidelines: 'الإرشادات', trials: 'التجارب', topics: 'التخصصات', briefings: 'الملخصات', library: 'المكتبة', books: 'الكتب', more: 'المزيد', settings: 'الإعدادات', save: 'حفظ', saved: 'محفوظ', open: 'فتح', remove: 'حذف', add: 'إضافة', close: 'إغلاق', cancel: 'إلغاء', back: 'رجوع', pdf: 'PDF', copy: 'نسخ', copied: 'تم النسخ', run: 'تشغيل', search: 'بحث', thinking: 'جارٍ العمل…', all: 'الكل', none: 'لا شيء', days: 'يوم', today: 'اليوم', new: 'جديد', loading: 'جارٍ التحميل…', noResults: 'لا توجد نتائج.', error: 'خطأ', verify: 'تحقّق', appraise: 'تقييم نقدي', explain: 'اشرح', saveLib: 'حفظ في المكتبة', noAI: 'هذه الميزة تحتاج Claude: أضف ANTHROPIC_API_KEY في Vercel. البحث والقوائم تعمل بدونه.', badPin: 'الرمز غير صحيح أو مفقود. أدخل رمز التطبيق في الإعدادات.', locked: 'محاولات خاطئة كثيرة للرمز. حاول مرة أخرى بعد 30 دقيقة.', offline: 'أنت غير متصل. تُعرض النتائج المحفوظة.', lastUpdated: 'آخر تحديث', sourcesLbl: 'المصادر', abstractOnly: 'الملخص فقط', openAccess: 'وصول مفتوح', preprint: 'نسخة أولية — غير محكّمة', retracted: 'مسحوب', erratum: 'نُشر تصحيح', conference: 'ملخص مؤتمر', dupMerged: 'مدمج من', online: 'إلكترونيًا', published: 'نُشر', citations: 'استشهاد', educational: 'دعم بحثي تعليمي — وليس إدارة علاجية فردية.', concise: 'مختصر', comprehensive: 'شامل', topJournal: 'مجلة كبرى', install: 'تثبيت', greet: ['صباح الخير د. أشرف.', 'مساء الخير د. أشرف.', 'مساء الخير د. أشرف.'] }
 });
 
 /* ---------- state ---------- */
@@ -62,6 +62,8 @@ function load(o) {
 }
 let S = fresh();
 try { const raw = localStorage.getItem(KEY); if (raw) S = load(JSON.parse(raw)); else { const old = JSON.parse(localStorage.getItem('ma.saved') || '[]'); if (Array.isArray(old)) S.saved = old.map(normSaved).filter(Boolean); } } catch (e) {}
+const PM = window.PulmoMerge;
+let snap = PM.ids(S); // ids at the last save, to remember deletions
 let PIN = ''; try { PIN = localStorage.getItem(PINKEY) || JSON.parse(localStorage.getItem('ma.pin') || '""') || ''; } catch (e) {}
 const t = (k) => (T[S.lang] || T.en)[k] ?? T.en[k] ?? k;
 const L = (v) => (v && typeof v === 'object' ? v[S.lang] || v.en || v.ar || '' : v || '');
@@ -71,24 +73,34 @@ let C = {}; try { C = JSON.parse(localStorage.getItem(CACHE) || '{}'); } catch (
 const cache = { get: (k) => C[k], set: (k, v) => { C[k] = v; try { localStorage.setItem(CACHE, JSON.stringify(C)); } catch (e) { C = { [k]: v }; try { localStorage.setItem(CACHE, JSON.stringify(C)); } catch (x) {} } } };
 
 /* ---------- server ---------- */
-const status = { ai: false, sync: false, ready: false, pin: true };
+const status = { ai: false, sync: false, ready: false, pin: true, auth: false };
 async function api(path, opts = {}) {
   let r;
-  try { r = await fetch(path, { method: opts.method || 'GET', cache: 'no-store', headers: { 'Content-Type': 'application/json', 'x-app-pin': PIN }, body: opts.body ? JSON.stringify(opts.body) : undefined, signal: opts.signal }); }
+  try { r = await fetch(path, { method: opts.method || 'GET', cache: 'no-store', headers: { 'Content-Type': 'application/json', 'x-app-pin': opts.noPin ? '' : PIN }, body: opts.body ? JSON.stringify(opts.body) : undefined, signal: opts.signal }); }
   catch (e) { const err = new Error(navigator.onLine ? 'Network error' : t('offline')); err.code = 'network'; throw err; }
   let j = {}; try { j = await r.json(); } catch (e) {}
   if (!r.ok) { const err = new Error(j.detail || j.error || 'HTTP ' + r.status); err.code = j.error || r.status; throw err; }
   return j;
 }
-function errMsg(e) { if (!navigator.onLine) return t('offline'); if (e && e.code === 'bad-pin') return t('badPin'); if (e && e.code === 'no-key') return t('noAI'); return (e && e.message) || t('error'); }
+function errMsg(e) { if (!navigator.onLine) return t('offline'); if (e && e.code === 'bad-pin') return t('badPin'); if (e && e.code === 'locked') return t('locked'); if (e && e.code === 'no-key') return t('noAI'); return (e && e.message) || t('error'); }
 const research = (action, body = {}) => api('/api/research', { method: 'POST', body: { action, lang: S.researchLang || S.lang, ...body } });
 let saving = false, again = false, timer = null;
-function save() { S.edited = Date.now(); try { localStorage.setItem(KEY, JSON.stringify(S)); } catch (e) {} clearTimeout(timer); timer = setTimeout(flush, 1200); }
+function persist() { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch (e) {} }
+function adopt(next) { S = next; snap = PM.ids(S); persist(); }
+function save() { const now = Date.now(); snap = PM.noteGone(snap, S, now); S.edited = now; persist(); clearTimeout(timer); timer = setTimeout(flush, 1200); }
 async function flush() {
-  if (!status.sync || !status.ready || !S.tasks.length) return;
+  if (!status.sync || !status.ready || !status.auth || !S.tasks.length) return;
   if (saving) { again = true; return; }
   saving = true;
-  try { await api('/api/state', { method: 'PUT', body: S }); } catch (e) { if (e.code === 'bad-pin' && PIN) toast(t('badPin')); }
+  const sent = S.edited;
+  try {
+    const j = await api('/api/state', { method: 'PUT', body: S });
+    if (S.edited === sent) {
+      // The server merged in items saved from another device: take them, unless something changed here meanwhile.
+      if (j.state && j.state.topics) { adopt(load({ ...j.state, syncedAt: j.edited || sent })); rerender(); }
+      else { S.syncedAt = sent; persist(); }
+    }
+  } catch (e) { if ((e.code === 'bad-pin' || e.code === 'locked') && PIN) toast(errMsg(e)); }
   saving = false; if (again) { again = false; flush(); }
 }
 function setPin(p) { PIN = p; try { localStorage.setItem(PINKEY, p); } catch (e) {} }
@@ -286,20 +298,38 @@ async function saveReport(doc) {
 async function boot() {
   const cfg = await fetch('/data/config.json', { cache: 'no-store' }).then((r) => r.json()).catch(() => ({ tasks: [] }));
   if (!S.tasks.length) S.tasks = (cfg.tasks || []).map(fixTask);
-  await api('/api/claude').then((j) => { status.ai = !!j.configured; status.pin = j.pinOk !== false; }).catch(() => { status.ai = false; });
+  await api('/api/claude').then((j) => { status.ai = !!j.configured; }).catch(() => { status.ai = false; });
   try {
-    const j = await api('/api/state'); status.sync = true;
-    const R = j.state;
-    if (R) {
-      if (R.topics && (R.edited || 0) > (S.edited || 0)) { const run = S.run && (!R.run || (S.run.at || 0) > (R.run.at || 0)) ? S.run : R.run; S = load({ ...R, run }); PA.S = S; }
-      else {
-        if (Array.isArray(R.tasks) && R.tasks.length && !R.topics) S.tasks = R.tasks.map(fixTask);
-        if (Array.isArray(R.saved)) { const m = new Map(); [...R.saved.map(normSaved), ...S.saved].filter(Boolean).forEach((x) => { if (!m.has(x.id)) m.set(x.id, x); }); S.saved = [...m.values()]; }
-      }
+    let j;
+    try { j = await api('/api/state'); }
+    catch (e) {
+      if (e.code !== 'bad-pin' && e.code !== 'locked') throw e;
+      if (e.code === 'locked') toast(t('locked'));
+      j = await api('/api/state', { noPin: true });
     }
-    try { localStorage.setItem(KEY, JSON.stringify(S)); } catch (e) {}
+    status.sync = true;
+    status.auth = j.auth !== false;
+    status.pin = status.auth || !j.pinRequired;
+    const R = status.auth ? j.state : null;
+    let push = false;
+    if (R && R.topics) {
+      const run = S.run && (!R.run || (S.run.at || 0) > (R.run.at || 0)) ? S.run : R.run;
+      // Devices from before item-by-item sync have no syncedAt: for them, local wins only if it is newer.
+      const unsynced = S.syncedAt == null ? (S.edited || 0) > (R.edited || 0) : (S.edited || 0) > (S.syncedAt || 0);
+      if (!S.edited || !unsynced) {
+        // Nothing unsynced on this device: take the stored copy as it is.
+        adopt(load({ ...R, run, syncedAt: R.edited || 0 }));
+      } else {
+        // This device has changes that never reached the server: combine both copies item by item.
+        const m = PM.merge(R, S);
+        adopt(load({ ...m.state, run, syncedAt: S.syncedAt || 0 }));
+        push = true;
+      }
+    } else if (R && Array.isArray(R.tasks) && R.tasks.length) { S.tasks = R.tasks.map(fixTask); persist(); push = true; }
+    else if (status.auth && !R) push = true;
+    persist();
     status.ready = true;
-    if (!R || !R.topics || (S.edited || 0) > (R.edited || 0) || (R.schema || 0) < 3) flush();
+    if (push || (R && (R.schema || 0) < 3)) flush();
   } catch (e) { status.sync = false; status.ready = true; }
   rerender();
 }
