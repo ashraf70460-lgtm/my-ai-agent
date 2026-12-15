@@ -1,6 +1,18 @@
 {
   "digests": [
     {
+      "id": "2026-12-15-daily-digest",
+      "date": "2026-12-15",
+      "taskId": "daily-digest",
+      "file": "2026-12-15-daily-digest.json",
+      "title": {
+        "en": "Bariatric surgery and asthma control; childhood asthma remission in 800,000 Danish children; HFNC meta-analysis",
+        "ar": "جراحة السمنة والسيطرة على الربو؛ هدأة ربو الأطفال لدى 800,000 طفل دنماركي؛ وتحليل تجميعي لـ HFNC"
+      },
+      "starCount": 0,
+      "itemCount": 12
+    },
+    {
       "id": "2026-12-14-daily-digest",
       "date": "2026-12-14",
       "taskId": "daily-digest",

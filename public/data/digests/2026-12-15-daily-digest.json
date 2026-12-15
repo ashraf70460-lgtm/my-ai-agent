@@ -1,0 +1,209 @@
+{
+  "id": "2026-12-15-daily-digest",
+  "date": "2026-12-15",
+  "taskId": "daily-digest",
+  "generatedAt": "2026-12-15T03:40:19Z",
+  "title": {
+    "en": "Bariatric surgery and asthma control; childhood asthma remission in 800,000 Danish children; HFNC meta-analysis",
+    "ar": "جراحة السمنة والسيطرة على الربو؛ هدأة ربو الأطفال لدى 800,000 طفل دنماركي؛ وتحليل تجميعي لـ HFNC"
+  },
+  "topPick": {
+    "en": "Obese patients with poorly controlled asthma: a meta-analysis of 6,009 patients shows bariatric surgery improves ACT by ~3.6 points, with ~40% reporting asthma resolution at ≥2 years — though exacerbation and type 2 biomarker benefits are not established.",
+    "ar": "مرضى الربو البدينون غير المسيطر عليهم: يُظهر تحليل تجميعي لـ 6,009 مرضى أن جراحة السمنة تحسّن ACT بنحو 3.6 نقاط، مع زوال الربو لدى نحو 40% بعد سنتين فأكثر — رغم عدم ثبوت الفائدة في النوبات ومؤشرات النمط 2."
+  },
+  "sections": [
+    {
+      "category": "guidelines",
+      "sourceId": "guidelines-scan",
+      "source": "Guidelines scan (PubMed + web)",
+      "items": [
+        {
+          "star": false,
+          "headline": {
+            "en": "Guidelines scan (PubMed + web): no new respiratory guideline or statement in the past 7 days beyond those already reported",
+            "ar": "مسح الإرشادات (PubMed والويب): لا إرشادات أو بيانات تنفسية جديدة خلال الأيام السبعة الماضية سوى ما سبق نشره"
+          },
+          "summary": {
+            "en": "Already covered this week: ERS post-COVID ILD statement, GINA 2026 executive summary in Respirology, and GOLD's 'New Narrative on COPD' in AJRCCM. ERJ also published correspondence clarifying which patients recommendation 4 of the ERS/ESGE/ESTS endosonography guideline applies to (PMID 43166930).",
+            "ar": "سبق تغطية: بيان ERS حول ILD بعد COVID، والملخص التنفيذي لتقرير GINA 2026 في Respirology، و«الرواية الجديدة» لـ GOLD عن COPD في AJRCCM. كما نشرت ERJ مراسلة توضّح الفئة التي تنطبق عليها التوصية الرابعة من إرشاد ERS/ESGE/ESTS للتنظير بالموجات فوق الصوتية الداخلية (PMID 43166930)."
+          },
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43166930/"
+        }
+      ]
+    },
+    {
+      "category": "papers",
+      "sourceId": "pubmed",
+      "source": "PubMed",
+      "items": [
+        {
+          "star": false,
+          "headline": {
+            "en": "Meta-analysis of 28 studies (n=6,009): bariatric surgery improves asthma control in obesity; ~4 in 10 stop or resolve asthma at ≥2 years (Obes Surg)",
+            "ar": "تحليل تجميعي لـ 28 دراسة (6,009 مرضى): جراحة السمنة تحسّن السيطرة على الربو، ونحو 4 من كل 10 يبلغون «زوال» الربو بعد سنتين أو أكثر (Obes Surg)"
+          },
+          "summary": {
+            "en": "Systematic review with GRADE. Study-defined asthma resolution was 44% at 1 year and 42% at ≥2 years; ACT rose by 3.6 points and ACQ fell by ~1.0 at 1 year, with better FEV1/FVC and quality of life. Severe-exacerbation healthcare use and type 2 biomarkers did not consistently improve, and certainty is low. PMID 43184883. Supports discussing metabolic surgery for obese, poorly controlled asthma, without promising remission.",
+            "ar": "مراجعة منهجية مع تقييم GRADE. بلغت نسبة «زوال الربو» وفق تعريف كل دراسة 44% بعد سنة و42% بعد سنتين فأكثر؛ وارتفعت درجة ACT بمقدار 3.6 وانخفضت ACQ بنحو 1.0 بعد سنة، مع تحسّن FEV1 وFVC وجودة الحياة. لم يتحسّن استخدام الرعاية بسبب النوبات الشديدة ولا مؤشرات الالتهاب من النمط 2 بشكل ثابت، ودرجة اليقين منخفضة. PMID 43184883. يدعم مناقشة الجراحة الأيضية لمرضى الربو البدينين غير المسيطر عليهم دون الوعد بهدأة كاملة."
+          },
+          "url": "https://doi.org/10.1007/s11695-026-08994-7"
+        },
+        {
+          "star": false,
+          "headline": {
+            "en": "Nationwide Danish cohort of ~800,000 children: 56% of 'asthma-pattern' children remit by 18; type 2 inflammation predicts persistence (JACI)",
+            "ar": "دراسة أترابية وطنية دنماركية لنحو 800,000 طفل: 56% من الأطفال ذوي نمط الربو يدخلون في هدأة قبل 18 عامًا؛ والالتهاب من النمط 2 يتنبأ بالاستمرار (JACI)"
+          },
+          "summary": {
+            "en": "All children born in Denmark 1995–2005 (n=796,307) followed to age 18; sequence clustering of ICS and reliever dispensing found seven patterns. 22.5% ever used inhalers; 10% had asthma-like patterns, of whom 56% remitted and 44% persisted. Higher blood eosinophils and IgE, prematurity and low birth weight marked asthma; type 2 inflammation was the strongest predictor of persistence. PMID 43172366. Useful for counselling families and for adult-clinic transition planning.",
+            "ar": "شملت الدراسة جميع المولودين في الدنمارك بين 1995 و2005 (796,307 أطفال) حتى سن 18، وحدّد التجميع التسلسلي لصرف ICS وموسّعات الإنقاذ سبعة أنماط. استخدم 22.5% أجهزة الاستنشاق، وكان لدى 10% نمط يوحي بالربو، دخل 56% منهم في هدأة واستمر 44%. ارتبط الربو بارتفاع الحمضات وIgE والخداج وانخفاض وزن الولادة، وكان الالتهاب من النمط 2 أقوى منبئ بالاستمرار. PMID 43172366. مفيدة في إرشاد الأسر والتخطيط للانتقال إلى عيادات البالغين."
+          },
+          "url": "https://doi.org/10.1016/j.jaci.2026.12.1063"
+        },
+        {
+          "star": false,
+          "headline": {
+            "en": "Updated meta-analysis of 16 RCTs (n=4,404): HFNC vs conventional oxygen in acute respiratory failure — intubation trend only, no mortality benefit (Medicine)",
+            "ar": "تحليل تجميعي محدَّث لـ 16 تجربة عشوائية (4,404 مرضى): HFNC مقابل الأكسجين التقليدي في الفشل التنفسي الحاد — اتجاه لخفض التنبيب دون فائدة في الوفيات (Medicine)"
+          },
+          "summary": {
+            "en": "Invasive ventilation RR 0.83 (95% CI 0.68–1.01), mortality RR 0.96 (0.84–1.11), escalation RR 0.73 (0.52–1.03); hospital stay ~0.7 days shorter. Effects may vary by setting. PMID 43172284. Reinforces HFNC as a reasonable first-line option for hypoxaemic failure, but not a proven survival intervention.",
+            "ar": "بلغت نسبة الخطر للتهوية الغازية 0.83 (فاصل ثقة 95%: 0.68–1.01)، وللوفيات 0.96 (0.84–1.11)، ولتصعيد الدعم 0.73 (0.52–1.03)؛ وقصرت الإقامة بالمستشفى بنحو 0.7 يوم. قد تختلف التأثيرات بحسب بيئة الرعاية. PMID 43172284. يعزّز مكانة HFNC خيارًا أوليًا معقولًا في الفشل التنفسي ناقص الأكسجة، لا تدخّلًا مثبتًا لتحسين البقاء."
+          },
+          "url": "https://doi.org/10.1097/MD.0000000000051892"
+        },
+        {
+          "star": false,
+          "headline": {
+            "en": "Meta-analysis of 12 national surveys (264,530 people): bacteriologically confirmed TB is ~4-fold more prevalent with HIV in Southern/Eastern Africa (AIDS)",
+            "ar": "تحليل تجميعي لـ 12 مسحًا وطنيًا (264,530 شخصًا): السل المؤكد جرثوميًا أكثر انتشارًا بنحو 4 أضعاف لدى المصابين بـ HIV في جنوب أفريقيا وشرقها (AIDS)"
+          },
+          "summary": {
+            "en": "Bayesian meta-regression of TB prevalence surveys: pooled RR 3.86 (95% CrI 2.41–5.53). Notification-to-prevalence ratios were higher in people with HIV (1.70 vs 0.64), meaning HIV-negative TB is more often undetected. PMID 43186240. Relevant to screening policy for migrant workers from high-burden regions.",
+            "ar": "تحليل انحدار بايزي لمسوحات انتشار السل: نسبة الخطر المجمّعة 3.86 (فاصل موثوقية 95%: 2.41–5.53). كانت نسبة الإبلاغ إلى الانتشار أعلى لدى المصابين بـ HIV (1.70 مقابل 0.64)، أي أن السل لدى غير المصابين بـ HIV يبقى غير مكتشف أكثر. PMID 43186240. ذو صلة بسياسات تحرّي العمالة الوافدة من المناطق عالية العبء."
+          },
+          "url": "https://doi.org/10.1097/QAD.0000000000004673"
+        },
+        {
+          "star": false,
+          "headline": {
+            "en": "Meta-analysis of 14 RCTs (1,182 children): no spacer or valved holding chamber design is consistently superior for bronchodilator delivery (Eur J Pediatr)",
+            "ar": "تحليل تجميعي لـ 14 تجربة عشوائية (1,182 طفلًا): لا يتفوّق أي تصميم للفاصل (spacer) أو الحجرة ذات الصمام باستمرار في إيصال موسّعات القصبات (Eur J Pediatr)"
+          },
+          "summary": {
+            "en": "Homemade vs commercial, valved vs non-valved and coated vs uncoated devices gave similar FEV1 change (MD 3.4%; 95% CI −0.3 to 7.0), PEF and SpO2; one trial in infants favoured a higher-delivery chamber. Evidence is small and imprecise, so not proof of equivalence. PMID 43181532. Supports using a homemade spacer when a commercial one is unavailable.",
+            "ar": "أعطت الأجهزة المصنوعة منزليًا مقابل التجارية، وذات الصمام مقابل عديمة الصمام، والمطلية مقابل غير المطلية تغيّرًا متقاربًا في FEV1 (فرق المتوسطات 3.4%؛ فاصل ثقة 95%: −0.3 إلى 7.0) وفي PEF وSpO2؛ وفضّلت تجربة واحدة على الرضّع حجرة ذات إيصال أعلى. الأدلة قليلة وغير دقيقة فلا تثبت التكافؤ. PMID 43181532. تدعم استخدام فاصل منزلي الصنع عند عدم توفر الفاصل التجاري."
+          },
+          "url": "https://doi.org/10.1007/s00431-026-07716-6"
+        },
+        {
+          "star": false,
+          "headline": {
+            "en": "Phase 3 RCT in India (n=258): once-daily vilanterol/umeclidinium/fluticasone furoate is non-inferior to indacaterol/glycopyrronium/mometasone in asthma (Cureus)",
+            "ar": "تجربة عشوائية من المرحلة 3 في الهند (258 مريضًا): ثلاثي vilanterol/umeclidinium/fluticasone furoate مرة يوميًا غير أدنى من indacaterol/glycopyrronium/mometasone في الربو (Cureus)"
+          },
+          "summary": {
+            "en": "Open-label, 12 weeks, persistent asthma; trough FEV1 rose 343 vs 328 mL (difference 15 mL; 95% CI −44 to 75; margin −150 mL), with no differences in ACT, exacerbations or safety. Industry-sponsored, open-label and short. PMID 43182253. Head-to-head data between the two once-daily single-inhaler triple therapies used in asthma.",
+            "ar": "تجربة مفتوحة لمدة 12 أسبوعًا في الربو المستمر؛ ارتفع FEV1 القاعدي 343 مقابل 328 مل (الفرق 15 مل؛ فاصل ثقة 95%: −44 إلى 75؛ هامش عدم الدونية −150 مل)، دون فروق في ACT أو النوبات أو السلامة. ممولة من الصناعة ومفتوحة وقصيرة. PMID 43182253. بيانات مقارنة مباشرة بين علاجين ثلاثيين في جهاز واحد مرة يوميًا للربو."
+          },
+          "url": "https://doi.org/10.7759/cureus.119573"
+        }
+      ]
+    },
+    {
+      "category": "websites",
+      "sourceId": "ats",
+      "source": "ATS — American Thoracic Society",
+      "items": [
+        {
+          "star": false,
+          "headline": {
+            "en": "No new updates",
+            "ar": "لا مستجدات"
+          },
+          "summary": {
+            "en": "No new items found in the last 24–48 h (the site could not be opened directly this run; checked via web search).",
+            "ar": "لم يُعثر على مستجدات خلال آخر 24–48 ساعة (تعذّر فتح الموقع مباشرة في هذه الجولة؛ جرى التحقق عبر البحث على الويب)."
+          },
+          "url": "https://site.thoracic.org/press-releases"
+        }
+      ]
+    },
+    {
+      "category": "websites",
+      "sourceId": "bts",
+      "source": "BTS — British Thoracic Society",
+      "items": [
+        {
+          "star": false,
+          "headline": {
+            "en": "No new updates",
+            "ar": "لا مستجدات"
+          },
+          "summary": {
+            "en": "No new items found in the last 24–48 h (the site could not be opened directly this run; checked via web search).",
+            "ar": "لم يُعثر على مستجدات خلال آخر 24–48 ساعة (تعذّر فتح الموقع مباشرة في هذه الجولة؛ جرى التحقق عبر البحث على الويب)."
+          },
+          "url": "https://www.brit-thoracic.org.uk"
+        }
+      ]
+    },
+    {
+      "category": "websites",
+      "sourceId": "ers",
+      "source": "ERS — European Respiratory Society",
+      "items": [
+        {
+          "star": false,
+          "headline": {
+            "en": "No new updates",
+            "ar": "لا مستجدات"
+          },
+          "summary": {
+            "en": "No new items found in the last 24–48 h (the site could not be opened directly this run; checked via web search).",
+            "ar": "لم يُعثر على مستجدات خلال آخر 24–48 ساعة (تعذّر فتح الموقع مباشرة في هذه الجولة؛ جرى التحقق عبر البحث على الويب)."
+          },
+          "url": "https://www.ersnet.org"
+        }
+      ]
+    },
+    {
+      "category": "websites",
+      "sourceId": "gina",
+      "source": "GINA — Global Initiative for Asthma",
+      "items": [
+        {
+          "star": false,
+          "headline": {
+            "en": "No new updates",
+            "ar": "لا مستجدات"
+          },
+          "summary": {
+            "en": "No new items found in the last 24–48 h (the site could not be opened directly this run; checked via web search).",
+            "ar": "لم يُعثر على مستجدات خلال آخر 24–48 ساعة (تعذّر فتح الموقع مباشرة في هذه الجولة؛ جرى التحقق عبر البحث على الويب)."
+          },
+          "url": "https://ginasthma.org/category/news/"
+        }
+      ]
+    },
+    {
+      "category": "websites",
+      "sourceId": "gold",
+      "source": "GOLD — COPD",
+      "items": [
+        {
+          "star": false,
+          "headline": {
+            "en": "No new updates",
+            "ar": "لا مستجدات"
+          },
+          "summary": {
+            "en": "No new items found in the last 24–48 h (the site could not be opened directly this run; checked via web search).",
+            "ar": "لم يُعثر على مستجدات خلال آخر 24–48 ساعة (تعذّر فتح الموقع مباشرة في هذه الجولة؛ جرى التحقق عبر البحث على الويب)."
+          },
+          "url": "https://goldcopd.org"
+        }
+      ]
+    }
+  ]
+}
