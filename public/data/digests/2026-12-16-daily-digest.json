@@ -1,0 +1,247 @@
+{
+  "id": "2026-12-16-daily-digest",
+  "date": "2026-12-16",
+  "taskId": "daily-digest",
+  "generatedAt": "2026-12-16T03:50:00Z",
+  "title": {
+    "en": "PEITHO-3: reduced-dose thrombolysis fails in intermediate-risk PE; 7% saline cuts COPD exacerbations; new French paediatric asthma guideline",
+    "ar": "PEITHO-3: فشل الحلّ المخفّض الجرعة للخثرة في الانصمام الرئوي متوسط الخطورة؛ المحلول الملحي 7% يقلل تفاقم COPD؛ وإرشادات فرنسية جديدة لربو الأطفال"
+  },
+  "topPick": {
+    "en": "PEITHO-3 (Lancet, n=798): half-dose alteplase plus anticoagulation did not reduce death, decompensation or recurrent PE at 30 days in intermediate-risk PE (4% vs 5%) and caused more severe bleeding (2% vs 0) — keep anticoagulation with close monitoring and rescue reperfusion as the default.",
+    "ar": "PEITHO-3 (Lancet، 798 مريضًا): لم يخفّض alteplase بنصف الجرعة مع مضادات التخثر الوفاةَ أو الانهيار الدموي أو تكرار الانصمام خلال 30 يومًا في الانصمام الرئوي متوسط الخطورة (4% مقابل 5%)، وزاد النزف الشديد (2% مقابل 0) — يبقى النهج الافتراضي مضادات التخثر مع المراقبة اللصيقة وإعادة التروية الإنقاذية."
+  },
+  "sections": [
+    {
+      "category": "papers",
+      "sourceId": "pubmed",
+      "source": "PubMed",
+      "items": [
+        {
+          "star": true,
+          "headline": {
+            "en": "PEITHO-3 (Lancet): reduced-dose alteplase does not improve outcomes in intermediate-risk PE and causes more major bleeding",
+            "ar": "PEITHO-3 (Lancet): جرعة مخفّضة من alteplase لا تحسّن النتائج في الانصمام الرئوي متوسط الخطورة وتزيد النزف الكبير"
+          },
+          "summary": {
+            "en": "Double-blind RCT, 798 patients with intermediate-risk PE (RV:LV >1.0, raised troponin and ≥1 clinical severity criterion) in 58 hospitals: alteplase 0.6 mg/kg (max 50 mg over 15 min) plus anticoagulation vs placebo plus anticoagulation. Death, haemodynamic decompensation or recurrent PE at 30 days: 4% vs 5% (OR 0.69, 95% CI 0.34–1.38; p=0.29). Severe/life-threatening bleeding 6 (2%) vs 0, including 2 intracranial haemorrhages. Supports anticoagulation alone with close monitoring and rescue reperfusion, rather than routine systemic thrombolysis, in this group. PMID 43186684.",
+            "ar": "تجربة معشّاة مزدوجة التعمية شملت 798 مريضًا بانصمام رئوي متوسط الخطورة (نسبة RV:LV أكبر من 1.0 مع ارتفاع التروبونين ومعيار سريري واحد على الأقل للشدة) في 58 مستشفى: alteplase بجرعة 0.6 ملغ/كغ (بحد أقصى 50 ملغ خلال 15 دقيقة) مع مضادات التخثر مقابل دواء وهمي مع مضادات التخثر. بلغت نسبة الوفاة أو الانهيار الدموي أو تكرار الانصمام خلال 30 يومًا 4% مقابل 5% (OR 0.69؛ فاصل الثقة 95%: 0.34–1.38؛ p=0.29). حدث نزف شديد أو مهدِّد للحياة لدى 6 مرضى (2%) مقابل لا أحد، منها حالتا نزف داخل القحف. تدعم النتائج الاكتفاء بمضادات التخثر مع المراقبة اللصيقة وإعادة التروية الإنقاذية بدلًا من الحلّ الجهازي الروتيني للخثرة لدى هذه الفئة. PMID 43186684."
+          },
+          "url": "https://doi.org/10.1016/S0140-6736(26)02412-8"
+        },
+        {
+          "star": false,
+          "headline": {
+            "en": "MUCACT RCT (ERJ Open Res): nebulised 7% saline cut COPD exacerbations by 37% vs carbocisteine in patients struggling to expectorate",
+            "ar": "تجربة MUCACT (ERJ Open Res): المحلول الملحي 7% بالإرذاذ خفّض نوبات تفاقم COPD بنسبة 37% مقارنةً بـ carbocisteine لدى المرضى الذين يجدون صعوبة في إخراج البلغم"
+          },
+          "summary": {
+            "en": "Pragmatic UK multicentre RCT, 206 COPD patients (stopped early; 860 planned), both arms with active cycle breathing for 12 months. No difference in CAT score (primary; underpowered), but fewer exacerbations with 7% saline (HR 0.63, 95% CI 0.40–0.99); more cough, no excess serious adverse events. A hypothesis-strengthening option for hypersecretory COPD. PMID 43189819.",
+            "ar": "تجربة معشّاة عملية متعددة المراكز في المملكة المتحدة شملت 206 مرضى COPD (أُوقفت مبكرًا من أصل 860 مخططًا لهم)، مع تقنية التنفس الدوري النشط في الذراعين لمدة 12 شهرًا. لم يختلف مقياس CAT (النتيجة الأولية، مع قصور في القوة الإحصائية)، لكن نوبات التفاقم كانت أقل مع المحلول الملحي 7% (HR 0.63؛ فاصل الثقة 95%: 0.40–0.99)، مع زيادة السعال ودون زيادة في الأحداث الضارة الخطيرة. خيار واعد لمرضى COPD كثيري الإفراز. PMID 43189819."
+          },
+          "url": "https://doi.org/10.1183/23120541.00753-2026"
+        },
+        {
+          "star": false,
+          "headline": {
+            "en": "Nature Medicine: no single near-point-of-care blood test predicts incident TB in household contacts well enough; Xpert MTB Host Response plus CRP performs best",
+            "ar": "Nature Medicine: لا يوجد اختبار دم سريع منفرد يتنبأ بالسل لدى المخالطين المنزليين بدقة كافية؛ والجمع بين Xpert MTB Host Response وCRP هو الأفضل"
+          },
+          "summary": {
+            "en": "Prospective multi-country cohort of 3,031 household contacts (66 incident TB in 12 months). At 75% specificity, sensitivity for TB within 6 months was 61% for Xpert MTB Host Response and 37% for haemoglobin; CRP reached 52% at 71% specificity. None met the WHO target product profile; combining Xpert Host Response and CRP raised sensitivity to 76% (specificity 59%). Relevant to targeting TB preventive treatment. PMID 43173276.",
+            "ar": "دراسة أترابية مستقبلية متعددة الدول شملت 3,031 مخالطًا منزليًا (66 حالة سل جديدة خلال 12 شهرًا). عند نوعية 75% بلغت الحساسية للتنبؤ بالسل خلال 6 أشهر 61% لـ Xpert MTB Host Response و37% للهيموغلوبين، وبلغت 52% لـ CRP عند نوعية 71%. لم يحقق أي اختبار متطلبات ملف المنتج المستهدف لدى WHO، بينما رفع الجمع بين Xpert Host Response وCRP الحساسية إلى 76% (النوعية 59%). مهم لاستهداف العلاج الوقائي للسل. PMID 43173276."
+          },
+          "url": "https://doi.org/10.1038/s41591-026-04766-z"
+        },
+        {
+          "star": false,
+          "headline": {
+            "en": "ERJ (EU CHILD network, IPD of ~135,000 children): early-life asthma prediction models improve from infancy (AUC 0.64) to early school age (AUC 0.82)",
+            "ar": "ERJ (شبكة EU CHILD، بيانات فردية لنحو 135,000 طفل): نماذج التنبؤ المبكر بالربو تتحسّن من الرضاعة (AUC 0.64) إلى سن المدرسة المبكرة (AUC 0.82)"
+          },
+          "summary": {
+            "en": "Individual-participant data from 9 European and Australian birth cohorts with external validation. Key predictors were eczema, wheeze and maternal asthma in infancy, adding lower respiratory infections and allergy later; obstructive lung function added no predictive value. Preschool and school-age models may help individual risk stratification, pending implementation studies. PMID 43187224.",
+            "ar": "بيانات فردية من 9 أترابيات ولادة أوروبية وأسترالية مع تحقق خارجي. كانت أهم المنبئات الأكزيما والأزيز وربو الأم في الرضاعة، تُضاف إليها لاحقًا العدوى التنفسية السفلية والحساسية؛ ولم تُضف وظائف الرئة الانسدادية قيمة تنبؤية. قد تفيد نماذج سن ما قبل المدرسة وسن المدرسة في تقدير الخطر الفردي، بانتظار دراسات التطبيق. PMID 43187224."
+          },
+          "url": "https://doi.org/10.1183/13993003.00434-2026"
+        },
+        {
+          "star": false,
+          "headline": {
+            "en": "ERJ (TBnet, 12 European centres): migrant-sensitive health care linked to markedly better TB and TB-infection treatment outcomes",
+            "ar": "ERJ (شبكة TBnet، 12 مركزًا أوروبيًا): الرعاية الصحية المراعية للمهاجرين ترتبط بنتائج علاجية أفضل بكثير للسل والعدوى الكامنة"
+          },
+          "summary": {
+            "en": "Cohort of 1,968 people (66% migrants). Migrants completed TB-infection treatment less often (65% vs 79%). Centres with mid–high migrant-sensitive care (interpreters, native-language information, at-entry screening data) had better outcomes for TB infection (aOR 4.5) and TB disease (aOR 32; wide CI). Relevant to TB programmes serving large expatriate populations, as in Saudi Arabia. PMID 43187223.",
+            "ar": "دراسة أترابية شملت 1,968 شخصًا (66% منهم مهاجرون). كان إكمال المهاجرين لعلاج العدوى الكامنة أقل (65% مقابل 79%). ارتبطت المراكز ذات المستوى المتوسط إلى العالي من الرعاية المراعية للمهاجرين (مترجمون، ومعلومات باللغة الأم، وبيانات الفحص عند الدخول) بنتائج أفضل لعلاج العدوى الكامنة (aOR 4.5) ومرض السل (aOR 32؛ فاصل ثقة واسع). مهم لبرامج السل التي تخدم أعدادًا كبيرة من الوافدين، كما في السعودية. PMID 43187223."
+          },
+          "url": "https://doi.org/10.1183/13993003.02726-2025"
+        }
+      ]
+    },
+    {
+      "category": "guidelines",
+      "sourceId": "sp2a",
+      "source": "SP2A — French Paediatric Pneumology & Allergology Society (Arch Pediatr)",
+      "items": [
+        {
+          "star": true,
+          "headline": {
+            "en": "SP2A updated French guideline on asthma management in children aged 6–12 years (short text)",
+            "ar": "إرشادات SP2A الفرنسية المحدّثة لعلاج الربو لدى الأطفال من 6 إلى 12 عامًا (النص المختصر)"
+          },
+          "summary": {
+            "en": "Developed with nine societies using HAS methodology: diagnosis combines clinical assessment, chest X-ray, spirometry with reversibility and allergy work-up; screen for obesity, rhinitis, reflux and psychological comorbidity. Stepwise care with ICS as the cornerstone and ICS-LABA for poor control; SLIT from age 5; severe asthma (~0.5%) managed in expert centres with omalizumab, dupilumab or mepolizumab; action plan for every child. Note: it retains SABA for intermittent asthma. PMID 43186360.",
+            "ar": "أُعدّت بالتعاون مع تسع جمعيات وفق منهجية HAS: يجمع التشخيص بين التقييم السريري وصورة الصدر وقياس التنفس مع اختبار العكوسية والتقصّي التحسسي، مع تحرّي السمنة والتهاب الأنف والارتجاع والاضطرابات النفسية. العلاج متدرّج، وICS حجر الأساس، وICS-LABA عند ضعف السيطرة؛ والعلاج المناعي تحت اللسان من عمر 5 سنوات؛ ويُدار الربو الشديد (نحو 0.5%) في مراكز متخصصة باستخدام omalizumab أو dupilumab أو mepolizumab؛ مع خطة عمل لكل طفل. ملاحظة: تُبقي على SABA للربو المتقطع. PMID 43186360."
+          },
+          "url": "https://doi.org/10.1016/j.arcped.2026.105617"
+        }
+      ]
+    },
+    {
+      "category": "guidelines",
+      "sourceId": "french-aatd",
+      "source": "French expert consensus (Respir Med Res)",
+      "items": [
+        {
+          "star": false,
+          "headline": {
+            "en": "French expert consensus on lung disease in alpha-1 antitrypsin deficiency: 2026 update",
+            "ar": "الإجماع الفرنسي للخبراء حول المرض الرئوي في عوز ألفا-1 أنتيتريبسين: تحديث 2026"
+          },
+          "summary": {
+            "en": "Update of the first French AATD-lung consensus (2022), built on HAS methodology, covering diagnosis and management including augmentation therapy. Useful reference when testing COPD patients for AATD. PMID 43186484.",
+            "ar": "تحديث للإجماع الفرنسي الأول حول المرض الرئوي المرتبط بعوز AAT (2022) وفق منهجية HAS، ويشمل التشخيص والعلاج بما في ذلك العلاج التعويضي. مرجع مفيد عند فحص مرضى COPD بحثًا عن عوز AAT. PMID 43186484."
+          },
+          "url": "https://doi.org/10.1016/j.resmer.2026.101341"
+        }
+      ]
+    },
+    {
+      "category": "guidelines",
+      "sourceId": "nac-delphi",
+      "source": "Delphi consensus (Int J Chron Obstruct Pulmon Dis)",
+      "items": [
+        {
+          "star": false,
+          "headline": {
+            "en": "Delphi consensus (59 experts) supports N-acetylcysteine to prevent exacerbations in hypersecretory COPD and pre-COPD",
+            "ar": "إجماع Delphi (59 خبيرًا) يدعم N-acetylcysteine للوقاية من نوبات التفاقم في COPD وما قبل COPD مع فرط الإفراز"
+          },
+          "summary": {
+            "en": "Agreement on NAC for exacerbation prevention in COPD (88%), in hypersecretory patients (97%), with bronchiectasis or mucus plugging regardless of ICS use, and in frequently exacerbating hypersecretory pre-COPD (76%); no consensus on lung-function benefit. Expert opinion, not a society guideline. PMID 43190271.",
+            "ar": "اتفاق على استخدام NAC للوقاية من التفاقم في COPD (88%)، ولدى المرضى كثيري الإفراز (97%)، ومع توسع القصبات أو السدادات المخاطية بغض النظر عن استخدام ICS، وفي حالات ما قبل COPD كثيرة التفاقم مع فرط الإفراز (76%)؛ ولم يتحقق إجماع على تحسن وظائف الرئة. رأي خبراء وليس إرشادات جمعية علمية. PMID 43190271."
+          },
+          "url": "https://doi.org/10.2147/COPD.S619696"
+        }
+      ]
+    },
+    {
+      "category": "websites",
+      "sourceId": "ats",
+      "source": "ATS — American Thoracic Society",
+      "items": [
+        {
+          "star": false,
+          "headline": {
+            "en": "Multi-society panel endorses vaccine recommendations to protect respiratory health",
+            "ar": "لجنة متعددة الجمعيات تؤيد توصيات اللقاحات لحماية صحة الجهاز التنفسي"
+          },
+          "summary": {
+            "en": "ATS press release (date not shown on the site): respiratory societies jointly endorse vaccination recommendations for people with lung disease.",
+            "ar": "بيان صحفي من ATS (التاريخ غير ظاهر في الموقع): جمعيات تنفسية تؤيد معًا توصيات التطعيم لمرضى الرئة."
+          },
+          "url": "https://site.thoracic.org/press-releases/multi-society-panel-endorses-vaccine-recommendations-to-protect-respiratory-health"
+        },
+        {
+          "star": false,
+          "headline": {
+            "en": "Access to tuberculosis treatment remains a priority for people with HIV",
+            "ar": "الوصول إلى علاج السل يبقى أولوية للمتعايشين مع HIV"
+          },
+          "summary": {
+            "en": "ATS press release (date not shown on the site) on maintaining TB treatment access for people living with HIV.",
+            "ar": "بيان صحفي من ATS (التاريخ غير ظاهر في الموقع) حول ضمان استمرار الوصول إلى علاج السل للمتعايشين مع HIV."
+          },
+          "url": "https://site.thoracic.org/press-releases/access-to-tuberculosis-treatment-remains-a-priority-for-people-with-hiv"
+        }
+      ]
+    },
+    {
+      "category": "websites",
+      "sourceId": "bts",
+      "source": "BTS — British Thoracic Society",
+      "items": [
+        {
+          "star": false,
+          "headline": {
+            "en": "No new updates",
+            "ar": "لا توجد تحديثات جديدة"
+          },
+          "summary": {
+            "en": "Site checked; no new items in the last 3 days.",
+            "ar": "تم فحص الموقع؛ لا عناصر جديدة خلال الأيام الثلاثة الماضية."
+          },
+          "url": "https://www.brit-thoracic.org.uk"
+        }
+      ]
+    },
+    {
+      "category": "websites",
+      "sourceId": "ers",
+      "source": "ERS — European Respiratory Society",
+      "items": [
+        {
+          "star": false,
+          "headline": {
+            "en": "New partnership between ERS and the European Association for Palliative Care",
+            "ar": "شراكة جديدة بين ERS والجمعية الأوروبية للرعاية التلطيفية"
+          },
+          "summary": {
+            "en": "Announced 14 Dec 2026: ERS and EAPC will collaborate to strengthen palliative care for people with advanced respiratory disease.",
+            "ar": "أُعلن في 14 ديسمبر 2026: تتعاون ERS وEAPC لتعزيز الرعاية التلطيفية لمرضى الأمراض التنفسية المتقدمة."
+          },
+          "url": "https://www.ersnet.org/news-and-features/news/new-partnership-announced-between-ers-and-european-association-for-palliative-care/"
+        }
+      ]
+    },
+    {
+      "category": "websites",
+      "sourceId": "gina",
+      "source": "GINA — Global Initiative for Asthma",
+      "items": [
+        {
+          "star": false,
+          "headline": {
+            "en": "No new updates",
+            "ar": "لا توجد تحديثات جديدة"
+          },
+          "summary": {
+            "en": "Site checked; no new items in the last 3 days.",
+            "ar": "تم فحص الموقع؛ لا عناصر جديدة خلال الأيام الثلاثة الماضية."
+          },
+          "url": "https://ginasthma.org/category/news/"
+        }
+      ]
+    },
+    {
+      "category": "websites",
+      "sourceId": "gold",
+      "source": "GOLD — COPD",
+      "items": [
+        {
+          "star": false,
+          "headline": {
+            "en": "No new updates",
+            "ar": "لا توجد تحديثات جديدة"
+          },
+          "summary": {
+            "en": "Site checked; no new items in the last 3 days.",
+            "ar": "تم فحص الموقع؛ لا عناصر جديدة خلال الأيام الثلاثة الماضية."
+          },
+          "url": "https://goldcopd.org"
+        }
+      ]
+    }
+  ]
+}

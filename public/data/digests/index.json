@@ -1,6 +1,18 @@
 {
   "digests": [
     {
+      "id": "2026-12-16-daily-digest",
+      "date": "2026-12-16",
+      "taskId": "daily-digest",
+      "file": "2026-12-16-daily-digest.json",
+      "title": {
+        "en": "PEITHO-3: reduced-dose thrombolysis fails in intermediate-risk PE; 7% saline cuts COPD exacerbations; new French paediatric asthma guideline",
+        "ar": "PEITHO-3: فشل الحلّ المخفّض الجرعة للخثرة في الانصمام الرئوي متوسط الخطورة؛ المحلول الملحي 7% يقلل تفاقم COPD؛ وإرشادات فرنسية جديدة لربو الأطفال"
+      },
+      "starCount": 2,
+      "itemCount": 14
+    },
+    {
       "id": "2026-12-15-daily-digest",
       "date": "2026-12-15",
       "taskId": "daily-digest",
