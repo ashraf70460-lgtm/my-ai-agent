@@ -1,6 +1,18 @@
 {
   "digests": [
     {
+      "id": "2026-12-17-daily-digest",
+      "date": "2026-12-17",
+      "taskId": "daily-digest",
+      "file": "2026-12-17-daily-digest.json",
+      "title": {
+        "en": "Two new German guidelines (bronchiectasis, home NIV), ELSO trauma-ECMO guideline, and falling child asthma deaths in England",
+        "ar": "إرشادتان ألمانيتان جديدتان (توسّع القصبات وNIV المنزلية)، وإرشادات ELSO لـ ECMO في الإصابات، وتراجع وفيات الربو لدى الأطفال في إنجلترا"
+      },
+      "starCount": 3,
+      "itemCount": 14
+    },
+    {
       "id": "2026-12-16-daily-digest",
       "date": "2026-12-16",
       "taskId": "daily-digest",

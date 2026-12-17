@@ -1,0 +1,247 @@
+{
+  "id": "2026-12-17-daily-digest",
+  "date": "2026-12-17",
+  "taskId": "daily-digest",
+  "generatedAt": "2026-12-17T03:35:53Z",
+  "title": {
+    "en": "Two new German guidelines (bronchiectasis, home NIV), ELSO trauma-ECMO guideline, and falling child asthma deaths in England",
+    "ar": "إرشادتان ألمانيتان جديدتان (توسّع القصبات وNIV المنزلية)، وإرشادات ELSO لـ ECMO في الإصابات، وتراجع وفيات الربو لدى الأطفال في إنجلترا"
+  },
+  "topPick": {
+    "en": "The first German bronchiectasis guideline and the updated German home-NIV guideline (replacing 2017) are today's most practice-relevant items for clinic and ward.",
+    "ar": "أول إرشادات ألمانية لتوسّع القصبات والإرشادات الألمانية المحدّثة للتهوية غير الغازية المنزلية (بديلًا عن 2017) هما الأكثر صلة بالممارسة اليومية في العيادة والقسم."
+  },
+  "sections": [
+    {
+      "category": "guidelines",
+      "sourceId": "dgp",
+      "source": "German Respiratory Society (Respiration)",
+      "items": [
+        {
+          "star": true,
+          "headline": {
+            "en": "First German guideline on adult bronchiectasis (DGP consensus-based guideline)",
+            "ar": "أول إرشادات ألمانية لعلاج توسّع القصبات لدى البالغين (إرشادات توافقية من الجمعية الألمانية لأمراض الجهاز التنفسي DGP)"
+          },
+          "summary": {
+            "en": "Covers CT-based diagnosis, systematic aetiology work-up, airway clearance, rehabilitation, long-term mucolytics, bronchodilators, anti-inflammatory and antibiotic therapy, exacerbations, upper-airway disease, NIV, surgery/transplant, pregnancy and palliative care. PMID 43194622.",
+            "ar": "تتناول التشخيص بالتصوير المقطعي CT، والبحث المنهجي عن السبب، وتنظيف المجاري الهوائية، وإعادة التأهيل، والاستخدام طويل الأمد لحالّات البلغم وموسّعات القصبات والعلاجات المضادة للالتهاب والمضادات الحيوية، إضافةً إلى النوبات الحادة وإصابة المجاري العليا وNIV والجراحة وزراعة الرئة والحمل والرعاية التلطيفية. PMID 43194622."
+          },
+          "url": "https://doi.org/10.1159/000551643"
+        },
+        {
+          "star": true,
+          "headline": {
+            "en": "Updated German national guideline on long-term NIV for chronic respiratory failure (replaces 2017 edition)",
+            "ar": "تحديث الإرشادات الوطنية الألمانية للتهوية غير الغازية NIV طويلة الأمد في الفشل التنفسي المزمن (تحلّ محلّ إصدار 2017)"
+          },
+          "summary": {
+            "en": "Recommendations on indications, ventilator settings and follow-up of home NIV in COPD, thoraco-restrictive disease, obesity-hypoventilation and neuromuscular disease, with new treatment pathways and a fully revised end-of-life section. PMID 43194623.",
+            "ar": "توصيات حول دواعي الاستعمال وضبط إعدادات جهاز التهوية ومتابعة NIV المنزلية في COPD وأمراض تقييد الصدر ومتلازمة نقص التهوية المرتبطة بالسمنة والأمراض العصبية العضلية، مع مسارات علاجية جديدة وقسم مُعاد كتابته بالكامل عن رعاية نهاية الحياة. PMID 43194623."
+          },
+          "url": "https://doi.org/10.1159/000546843"
+        }
+      ]
+    },
+    {
+      "category": "guidelines",
+      "sourceId": "elso",
+      "source": "ELSO / AAST / ESTS (J Trauma Acute Care Surg; ASAIO J)",
+      "items": [
+        {
+          "star": true,
+          "headline": {
+            "en": "ELSO/AAST 2026 GRADE consensus guideline on ECMO for trauma patients",
+            "ar": "إرشادات ELSO/AAST التوافقية لعام 2026 (منهجية GRADE) حول استخدام ECMO لدى مرضى الإصابات"
+          },
+          "summary": {
+            "en": "Joint international guideline (with ESTES) on selecting and managing trauma patients for ECLS/ECMO, including those with severe respiratory failure; published simultaneously in two journals. PMID 43191224.",
+            "ar": "إرشادات دولية مشتركة (بالتعاون مع ESTES) حول اختيار مرضى الإصابات لدعم الحياة خارج الجسم ECLS/ECMO وتدبيرهم، بمن فيهم مرضى الفشل التنفسي الشديد؛ نُشرت في مجلتين في الوقت نفسه. PMID 43191224."
+          },
+          "url": "https://doi.org/10.1097/TA.0000000000005245"
+        }
+      ]
+    },
+    {
+      "category": "guidelines",
+      "sourceId": "ijtld",
+      "source": "Multi-stakeholder consensus (IJTLD Open)",
+      "items": [
+        {
+          "star": false,
+          "headline": {
+            "en": "Consensus framework on adding new investigational drugs to compassionate-use programmes for drug-resistant TB",
+            "ar": "إطار توافقي لإدراج الأدوية التجريبية الجديدة في برامج الاستخدام الرحيم لعلاج السل المقاوم للأدوية"
+          },
+          "summary": {
+            "en": "Short multi-stakeholder statement setting guiding principles for when and how investigational anti-TB compounds should be offered outside trials to patients with few options. PMID 43190155.",
+            "ar": "بيان قصير من جهات متعددة يحدّد المبادئ التوجيهية لتوقيت وكيفية إتاحة المركّبات التجريبية المضادة للسل خارج التجارب السريرية للمرضى ذوي الخيارات العلاجية المحدودة. PMID 43190155."
+          },
+          "url": "https://doi.org/10.5588/ijtldopen.26.0347"
+        }
+      ]
+    },
+    {
+      "category": "papers",
+      "sourceId": "pubmed",
+      "source": "PubMed",
+      "items": [
+        {
+          "star": false,
+          "headline": {
+            "en": "Thorax: asthma deaths in English children fell ~4-fold over 20 years, but inequalities persist",
+            "ar": "Thorax: انخفضت وفيات الربو لدى الأطفال في إنجلترا نحو أربعة أضعاف خلال 20 عامًا، لكن الفوارق ما زالت قائمة"
+          },
+          "summary": {
+            "en": "Cohort of 826,100 children/young people with asthma (CPRD/HES): fatal asthma fell from 0.27 to 0.07/100,000/year (2002–2022); ICU-level attacks plateaued; ~19% had uncontrolled asthma each year, highest in the most deprived, South Asian and 5–11-year-old groups. PMID 43193307.",
+            "ar": "دراسة أترابية شملت 826,100 طفل وشاب مصاب بالربو: انخفض معدل الوفيات من 0.27 إلى 0.07 لكل 100,000 سنويًا (2002–2022)، واستقرّت النوبات المستدعية للعناية المركزة؛ ونحو 19% لديهم ربو غير مضبوط سنويًا، والنسبة أعلى في الفئات الأشد حرمانًا وذوي الأصول الجنوب آسيوية والأعمار 5–11 سنة. PMID 43193307."
+          },
+          "url": "https://doi.org/10.1136/thorax-2026-225046"
+        },
+        {
+          "star": false,
+          "headline": {
+            "en": "JAMA Netw Open: early discharge of selected pregnant patients with acute PE appeared safe",
+            "ar": "JAMA Netw Open: بدا الخروج المبكر لحوامل مختارات مصابات بالانصمام الرئوي الحاد آمنًا"
+          },
+          "summary": {
+            "en": "Kaiser Permanente cohort (n=77): 31% discharged within 24 h, mostly distal (segmental/subsegmental) PE on LMWH; no serious adverse events at 7 days and no 90-day VTE recurrence, major bleeding or death. Small, hypothesis-generating data for a group excluded from outpatient-PE trials. PMID 43185228.",
+            "ar": "دراسة أترابية في Kaiser Permanente (العدد 77): خرجت 31% خلال 24 ساعة، ومعظمهن مصابات بانصمام بعيد (قطعي/تحت قطعي) ويتلقين LMWH؛ دون أحداث خطيرة خلال 7 أيام ودون نكس VTE أو نزف كبير أو وفاة خلال 90 يومًا. بيانات صغيرة مولِّدة للفرضيات لفئة استُبعدت من تجارب العلاج الخارجي. PMID 43185228."
+          },
+          "url": "https://doi.org/10.1001/jamanetworkopen.2026.48998"
+        },
+        {
+          "star": false,
+          "headline": {
+            "en": "YOBI phase 3 RCT (Lancet Child Adolesc Health): birch SLIT-liquid cut pollen-season symptoms by 42% in children, a third with asthma",
+            "ar": "تجربة YOBI المرحلة الثالثة: خفّض العلاج المناعي تحت اللسان لحبوب طلع البتولا الأعراض الموسمية بنسبة 42% لدى الأطفال، وثلثهم مصابون بالربو"
+          },
+          "summary": {
+            "en": "553 children aged 5–17 with moderate–severe birch rhinoconjunctivitis (35% with controlled asthma), 12 European countries: combined symptom-medication score −2.62 vs placebo in season 2 (p<0.0001); mainly oral pruritus, no anaphylaxis. PMID 43192588.",
+            "ar": "553 طفلًا بعمر 5–17 سنة مصابين بالتهاب الأنف والملتحمة التحسسي المتوسط إلى الشديد (35% لديهم ربو مضبوط) في 12 دولة أوروبية: انخفض مجموع درجات الأعراض والأدوية بمقدار 2.62 مقارنةً بالدواء الوهمي في الموسم الثاني (p<0.0001)؛ والآثار الجانبية أساسًا حكة فموية دون تأق. PMID 43192588."
+          },
+          "url": "https://doi.org/10.1016/S2352-4642(26)00282-8"
+        },
+        {
+          "star": false,
+          "headline": {
+            "en": "Crit Care Med (SPARC cohort): high circulating DPP3 predicts death and slower extubation in ARDS/AHRF",
+            "ar": "Crit Care Med (دراسة SPARC): ارتفاع DPP3 في الدم يتنبأ بالوفاة وتأخر نزع الأنبوب في ARDS والفشل التنفسي الحاد"
+          },
+          "summary": {
+            "en": "277 patients in 15 US hospitals: highest vs lowest quartile of baseline DPP3 — OR 3.5 for death and SHR 0.4 for successful extubation; levels higher in the hyperinflammatory subphenotype. A candidate prognostic and therapeutic target (anti-DPP3 antibody). PMID 43196754.",
+            "ar": "277 مريضًا في 15 مستشفى أمريكيًا: الربيع الأعلى مقابل الأدنى لمستوى DPP3 الأساسي — نسبة أرجحية 3.5 للوفاة و0.4 لنجاح نزع الأنبوب؛ والمستويات أعلى في النمط الفرعي فرط الالتهابي. هدف إنذاري وعلاجي محتمل (أجسام مضادة لـ DPP3). PMID 43196754."
+          },
+          "url": "https://doi.org/10.1097/CCM.0000000000007432"
+        }
+      ]
+    },
+    {
+      "category": "websites",
+      "sourceId": "ats",
+      "source": "ATS — American Thoracic Society",
+      "items": [
+        {
+          "star": false,
+          "headline": {
+            "en": "ATS campaign to take race out of lung function testing; encourages GLI Global equations",
+            "ar": "حملة ATS لإزالة العِرق من تفسير اختبارات وظائف الرئة وتشجيع استخدام معادلات GLI Global"
+          },
+          "summary": {
+            "en": "Press release (undated on the site) urging laboratories to adopt race-neutral GLI Global reference equations for spirometry interpretation.",
+            "ar": "بيان صحفي (غير مؤرخ على الموقع) يحثّ المختبرات على اعتماد معادلات GLI Global المرجعية المحايدة عرقيًا في تفسير قياس التنفس."
+          },
+          "url": "https://site.thoracic.org/press-releases/ats-is-on-a-mission-to-take-race-out-of-lung-function-testing-encourages-use-of-gli-global-reference-equations"
+        },
+        {
+          "star": false,
+          "headline": {
+            "en": "International respiratory societies call for equitable access to lung cancer screening",
+            "ar": "الجمعيات التنفسية الدولية تدعو إلى إتاحة عادلة لفحص سرطان الرئة"
+          },
+          "summary": {
+            "en": "Joint statement (undated on the site) calling for wider and fairer access to low-dose CT screening for high-risk people.",
+            "ar": "بيان مشترك (غير مؤرخ على الموقع) يدعو إلى توسيع الوصول العادل إلى الفحص بالتصوير المقطعي منخفض الجرعة للأشخاص المعرّضين للخطر."
+          },
+          "url": "https://site.thoracic.org/press-releases/international-respiratory-societies-call-for-equitable-access-to-lung-cancer-screening"
+        }
+      ]
+    },
+    {
+      "category": "websites",
+      "sourceId": "bts",
+      "source": "BTS — British Thoracic Society",
+      "items": [
+        {
+          "star": false,
+          "headline": {
+            "en": "No new updates",
+            "ar": "لا توجد تحديثات جديدة"
+          },
+          "summary": {
+            "en": "No new news items found on the BTS site in the last 3 days.",
+            "ar": "لم تُرصد أخبار جديدة على موقع BTS خلال الأيام الثلاثة الماضية."
+          },
+          "url": "https://www.brit-thoracic.org.uk"
+        }
+      ]
+    },
+    {
+      "category": "websites",
+      "sourceId": "ers",
+      "source": "ERS — European Respiratory Society",
+      "items": [
+        {
+          "star": false,
+          "headline": {
+            "en": "No new updates",
+            "ar": "لا توجد تحديثات جديدة"
+          },
+          "summary": {
+            "en": "Only the ERS–EAPC palliative-care partnership, already reported yesterday.",
+            "ar": "لا جديد سوى شراكة ERS مع الجمعية الأوروبية للرعاية التلطيفية، وقد ورد ذكرها أمس."
+          },
+          "url": "https://www.ersnet.org"
+        }
+      ]
+    },
+    {
+      "category": "websites",
+      "sourceId": "gina",
+      "source": "GINA — Global Initiative for Asthma",
+      "items": [
+        {
+          "star": false,
+          "headline": {
+            "en": "GINA announces a new asthma resource for people with asthma",
+            "ar": "GINA تعلن عن مورد جديد موجّه للمصابين بالربو"
+          },
+          "summary": {
+            "en": "Posted 16 Dec: a new patient-facing educational resource from GINA; useful to share with patients (see the GINA page for the material).",
+            "ar": "نُشر في 16 ديسمبر: مورد تثقيفي جديد من GINA موجّه للمرضى، مفيد لمشاركته معهم (انظر صفحة GINA للاطلاع على المادة)."
+          },
+          "url": "https://ginasthma.org/new-asthma-resource-for-people-with-asthma/"
+        }
+      ]
+    },
+    {
+      "category": "websites",
+      "sourceId": "gold",
+      "source": "GOLD — COPD",
+      "items": [
+        {
+          "star": false,
+          "headline": {
+            "en": "No new updates",
+            "ar": "لا توجد تحديثات جديدة"
+          },
+          "summary": {
+            "en": "Nothing new on the GOLD site in the last 3 days.",
+            "ar": "لا جديد على موقع GOLD خلال الأيام الثلاثة الماضية."
+          },
+          "url": "https://goldcopd.org"
+        }
+      ]
+    }
+  ]
+}
