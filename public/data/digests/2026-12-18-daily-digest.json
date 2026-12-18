@@ -1,0 +1,259 @@
+{
+  "id": "2026-12-18-daily-digest",
+  "date": "2026-12-18",
+  "taskId": "daily-digest",
+  "generatedAt": "2026-12-18T03:41:10Z",
+  "title": {
+    "en": "REMAP-CAP: oseltamivir fails in critically ill influenza, with a harm signal; Cochrane compares dual inhalers in COPD; new AARC ventilator guideline",
+    "ar": "REMAP-CAP: فشل oseltamivir في الإنفلونزا الحرجة مع إشارة إلى ضرر؛ وCochrane تقارن البخاخات الثنائية في COPD؛ وإرشادات جديدة من AARC لمرضى التهوية"
+  },
+  "topPick": {
+    "en": "REMAP-CAP is the one to read in flu season: it challenges routine oseltamivir for ICU patients on organ support. It does not change treatment for outpatients or ward patients without organ support, who were not studied.",
+    "ar": "REMAP-CAP هي الأهم للقراءة في موسم الإنفلونزا: فهي تشكك في الاستخدام الروتيني لـ oseltamivir لدى مرضى العناية المركزة على دعم الأعضاء. ولا تغيّر علاج مرضى العيادات الخارجية أو الأقسام غير المحتاجين إلى دعم الأعضاء، إذ لم تشملهم الدراسة."
+  },
+  "sections": [
+    {
+      "category": "papers",
+      "sourceId": "pubmed",
+      "source": "PubMed",
+      "items": [
+        {
+          "star": true,
+          "headline": {
+            "en": "REMAP-CAP (Lancet): oseltamivir does not help critically ill influenza patients, and shows a signal of harm",
+            "ar": "REMAP-CAP ‏(Lancet): لا فائدة من oseltamivir لدى مرضى الإنفلونزا ذوي الحالات الحرجة، مع إشارة إلى ضرر محتمل"
+          },
+          "summary": {
+            "en": "Open-label adaptive platform RCT, 442 patients on organ support, 139 sites in 18 countries. 90-day mortality: 14% with no antiviral, 20% with 5 days and 19% with 10 days of oseltamivir (adjusted OR 2.13, 95% CrI 1.03–4.52, and 2.17, 1.05–4.64); probability of harm about 98%. Caveats: small, open-label, few deaths. It did not study ward patients without organ support or outpatients. Per The Pharmaceutical Journal, the UK Intensive Care Society now advises against routine initiation in the critically ill, while UKHSA keeps oseltamivir first-line for influenza generally. PMID 43198583.",
+            "ar": "تجربة عشوائية تكيّفية مفتوحة التسمية شملت 442 مريضًا على دعم الأعضاء في 139 مركزًا بـ18 دولة. بلغت وفيات 90 يومًا 14% دون مضاد فيروسي، مقابل 20% مع oseltamivir لمدة 5 أيام و19% لمدة 10 أيام (نسبة الأرجحية المعدّلة 2.13، بفاصل مصداقية 95%: 1.03–4.52، و2.17: 1.05–4.64)، واحتمال الضرر نحو 98%. المحاذير: حجم صغير وتسمية مفتوحة وعدد وفيات قليل. ولم تشمل التجربة مرضى الأقسام غير المحتاجين إلى دعم الأعضاء ولا مرضى العيادات الخارجية. ووفق The Pharmaceutical Journal، توصي جمعية العناية المركزة البريطانية بعدم البدء الروتيني به في الحالات الحرجة، بينما تُبقيه UKHSA خيارًا أول لعلاج الإنفلونزا عمومًا. PMID 43198583."
+          },
+          "url": "https://doi.org/10.1016/S0140-6736(26)02249-X"
+        },
+        {
+          "star": false,
+          "headline": {
+            "en": "Cochrane network meta-analysis (89 RCTs, n=110,395): ICS/LABA vs LABA/LAMA in COPD — similar exacerbations, a survival–pneumonia trade-off",
+            "ar": "تحليل تجميعي شبكي من Cochrane ‏(89 تجربة، 110,395 مشاركًا): مقارنة ICS/LABA مع LABA/LAMA في COPD — تفاقمات متقاربة ومفاضلة بين البقاء والالتهاب الرئوي"
+          },
+          "summary": {
+            "en": "In high-exacerbation-risk patients, moderate-to-severe exacerbations were similar (HR 0.97, 95% CrI 0.90–1.03). Mortality was higher with LABA/LAMA than ICS/LABA (RR 1.35, 95% CI 1.03–1.76; about 5 more deaths per 1,000 per year), but ICS/LABA raised pneumonia risk (RR 1.61, 1.33–1.97); both moderate certainty. No mortality difference at low exacerbation risk. The review compared dual and single inhalers, not triple therapy. PMID 43203273.",
+            "ar": "لدى المرضى ذوي الخطورة العالية للتفاقم كانت التفاقمات المتوسطة إلى الشديدة متقاربة (HR ‏0.97، بفاصل مصداقية 95%: 0.90–1.03). وكانت الوفيات أعلى مع LABA/LAMA مقارنةً بـ ICS/LABA ‏(RR ‏1.35، 1.03–1.76؛ نحو 5 وفيات إضافية لكل 1,000 سنويًا)، لكن ICS/LABA زاد خطر الالتهاب الرئوي (RR ‏1.61، 1.33–1.97)، وكلاهما بدرجة يقين متوسطة. ولا فرق في الوفيات عند انخفاض خطورة التفاقم. وقد قارنت المراجعة البخاخات الثنائية والأحادية، لا العلاج الثلاثي. PMID 43203273."
+          },
+          "url": "https://doi.org/10.1002/14651858.CD015997.pub2"
+        },
+        {
+          "star": false,
+          "headline": {
+            "en": "Meta-analysis of 5 RCTs (n=3,770): biologics roughly double the odds of asthma remission, but 15–20% remit on placebo (Eur Respir Rev)",
+            "ar": "تحليل تجميعي لـ5 تجارب (3,770 مشاركًا): العلاجات البيولوجية تضاعف تقريبًا أرجحية هدأة الربو، لكن 15–20% يحققونها مع العلاج الوهمي (Eur Respir Rev)"
+          },
+          "summary": {
+            "en": "Twelve-month clinical remission in moderate-to-severe asthma: OR 1.99 (95% CI 1.55–2.54) for the four-component definition and 1.75 (1.20–2.56) for three components. Rates were 26–31% with biologics vs 15–20% with placebo. Stricter symptom thresholds cut rates by 10–15 points, so check the definition before comparing drugs. PMID 43198971.",
+            "ar": "الهدأة السريرية بعد 12 شهرًا في الربو المتوسط إلى الشديد: نسبة الأرجحية 1.99 (1.55–2.54) للتعريف رباعي المكوّنات و1.75 (1.20–2.56) للثلاثي. وبلغت المعدلات 26–31% مع العلاجات البيولوجية مقابل 15–20% مع العلاج الوهمي. وخفّضت عتبات الأعراض الأشد صرامة المعدلات بمقدار 10–15 نقطة مئوية، لذا ينبغي التحقق من التعريف قبل المقارنة بين الأدوية. PMID 43198971."
+          },
+          "url": "https://doi.org/10.1183/16000617.0221-2026"
+        },
+        {
+          "star": false,
+          "headline": {
+            "en": "US registry (CHEST): about 1 in 5 bronchiectasis patients is eosinophilic, with lower FEV1 but no independent rise in exacerbations",
+            "ar": "سجل أمريكي (CHEST): نحو مريض من كل خمسة مرضى بتوسّع القصبات لديه نمط يوزيني، مع انخفاض FEV1 دون زيادة مستقلة في التفاقمات"
+          },
+          "summary": {
+            "en": "Cross-sectional analysis of 2,122 patients: 18.9% had blood eosinophils ≥300/µL. Adjusted FEV1 was 3.7 percentage points lower (95% CI 0.8–6.6); exacerbations were not independently linked (RR 0.97, 0.78–1.20). Supports checking eosinophils as a possible treatable endotype, but does not show that treating it helps. PMID 43198660.",
+            "ar": "تحليل مقطعي شمل 2,122 مريضًا: كان تعداد اليوزينيات في الدم ≥300/ميكرولتر لدى 18.9%. وكان FEV1 المعدّل أقل بمقدار 3.7 نقطة مئوية (0.8–6.6)، دون ارتباط مستقل بالتفاقمات (RR ‏0.97، 0.78–1.20). تدعم النتائج فحص اليوزينيات بوصفها نمطًا قد يكون قابلًا للعلاج، لكنها لا تثبت فائدة علاجه. PMID 43198660."
+          },
+          "url": "https://doi.org/10.1016/j.chest.2026.11.047"
+        },
+        {
+          "star": false,
+          "headline": {
+            "en": "OSA: a smaller REM-sleep gain during CPAP titration is linked to long-term non-adherence (Ann Am Thorac Soc)",
+            "ar": "انقطاع التنفس الانسدادي أثناء النوم: ضعف زيادة نوم REM أثناء معايرة CPAP يرتبط بعدم الالتزام طويل الأمد (Ann Am Thorac Soc)"
+          },
+          "summary": {
+            "en": "Retrospective cohort of 628 adults with moderate-to-severe OSA, median follow-up 72 months: 29.8% became non-adherent. Each extra percentage point of REM gained during titration was tied to a lower risk (HR 0.966, 95% CI 0.945–0.987). It may flag patients who need closer early follow-up; needs prospective validation. PMID 43204445.",
+            "ar": "دراسة أترابية استعادية شملت 628 بالغًا مصابًا بـ OSA متوسط إلى شديد، بمتابعة وسيطها 72 شهرًا: أصبح 29.8% غير ملتزمين. وارتبطت كل نقطة مئوية إضافية في نوم REM أثناء المعايرة بخطر أقل (HR ‏0.966، 0.945–0.987). قد يساعد ذلك في تحديد من يحتاج إلى متابعة مبكرة أدق، لكنه يتطلب تحققًا استباقيًا. PMID 43204445."
+          },
+          "url": "https://doi.org/10.1093/annalsats/aaoag381"
+        },
+        {
+          "star": false,
+          "headline": {
+            "en": "FeNO falls after bronchial provocation testing, so measure it before the challenge (Eur Respir Rev meta-analysis)",
+            "ar": "ينخفض FeNO بعد اختبار التحريض القصبي، لذا يُفضَّل قياسه قبل الاختبار (تحليل تجميعي في Eur Respir Rev)"
+          },
+          "summary": {
+            "en": "25 studies, 959 subjects: exhaled nitric oxide output dropped after provocation in both positive and negative tests, more with indirect stimuli, and bronchoconstriction alone did not explain it. A FeNO taken during acute airway reactivity may underestimate type 2 inflammation. The 'measure before' advice is our practical reading. PMID 43198976.",
+            "ar": "25 دراسة شملت 959 شخصًا: انخفض إنتاج أكسيد النيتريك في الزفير بعد التحريض في الاختبارات الإيجابية والسلبية، وبدرجة أكبر مع المحفزات غير المباشرة، ولم يفسّره التضيّق القصبي وحده. وقد يقلّل قياس FeNO أثناء فرط الاستجابة الحاد من تقدير الالتهاب من النمط الثاني. أما نصيحة القياس قبل الاختبار فهي استنتاجنا العملي. PMID 43198976."
+          },
+          "url": "https://doi.org/10.1183/16000617.0106-2026"
+        },
+        {
+          "star": false,
+          "headline": {
+            "en": "Mesothelioma in England 2001–2023: incidence is falling, but half of patients had no recorded anticancer treatment (Thorax)",
+            "ar": "ورم المتوسطة في إنجلترا 2001–2023: الإصابات في تراجع، لكن نصف المرضى لم يُسجَّل لهم علاج مضاد للسرطان (Thorax)"
+          },
+          "summary": {
+            "en": "National registry, 50,314 cases: incidence peaked in 2009–2012 and fell to 4.0/100,000 in 2023, though not in women or older groups. 51.6% had no recorded NHS anticancer treatment (2013–2022). Net survival was 48.4% at 1 year and 26.9% at 2 years, still about 7% at 5 years. PMID 43199244.",
+            "ar": "سجل وطني شمل 50,314 حالة: بلغ معدل الإصابة ذروته في 2009–2012 ثم انخفض إلى 4.0 لكل 100,000 في 2023، دون انخفاض لدى النساء أو الفئات الأكبر سنًا. ولم يُسجَّل علاج مضاد للسرطان ضمن NHS لدى 51.6% (2013–2022). وبلغ البقاء الصافي 48.4% بعد سنة و26.9% بعد سنتين، وظل نحو 7% بعد خمس سنوات. PMID 43199244."
+          },
+          "url": "https://doi.org/10.1136/thorax-2026-225963"
+        }
+      ]
+    },
+    {
+      "category": "guidelines",
+      "sourceId": "aarc",
+      "source": "AARC (Respiratory Care)",
+      "items": [
+        {
+          "star": true,
+          "headline": {
+            "en": "AARC clinical practice guideline: assessing dyspnoea, patient–ventilator interaction, waveforms and alarms",
+            "ar": "إرشادات AARC السريرية: تقييم ضيق النفس والتفاعل بين المريض وجهاز التهوية والموجات والإنذارات"
+          },
+          "summary": {
+            "en": "GRADE guideline for invasively ventilated patients. Conditional recommendations (low or very low certainty): assess dyspnoea, evaluate patient–ventilator interaction at each assessment, and train staff to detect and correct dyssynchrony. Good-practice statements: use waveform-capable ventilators, adjust settings from waveforms, and review alarm settings. PMID 43202389.",
+            "ar": "إرشادات بمنهجية GRADE لمرضى التهوية الغازية. توصيات مشروطة (بيقين منخفض أو منخفض جدًا): تقييم ضيق النفس، وتقييم التفاعل بين المريض والجهاز ضمن كل تقييم، وتدريب الطاقم على كشف عدم التزامن وتصحيحه. وبيانات الممارسة الجيدة: استخدام أجهزة تعرض الموجات، وضبط الإعدادات بناءً عليها، ومراجعة ملاءمة الإنذارات. PMID 43202389."
+          },
+          "url": "https://doi.org/10.1177/19433654261502533"
+        }
+      ]
+    },
+    {
+      "category": "guidelines",
+      "sourceId": "cn-asthma",
+      "source": "Chinese expert consensus (Zhonghua Yi Xue Za Zhi)",
+      "items": [
+        {
+          "star": true,
+          "headline": {
+            "en": "2026 Chinese consensus on managing acute adult asthma exacerbations, from home to emergency department",
+            "ar": "توافق صيني لعام 2026 حول تدبير النوبات الحادة للربو لدى البالغين، من المنزل إلى قسم الطوارئ"
+          },
+          "summary": {
+            "en": "19 recommendations covering home, public places, pre-hospital care, primary care, the ED, discharge, special populations and public health. Article in Chinese; only the abstract was reviewed. PMID 43199220.",
+            "ar": "19 توصية تشمل المنزل والأماكن العامة وما قبل المستشفى والرعاية الأولية والطوارئ والخروج والفئات الخاصة والصحة العامة. المقال باللغة الصينية، وقد رُوجع الملخص فقط. PMID 43199220."
+          },
+          "url": "https://doi.org/10.3760/cma.j.cn112137-20260709-01722"
+        }
+      ]
+    },
+    {
+      "category": "guidelines",
+      "sourceId": "pcd",
+      "source": "PCD Foundation network (Infect Control Hosp Epidemiol)",
+      "items": [
+        {
+          "star": false,
+          "headline": {
+            "en": "First North American consensus on infection prevention in primary ciliary dyskinesia clinics",
+            "ar": "أول توافق في أمريكا الشمالية حول الوقاية من العدوى في عيادات خلل الحركة الهدبية الأولي PCD"
+          },
+          "summary": {
+            "en": "Modified Delphi across 40 paediatric and adult centres: 29 of 35 infection-control statements reached consensus. Based on expert opinion given limited evidence; relevant to bronchiectasis clinics that follow PCD patients. PMID 43200187.",
+            "ar": "دراسة Delphi معدّلة في 40 مركزًا للأطفال والبالغين: حظي 29 من أصل 35 بيانًا لمكافحة العدوى بالتوافق. تستند إلى رأي الخبراء لمحدودية الأدلة، وتهم عيادات توسّع القصبات التي تتابع مرضى PCD. PMID 43200187."
+          },
+          "url": "https://doi.org/10.1017/ice.2026.10627"
+        }
+      ]
+    },
+    {
+      "category": "websites",
+      "sourceId": "ats",
+      "source": "ATS — American Thoracic Society",
+      "items": [
+        {
+          "star": false,
+          "headline": {
+            "en": "ATS Journals call for papers: 2027 ATS–Chinese Thoracic Society joint meeting",
+            "ar": "دعوة من مجلات ATS لتقديم الأبحاث: الاجتماع المشترك لعام 2027 بين ATS والجمعية الصينية لأمراض الصدر"
+          },
+          "summary": {
+            "en": "The call covers chronic airway diseases, infections and lung cancer. The listing carries no date; see the page for submission details.",
+            "ar": "تشمل الدعوة أمراض المجاري الهوائية المزمنة والعدوى وسرطان الرئة. لا يحمل الخبر تاريخًا؛ راجع الصفحة لتفاصيل التقديم."
+          },
+          "url": "https://site.thoracic.org/press-releases/ats-journals-call-for-papers-2027-american-thoracic-society-chinese-thoracic-society-joint-meeting-on-chronic-airway-diseases-infections-and-lung-cancer"
+        }
+      ]
+    },
+    {
+      "category": "websites",
+      "sourceId": "bts",
+      "source": "BTS — British Thoracic Society",
+      "items": [
+        {
+          "star": false,
+          "headline": {
+            "en": "No new updates",
+            "ar": "لا توجد تحديثات جديدة"
+          },
+          "summary": {
+            "en": "The site was checked today; nothing new since the last report.",
+            "ar": "جرى فحص الموقع اليوم، ولا جديد منذ التقرير السابق."
+          },
+          "url": "https://www.brit-thoracic.org.uk"
+        }
+      ]
+    },
+    {
+      "category": "websites",
+      "sourceId": "ers",
+      "source": "ERS — European Respiratory Society",
+      "items": [
+        {
+          "star": false,
+          "headline": {
+            "en": "Why submit a clinical case to the ERS Congress? A case submitter's story",
+            "ar": "لماذا تقدّم حالة سريرية إلى مؤتمر ERS؟ تجربة إحدى المشاركات"
+          },
+          "summary": {
+            "en": "ERS feature of 17 December encouraging clinicians to submit clinical cases to the Congress; no clinical guidance.",
+            "ar": "مقال من ERS بتاريخ 17 ديسمبر يشجّع الأطباء على تقديم حالات سريرية إلى المؤتمر، ولا يتضمن إرشادات سريرية."
+          },
+          "url": "https://www.ersnet.org/news-and-features/news/why-submit-a-clinical-case-to-the-ers-congress-case-discussant-selin-tells-her-story/"
+        }
+      ]
+    },
+    {
+      "category": "websites",
+      "sourceId": "gina",
+      "source": "GINA — Global Initiative for Asthma",
+      "items": [
+        {
+          "star": false,
+          "headline": {
+            "en": "No new updates",
+            "ar": "لا توجد تحديثات جديدة"
+          },
+          "summary": {
+            "en": "The site was checked today; nothing new since the last report.",
+            "ar": "جرى فحص الموقع اليوم، ولا جديد منذ التقرير السابق."
+          },
+          "url": "https://ginasthma.org/category/news/"
+        }
+      ]
+    },
+    {
+      "category": "websites",
+      "sourceId": "gold",
+      "source": "GOLD — COPD",
+      "items": [
+        {
+          "star": false,
+          "headline": {
+            "en": "No new updates",
+            "ar": "لا توجد تحديثات جديدة"
+          },
+          "summary": {
+            "en": "The site was checked today; nothing new since the last report.",
+            "ar": "جرى فحص الموقع اليوم، ولا جديد منذ التقرير السابق."
+          },
+          "url": "https://goldcopd.org"
+        }
+      ]
+    }
+  ]
+}

@@ -1,6 +1,18 @@
 {
   "digests": [
     {
+      "id": "2026-12-18-daily-digest",
+      "date": "2026-12-18",
+      "taskId": "daily-digest",
+      "file": "2026-12-18-daily-digest.json",
+      "title": {
+        "en": "REMAP-CAP: oseltamivir fails in critically ill influenza, with a harm signal; Cochrane compares dual inhalers in COPD; new AARC ventilator guideline",
+        "ar": "REMAP-CAP: فشل oseltamivir في الإنفلونزا الحرجة مع إشارة إلى ضرر؛ وCochrane تقارن البخاخات الثنائية في COPD؛ وإرشادات جديدة من AARC لمرضى التهوية"
+      },
+      "starCount": 3,
+      "itemCount": 15
+    },
+    {
       "id": "2026-12-17-daily-digest",
       "date": "2026-12-17",
       "taskId": "daily-digest",
