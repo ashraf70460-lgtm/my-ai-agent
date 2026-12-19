@@ -2,8 +2,15 @@
    Change tables summarise the official documents and published summaries; wording is paraphrased.
    "verified" = date the citation/changes were checked. Always confirm against the original document (url/doi).
    importance: High | Moderate | Low; practice:true = potentially practice-changing. */
-window.PA_GUIDES_VERIFIED = "2026-12-15";
+window.PA_GUIDES_VERIFIED = "2026-12-19";
 window.PA_GUIDES = [
+{id:"ers-paed-acm-2026",org:"ERS",title:"ERS guidelines for airway clearance management of children and adolescents with chronic suppurative lung diseases, bronchiectasis unrelated to cystic fibrosis or hospitalised pneumonia",short:"ERS paediatric airway clearance 2026",year:2026,date:"2026-12-17",status:"current",areas:["bronchiectasis"],url:"https://doi.org/10.1183/13993003.01724-2026",doi:"10.1183/13993003.01724-2026",pmid:"43205944",evidence:"ERS Task Force guideline using GRADE: systematic reviews, six PICO questions and two narrative questions.",verified:"2026-12-19",
+ source:"Eur Respir J, published online 17 Dec 2026 (PubMed abstract). Read the full guideline for the individual recommendations.",
+ changes:[
+  {area:"CSLD or bronchiectasis (children/adolescents)",prev:"Not compared (no earlier edition in this tracker)",latest:"Conditional recommendation for airway clearance techniques, device-based or not; exercise is not recommended as a substitute; no recommendation on singing or wind instruments",what:"New document",importance:"Moderate",practice:true},
+  {area:"Children at risk of bronchiectasis",prev:"Not compared (no earlier edition in this tracker)",latest:"Conditional recommendation for airway clearance techniques during acute exacerbations; suggestion not to use mucoactive agents routinely",what:"New document",importance:"Moderate",practice:true},
+  {area:"Otherwise healthy children hospitalised with pneumonia",prev:"Not compared (no earlier edition in this tracker)",latest:"Suggestion against airway clearance techniques",what:"New document",importance:"Moderate",practice:true}
+ ]},
 {id:"ers-postcovid-ild-2026",org:"ERS",title:"ERS Statement on diagnosis and management of post-COVID interstitial lung disease",short:"ERS post-COVID ILD 2026",year:2026,date:"2026-12-10",status:"current",areas:["ild","fibrosis"],url:"https://doi.org/10.1183/13993003.00172-2026",doi:"10.1183/13993003.00172-2026",pmid:"43166925",evidence:"ERS Task Force statement: systematic literature reviews plus multidisciplinary expert consensus on 10 clinical questions (not a GRADE guideline).",verified:"2026-12-15",
  source:"Eur Respir J, published online 10 Dec 2026 (PubMed abstract). First international consensus document on post-COVID ILD; read the full statement for the individual recommendations.",
  changes:[

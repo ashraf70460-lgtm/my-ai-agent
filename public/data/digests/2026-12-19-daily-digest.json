@@ -1,0 +1,247 @@
+{
+  "id": "2026-12-19-daily-digest",
+  "date": "2026-12-19",
+  "taskId": "daily-digest",
+  "generatedAt": "2026-12-19T03:40:58Z",
+  "title": {
+    "en": "New ERS guideline on airway clearance in children with bronchiectasis; AD109 pill for OSA: modest AHI effect, 25% stop for side effects; RSV immunisation meta-analysis",
+    "ar": "إرشادات جديدة من ERS لتنظيف المجاري الهوائية لدى الأطفال المصابين بتوسّع القصبات؛ وأقراص AD109 لانقطاع النفس: أثر متواضع وتوقّف 25% بسبب الآثار الجانبية؛ وتحليل تلوي لتمنيع RSV"
+  },
+  "topPick": {
+    "en": "ERS guideline (ERJ): offer airway clearance techniques to children and adolescents with chronic suppurative lung disease or bronchiectasis, do not replace them with exercise, and avoid them in otherwise healthy children hospitalised with pneumonia. All of the positive recommendations are conditional.",
+    "ar": "إرشادات ERS (مجلة ERJ): تُقترح تقنيات تنظيف المجاري الهوائية للأطفال والمراهقين المصابين بأمراض الرئة القيحية المزمنة أو توسّع القصبات، ولا يُستعاض عنها بالتمارين، ويُقترح عدم استخدامها لدى الأطفال الأصحاء أصلًا المنوّمين بسبب الالتهاب الرئوي. وجميع التوصيات المؤيِّدة مشروطة."
+  },
+  "sections": [
+    {
+      "category": "guidelines",
+      "sourceId": "ers",
+      "source": "European Respiratory Society (Eur Respir J)",
+      "items": [
+        {
+          "star": true,
+          "headline": {
+            "en": "New ERS guideline: airway clearance in children and adolescents with chronic suppurative lung disease, bronchiectasis or pneumonia",
+            "ar": "إرشادات جديدة من ERS: تنظيف المجاري الهوائية لدى الأطفال والمراهقين المصابين بأمراض الرئة القيحية المزمنة أو توسّع القصبات أو الالتهاب الرئوي"
+          },
+          "summary": {
+            "en": "GRADE guideline on non-CF disease. Conditional recommendations: use airway clearance techniques, with or without a device, in CSLD/bronchiectasis; use them during acute exacerbations in children at risk of bronchiectasis, but without routine mucoactive agents. Exercise is not a substitute. The panel suggests against these techniques in otherwise healthy children hospitalised with pneumonia. RCT evidence remains sparse. PMID 43205944.",
+            "ar": "إرشادات بمنهجية GRADE للأمراض غير المرتبطة بالتليّف الكيسي. توصيات مشروطة: استخدام تقنيات تنظيف المجاري الهوائية، بجهاز أو من دونه، في CSLD وتوسّع القصبات؛ واستخدامها أثناء التفاقمات الحادة لدى الأطفال المعرّضين لخطر توسّع القصبات، لكن من دون إعطاء الأدوية المؤثرة في المخاط بصورة روتينية. ولا تُعدّ التمارين بديلًا عنها. وتقترح اللجنة عدم استخدامها لدى الأطفال الأصحاء أصلًا المنوّمين بسبب الالتهاب الرئوي. وتبقى أدلة التجارب العشوائية شحيحة. PMID 43205944."
+          },
+          "url": "https://doi.org/10.1183/13993003.01724-2026"
+        }
+      ]
+    },
+    {
+      "category": "guidelines",
+      "sourceId": "ocean",
+      "source": "OCEAN international summit (AJRCCM)",
+      "items": [
+        {
+          "star": false,
+          "headline": {
+            "en": "International summit report: what is still unknown about corticosteroids in septic shock, severe CAP and ARDS",
+            "ar": "تقرير قمة دولية: ما الذي لا نزال نجهله عن الكورتيكوستيرويدات في الصدمة الإنتانية وCAP الشديد وARDS"
+          },
+          "summary": {
+            "en": "A research agenda, not a treatment guideline. It notes that randomised trials support steroids in all three syndromes, but that agents, doses and durations have rarely been compared directly, and that children, immunocompromised patients and less severe illness are under-studied. PMID 43209816.",
+            "ar": "أجندة بحثية وليست إرشادات علاجية. يشير التقرير إلى أن التجارب العشوائية تدعم الستيرويدات في المتلازمات الثلاث، لكن الأدوية والجرعات والمدد نادرًا ما قورنت مباشرة، كما أن الأطفال ومنقوصي المناعة وذوي المرض الأقل شدة لم يُدرسوا بما يكفي. PMID 43209816."
+          },
+          "url": "https://doi.org/10.1093/ajrccm/aamag680"
+        }
+      ]
+    },
+    {
+      "category": "guidelines",
+      "sourceId": "bpd-collab",
+      "source": "BPD Collaborative (Ann Am Thorac Soc)",
+      "items": [
+        {
+          "star": false,
+          "headline": {
+            "en": "Delphi consensus on home ventilation, weaning and decannulation in severe bronchopulmonary dysplasia",
+            "ar": "توافق Delphi حول التهوية المنزلية والفطام وإزالة أنبوب فغر الرغامى في خلل التنسّج القصبي الرئوي الشديد"
+          },
+          "summary": {
+            "en": "31 experts from 19 centres agreed an infant is ready for a home ventilator after at least 2 weeks of stability on PEEP ≤15 cmH2O and FiO2 ≤0.40, with good growth and stable pulmonary hypertension. No single weaning protocol reached consensus. Expert opinion only. PMID 43199776.",
+            "ar": "اتفق 31 خبيرًا من 19 مركزًا على أن الرضيع يكون جاهزًا لجهاز التنفس المنزلي بعد أسبوعين على الأقل من الاستقرار على PEEP ≤15 cmH2O وFiO2 ≤0.40 مع نمو جيد واستقرار ارتفاع ضغط الشريان الرئوي. ولم يحظَ أي بروتوكول محدد للفطام بالتوافق. يستند ذلك إلى رأي الخبراء فقط. PMID 43199776."
+          },
+          "url": "https://doi.org/10.1093/annalsats/aaoag377"
+        }
+      ]
+    },
+    {
+      "category": "papers",
+      "sourceId": "pubmed",
+      "source": "PubMed",
+      "items": [
+        {
+          "star": false,
+          "headline": {
+            "en": "AD109 pill for OSA (AJRCCM, pooled phase 3, n=1,299): modest AHI reduction, and 1 in 4 stopped because of adverse events",
+            "ar": "أقراص AD109 لانقطاع النفس الانسدادي (AJRCCM، تحليل مجمّع للمرحلة 3، العدد 1,299): انخفاض متواضع في AHI، وتوقّف ربع المرضى بسبب الآثار الجانبية"
+          },
+          "summary": {
+            "en": "Two RCTs of aroxybutynin/atomoxetine vs placebo in adults who refused or could not tolerate PAP. At week 26 the AHI difference was −4.0 events/h (95% CI −5.6 to −2.5); 30.2% vs 19.1% halved their AHI. Discontinuation for adverse events was 25.0% vs 6.7%, mainly dry mouth, insomnia and impaired urinary outflow. A possible option for PAP-intolerant patients, not a PAP equivalent on these data. PMID 43207291.",
+            "ar": "تجربتان عشوائيتان لـaroxybutynin/atomoxetine مقابل الدواء الوهمي لدى بالغين رفضوا PAP أو لم يتحمّلوه. في الأسبوع 26 بلغ فرق AHI ‏−4.0 حدث/ساعة (95% CI من −5.6 إلى −2.5)، وانخفض AHI إلى النصف أو أكثر لدى 30.2% مقابل 19.1%. وبلغ التوقف بسبب الآثار الجانبية 25.0% مقابل 6.7%، وأبرزها جفاف الفم والأرق وصعوبة التبوّل. خيار محتمل لمن لا يتحمّل PAP، ولا تُثبت هذه البيانات أنه مكافئ له. PMID 43207291."
+          },
+          "url": "https://doi.org/10.1093/ajrccm/aamag651"
+        },
+        {
+          "star": false,
+          "headline": {
+            "en": "RSV immunisation meta-analysis (Lancet Respir Med, 90 reports): older-adult vaccines still protect in the second season, nirsevimab does not",
+            "ar": "تحليل تلوي لتمنيع RSV ‏(Lancet Respir Med، ‏90 تقريرًا): لقاحات كبار السن تستمر حمايتها في الموسم الثاني، بخلاف nirsevimab"
+          },
+          "summary": {
+            "en": "In RCTs, vaccines in adults ≥60 years cut RSV lower respiratory disease by 77% in season 1 and 56% in season 2 (high certainty), though absolute gains were small (2 and 4 fewer per 1,000). Nirsevimab cut infant RSV hospitalisation by 80%; real-world data showed no protection in the second season (low certainty). Evidence is insufficient to set a revaccination interval. PMID 43205423.",
+            "ar": "في التجارب العشوائية خفّضت اللقاحات لدى من هم بعمر 60 عامًا فأكثر مرض الجهاز التنفسي السفلي الناجم عن RSV بنسبة 77% في الموسم الأول و56% في الثاني (يقين مرتفع)، لكن الفائدة المطلقة صغيرة (2 و4 حالات أقل لكل 1,000). وخفّض nirsevimab تنويم الرضّع بنسبة 80%، ولم تُظهر بيانات الواقع حماية في الموسم الثاني (يقين منخفض). ولا تكفي الأدلة لتحديد موعد إعادة التطعيم. PMID 43205423."
+          },
+          "url": "https://doi.org/10.1016/S2213-2600(26)00356-5"
+        },
+        {
+          "star": false,
+          "headline": {
+            "en": "Montelukast linked to 40% more sleep disorders in preschool children (Thorax, Swedish nationwide cohort)",
+            "ar": "ارتباط montelukast بزيادة اضطرابات النوم بنسبة 40% لدى أطفال ما قبل المدرسة (Thorax، دراسة أترابية وطنية سويدية)"
+          },
+          "summary": {
+            "en": "69,715 montelukast episodes vs 844,758 ICS episodes: 2.6 vs 1.8 events per 100 patient-years, adjusted HR 1.40 (95% CI 1.28–1.53). The risk was highest in the youngest and absent in the oldest children. Observational, with a small absolute difference, but worth discussing with parents before prescribing. PMID 43206139.",
+            "ar": "‏69,715 فترة استخدام لـmontelukast مقابل 844,758 لـICS: ‏2.6 مقابل 1.8 حدث لكل 100 مريض-سنة، ونسبة الخطر المعدّلة 1.40 (95% CI ‏1.28–1.53). كان الخطر أعلى لدى الأصغر سنًا وغاب لدى الأكبر سنًا. الدراسة رصدية والفرق المطلق صغير، لكن الأمر يستحق مناقشته مع الوالدين قبل الوصف. PMID 43206139."
+          },
+          "url": "https://doi.org/10.1136/thorax-2026-225376"
+        },
+        {
+          "star": false,
+          "headline": {
+            "en": "Trastuzumab deruxtecan ILD (ERJ): 11.7% of 600 real-world patients, usually within 4 months",
+            "ar": "مرض الرئة الخلالي الناجم عن trastuzumab deruxtecan ‏(ERJ): أصاب 11.7% من 600 مريض في الممارسة الواقعية، وغالبًا خلال 4 أشهر"
+          },
+          "summary": {
+            "en": "French cohort from 11 centres with central adjudication: 67 ILD cases, median onset 3.4 months, mostly organising pneumonia; 6 were fatal (9.0%). Prior ILD (HR 8.72), the 6.4 mg/kg dose (HR 4.10) and smoking history (HR 1.84) raised the risk. ILD recurred in 30% on rechallenge. Supports early CT surveillance and prompt drug interruption. PMID 43205971.",
+            "ar": "دراسة أترابية فرنسية من 11 مركزًا مع تحكيم مركزي: 67 حالة ILD، بوسيط ظهور 3.4 أشهر، ومعظمها التهاب رئوي متعضٍّ؛ وكانت 6 حالات مميتة (9.0%). وزاد الخطر مع وجود ILD سابق (HR ‏8.72) وجرعة 6.4 mg/kg ‏(HR ‏4.10) وتاريخ التدخين (HR ‏1.84). وتكرّر ILD لدى 30% عند إعادة الدواء. تدعم النتائج المراقبة المبكرة بالتصوير المقطعي والإيقاف السريع للدواء. PMID 43205971."
+          },
+          "url": "https://doi.org/10.1183/13993003.00288-2026"
+        },
+        {
+          "star": false,
+          "headline": {
+            "en": "OSA risk stratification (Thorax): high hypoxic burden plus a blunted EEG response predicts death",
+            "ar": "تصنيف الخطر في انقطاع النفس الانسدادي (Thorax): العبء التأكسجي المرتفع مع ضعف استجابة EEG ينبئ بالوفاة"
+          },
+          "summary": {
+            "en": "SHHS (n=5,575) with validation in MESA (n=1,862). Compared with low hypoxic burden, high burden plus a weak brain response to events raised all-cause mortality (HR 1.60 and 1.47); high burden with a strong response did not. Observational, and not yet shown to guide treatment. PMID 43206136.",
+            "ar": "دراسة SHHS ‏(5,575 مشاركًا) مع تحقّق في MESA ‏(1,862 مشاركًا). مقارنةً بالعبء المنخفض، ارتبط العبء المرتفع مع ضعف استجابة الدماغ للأحداث التنفسية بزيادة الوفيات لأي سبب (HR ‏1.60 و1.47)، ولم يظهر ذلك عند قوة الاستجابة. الدراسة رصدية، ولم يثبت بعد أنها توجّه العلاج. PMID 43206136."
+          },
+          "url": "https://doi.org/10.1136/thorax-2026-225426"
+        },
+        {
+          "star": false,
+          "headline": {
+            "en": "RCT (ERJ, n=330): adding cryobiopsy to forceps during ultrathin bronchoscopy raises diagnostic yield from 56% to 73%",
+            "ar": "تجربة عشوائية (ERJ، العدد 330): إضافة الخزعة بالتبريد إلى خزعة الملقط أثناء تنظير القصبات فائق الدقة ترفع المردود التشخيصي من 56% إلى 73%"
+          },
+          "summary": {
+            "en": "Peripheral lesions ≤30 mm, radial EBUS guidance: histological yield 73.2% vs 56.1% (RR 1.30, 95% CI 1.11–1.54). Grade 2 bleeding rose to 42.1% from 6.1%, all controlled bronchoscopically; pneumothorax was 2.4% in both arms. Better yield at the cost of more bleeding. PMID 43205940.",
+            "ar": "آفات محيطية ≤30 mm بتوجيه EBUS الشعاعي: المردود النسيجي 73.2% مقابل 56.1% ‏(RR ‏1.30، ‏95% CI ‏1.11–1.54). وارتفع النزف من الدرجة 2 إلى 42.1% مقابل 6.1%، وسُيطر عليه كله بالمنظار؛ وبلغ استرواح الصدر 2.4% في المجموعتين. مردود أفضل مقابل نزف أكثر. PMID 43205940."
+          },
+          "url": "https://doi.org/10.1183/13993003.00801-2026"
+        }
+      ]
+    },
+    {
+      "category": "websites",
+      "sourceId": "ats",
+      "source": "ATS — American Thoracic Society",
+      "items": [
+        {
+          "star": false,
+          "headline": {
+            "en": "ATS welcomes California's emergency ban on high-silica artificial stone",
+            "ar": "ATS ترحّب بالحظر الطارئ في كاليفورنيا للحجر الصناعي عالي السيليكا"
+          },
+          "summary": {
+            "en": "On 18 December the ATS and California Thoracic Society backed a state emergency rule prohibiting manufacture, fabrication and installation of artificial stone containing ≥1% crystalline silica. California has confirmed 712 silicosis cases and 41 deaths linked to engineered stone. A reminder to take an occupational history in countertop workers with ILD.",
+            "ar": "في 18 ديسمبر أيّدت ATS والجمعية الصدرية في كاليفورنيا لائحة طارئة للولاية تحظر تصنيع الحجر الصناعي المحتوي على ≥1% من السيليكا البلورية وتشكيله وتركيبه. وقد أكّدت كاليفورنيا 712 حالة سحار سيليسي و41 وفاة مرتبطة بالحجر الصناعي. تذكير بأهمية أخذ التاريخ المهني من عمّال أسطح المطابخ المصابين بـILD."
+          },
+          "url": "https://site.thoracic.org/press-releases/american-thoracic-society-and-california-thoracic-society-applaud-new-actions-to-prevent-silicosis-among-countertop-workers"
+        }
+      ]
+    },
+    {
+      "category": "websites",
+      "sourceId": "bts",
+      "source": "BTS — British Thoracic Society",
+      "items": [
+        {
+          "star": false,
+          "headline": {
+            "en": "No new updates",
+            "ar": "لا توجد تحديثات جديدة"
+          },
+          "summary": {
+            "en": "The site was checked today; nothing new since the last report.",
+            "ar": "جرى فحص الموقع اليوم، ولا جديد منذ التقرير السابق."
+          },
+          "url": "https://www.brit-thoracic.org.uk"
+        }
+      ]
+    },
+    {
+      "category": "websites",
+      "sourceId": "ers",
+      "source": "ERS — European Respiratory Society",
+      "items": [
+        {
+          "star": false,
+          "headline": {
+            "en": "No new updates",
+            "ar": "لا توجد تحديثات جديدة"
+          },
+          "summary": {
+            "en": "No new website news since the last report. The new ERS airway clearance guideline is in the guidelines section.",
+            "ar": "لا أخبار جديدة على الموقع منذ التقرير السابق. وترد إرشادات ERS الجديدة لتنظيف المجاري الهوائية في قسم الإرشادات."
+          },
+          "url": "https://www.ersnet.org"
+        }
+      ]
+    },
+    {
+      "category": "websites",
+      "sourceId": "gina",
+      "source": "GINA — Global Initiative for Asthma",
+      "items": [
+        {
+          "star": false,
+          "headline": {
+            "en": "No new updates",
+            "ar": "لا توجد تحديثات جديدة"
+          },
+          "summary": {
+            "en": "The site was checked today; nothing new since the last report.",
+            "ar": "جرى فحص الموقع اليوم، ولا جديد منذ التقرير السابق."
+          },
+          "url": "https://ginasthma.org/category/news/"
+        }
+      ]
+    },
+    {
+      "category": "websites",
+      "sourceId": "gold",
+      "source": "GOLD — COPD",
+      "items": [
+        {
+          "star": false,
+          "headline": {
+            "en": "No new updates",
+            "ar": "لا توجد تحديثات جديدة"
+          },
+          "summary": {
+            "en": "The site was checked today; nothing new since the last report.",
+            "ar": "جرى فحص الموقع اليوم، ولا جديد منذ التقرير السابق."
+          },
+          "url": "https://goldcopd.org"
+        }
+      ]
+    }
+  ]
+}

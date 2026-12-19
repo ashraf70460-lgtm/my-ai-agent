@@ -1,6 +1,18 @@
 {
   "digests": [
     {
+      "id": "2026-12-19-daily-digest",
+      "date": "2026-12-19",
+      "taskId": "daily-digest",
+      "file": "2026-12-19-daily-digest.json",
+      "title": {
+        "en": "New ERS guideline on airway clearance in children with bronchiectasis; AD109 pill for OSA: modest AHI effect, 25% stop for side effects; RSV immunisation meta-analysis",
+        "ar": "إرشادات جديدة من ERS لتنظيف المجاري الهوائية لدى الأطفال المصابين بتوسّع القصبات؛ وأقراص AD109 لانقطاع النفس: أثر متواضع وتوقّف 25% بسبب الآثار الجانبية؛ وتحليل تلوي لتمنيع RSV"
+      },
+      "starCount": 1,
+      "itemCount": 14
+    },
+    {
       "id": "2026-12-18-daily-digest",
       "date": "2026-12-18",
       "taskId": "daily-digest",
