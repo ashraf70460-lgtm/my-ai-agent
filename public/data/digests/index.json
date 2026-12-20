@@ -1,6 +1,18 @@
 {
   "digests": [
     {
+      "id": "2026-12-20-daily-digest",
+      "date": "2026-12-20",
+      "taskId": "daily-digest",
+      "file": "2026-12-20-daily-digest.json",
+      "title": {
+        "en": "UK Class 1 recall of two theophylline (Uniphyllin 200 mg) batches; gut decontamination lowers ICU mortality in a 39-RCT meta-analysis; aspirin and ibuprofen miss endpoints in TB",
+        "ar": "سحب بريطاني من الفئة 1 لتشغيلتين من theophylline ‏(Uniphyllin 200 mg)؛ وتطهير الجهاز الهضمي يخفض وفيات العناية المركزة في تحليل تلوي لـ 39 تجربة؛ وaspirin وibuprofen لا يحققان الأهداف في السل"
+      },
+      "starCount": 1,
+      "itemCount": 15
+    },
+    {
       "id": "2026-12-19-daily-digest",
       "date": "2026-12-19",
       "taskId": "daily-digest",

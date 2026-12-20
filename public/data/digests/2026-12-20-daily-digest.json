@@ -1,0 +1,259 @@
+{
+  "id": "2026-12-20-daily-digest",
+  "date": "2026-12-20",
+  "taskId": "daily-digest",
+  "generatedAt": "2026-12-20T03:41:48Z",
+  "title": {
+    "en": "UK Class 1 recall of two theophylline (Uniphyllin 200 mg) batches; gut decontamination lowers ICU mortality in a 39-RCT meta-analysis; aspirin and ibuprofen miss endpoints in TB",
+    "ar": "سحب بريطاني من الفئة 1 لتشغيلتين من theophylline ‏(Uniphyllin 200 mg)؛ وتطهير الجهاز الهضمي يخفض وفيات العناية المركزة في تحليل تلوي لـ 39 تجربة؛ وaspirin وibuprofen لا يحققان الأهداف في السل"
+  },
+  "topPick": {
+    "en": "MHRA safety alert (18 Dec): two UK batches of Uniphyllin 200 mg prolonged-release tablets (10029464, 10029465) release theophylline too fast, with a risk of arrhythmias and seizures. Two deaths have been reported, but no causal link is established. Patients should not stop abruptly; they need an urgent replacement.",
+    "ar": "تنبيه سلامة من MHRA ‏(18 ديسمبر): تشغيلتان بريطانيتان من أقراص Uniphyllin 200 mg ممتدة المفعول (10029464 و10029465) تُطلقان theophylline أسرع من المتوقع، مع خطر اضطراب نظم القلب والاختلاجات. وأُبلغ عن وفاتين، لكن لم تثبت علاقة سببية. وينبغي ألا يوقف المرضى الدواء فجأة، بل أن يحصلوا على بديل عاجل."
+  },
+  "sections": [
+    {
+      "category": "guidelines",
+      "sourceId": "mhra",
+      "source": "MHRA (UK) — safety alert",
+      "items": [
+        {
+          "star": true,
+          "headline": {
+            "en": "Safety alert: MHRA Class 1 recall of two Uniphyllin 200 mg (theophylline) batches after reports of two deaths",
+            "ar": "تنبيه سلامة: MHRA تسحب تشغيلتين من Uniphyllin 200 mg ‏(theophylline) ضمن الفئة 1 بعد الإبلاغ عن وفاتين"
+          },
+          "summary": {
+            "en": "Batches 10029464 and 10029465 (Ennogen, about 17,236 packs) showed faster drug release on stability testing. The 14 Dec Class 2 recall was raised to Class 1 on 18 Dec after five Yellow Card reports in patients on theophylline, two of them fatal; evidence is insufficient to link them to the medicine or the defect. Watch for vomiting, tremor, palpitations, arrhythmias and seizures. Patients should keep taking it as prescribed and get an urgent replacement. The notice describes UK supply; ask about tablets obtained there.",
+            "ar": "أظهرت التشغيلتان 10029464 و10029465 (شركة Ennogen، نحو 17,236 عبوة) إطلاقًا أسرع للدواء في اختبارات الثبات. ورُفع السحب الصادر في 14 ديسمبر من الفئة 2 إلى الفئة 1 في 18 ديسمبر بعد خمسة بلاغات Yellow Card لدى مرضى يتناولون theophylline، اثنان منها عن وفيات؛ والأدلة غير كافية لربطها بالدواء أو بعيب الجودة. يجب الانتباه إلى القيء والرعاش والخفقان واضطراب النظم والاختلاجات. وعلى المرضى الاستمرار في تناوله كما وُصف والحصول على بديل عاجل. ويتناول الإشعار الإمداد داخل المملكة المتحدة؛ فاسأل المرضى عن الأقراص التي حصلوا عليها من هناك."
+          },
+          "url": "https://www.gov.uk/government/news/two-batches-of-asthma-medicine-uniphyllin-200-mg-recalled-as-a-precaution"
+        }
+      ]
+    },
+    {
+      "category": "guidelines",
+      "sourceId": "esc",
+      "source": "ESC Working Groups (Eur Heart J Cardiovasc Pharmacother)",
+      "items": [
+        {
+          "star": false,
+          "headline": {
+            "en": "ESC working groups: consensus statement on when measuring oral anticoagulant levels may help",
+            "ar": "مجموعات عمل ESC: بيان توافقي حول الحالات التي قد يفيد فيها قياس مستويات مضادات التخثر الفموية"
+          },
+          "summary": {
+            "en": "Relevant to VTE patients on DOACs. Fixed dosing without routine monitoring is how these drugs were approved, and variability has on average no clinical consequence. Measurement may be relevant in selected situations: major bleeding, thrombosis, urgent procedures, thrombolysis, and older or multimorbid patients. The statement is Delphi-based and stresses evidence gaps. Summarised from the abstract. PMID 43213304.",
+            "ar": "يهم مرضى VTE الذين يتناولون DOACs. فقد اعتُمدت هذه الأدوية بجرعات ثابتة دون مراقبة روتينية، ولا يترتب على تباين مستوياتها في المتوسط أثر سريري. وقد يكون القياس مفيدًا في حالات مختارة: النزف الكبير، والخثار، والإجراءات العاجلة، وحلّ الخثرة، وكبار السن أو متعددي الأمراض. ويستند البيان إلى منهجية Delphi ويؤكد وجود فجوات في الأدلة. لُخّص من الملخص المنشور. PMID 43213304."
+          },
+          "url": "https://doi.org/10.1093/ehjcvp/pvag112"
+        }
+      ]
+    },
+    {
+      "category": "guidelines",
+      "sourceId": "iaslc",
+      "source": "IASLC (J Thorac Oncol)",
+      "items": [
+        {
+          "star": false,
+          "headline": {
+            "en": "IASLC publishes global consensus on managing NSCLC in patients with significant heart or lung disease",
+            "ar": "IASLC تنشر توافقًا عالميًا حول تدبير NSCLC لدى المصابين بأمراض قلبية أو رئوية مهمة"
+          },
+          "summary": {
+            "en": "Covers patients with non-small cell lung cancer and pre-existing clinically significant cardiac or pulmonary disease, a group often seen by chest physicians. PubMed has no abstract, so the individual recommendations are not summarised here; read the full text. PMID 43205835.",
+            "ar": "يتناول المرضى المصابين بسرطان الرئة غير صغير الخلايا ممن لديهم مرض قلبي أو رئوي سابق ذو أهمية سريرية، وهي فئة كثيرًا ما يراها أطباء الصدر. ولا يتوفر ملخص في PubMed، لذا لم تُلخَّص التوصيات هنا؛ يُرجى الرجوع إلى النص الكامل. PMID 43205835."
+          },
+          "url": "https://doi.org/10.1016/j.jtho.2026.106326"
+        }
+      ]
+    },
+    {
+      "category": "papers",
+      "sourceId": "pubmed",
+      "source": "PubMed",
+      "items": [
+        {
+          "star": false,
+          "headline": {
+            "en": "Meta-analysis of 39 RCTs (n=37,449): gut decontamination probably lowers hospital mortality in ventilated patients (Can J Anaesth)",
+            "ar": "تحليل تلوي لـ 39 تجربة عشوائية (n=37,449): تطهير الجهاز الهضمي يخفض على الأرجح وفيات المستشفى لدى مرضى التهوية (Can J Anaesth)"
+          },
+          "summary": {
+            "en": "Hospital mortality RR 0.92 (95% CI 0.86–0.97), driven by regimens that include IV antibiotics. VAP fell (RR 0.44), as did bloodstream infections (RR 0.68) and ventilation time (−0.91 days). Resistance may not increase, but that certainty is only low to moderate, so local resistance rates still matter. PMID 43199739.",
+            "ar": "نسبة خطر الوفاة في المستشفى RR 0.92 ‏(95% CI 0.86–0.97)، ويعود الأثر أساسًا إلى الأنظمة التي تتضمن مضادات حيوية وريدية. وانخفض VAP ‏(RR 0.44) وعدوى مجرى الدم (RR 0.68) ومدة التهوية (بمقدار 0.91 يوم). وقد لا تزداد المقاومة، لكن درجة اليقين منخفضة إلى متوسطة فقط، ولذلك تبقى معدلات المقاومة المحلية مهمة. PMID 43199739."
+          },
+          "url": "https://doi.org/10.1007/s12630-026-03245-w"
+        },
+        {
+          "star": false,
+          "headline": {
+            "en": "SMA-TB phase 2b RCT (n=221): adding aspirin or ibuprofen to TB treatment misses both co-primary endpoints (Nat Commun)",
+            "ar": "تجربة SMA-TB العشوائية من المرحلة 2b ‏(n=221): إضافة aspirin أو ibuprofen إلى علاج السل لا تحقق أيًّا من الهدفين الأوليين (Nat Commun)"
+          },
+          "summary": {
+            "en": "Eight weeks of aspirin 300 mg or ibuprofen 400 mg versus placebo, on top of standard therapy. No significant gain in clinical score (HR 1.18 and 1.14) or stable culture conversion (HR 1.22 and 1.18). Both were well tolerated. Cavities resolved earlier, notably with aspirin (risk difference 0.25 at week 24), but this is a secondary, hypothesis-generating finding. No change in practice. PMID 43206411.",
+            "ar": "ثمانية أسابيع من aspirin 300 mg أو ibuprofen 400 mg مقابل دواء وهمي، إضافة إلى العلاج القياسي. لم يظهر تحسن ذو دلالة في النتيجة السريرية (HR 1.18 و1.14) ولا في التحول المستقر للمزرعة (HR 1.22 و1.18). وكان الدواءان جيدي التحمّل. وتراجعت التجاويف في وقت أبكر، خصوصًا مع aspirin (فرق الخطر 0.25 في الأسبوع 24)، لكنها نتيجة ثانوية مولِّدة للفرضيات. لا تغيير في الممارسة. PMID 43206411."
+          },
+          "url": "https://doi.org/10.1038/s41467-026-79899-3"
+        },
+        {
+          "star": false,
+          "headline": {
+            "en": "ARDS on VV-ECMO (AJRCCM, n=484): moderate driving-pressure reduction linked to lower mortality; lowering PEEP may be harmful",
+            "ar": "ARDS على VV-ECMO ‏(AJRCCM، ‏n=484): خفض معتدل لضغط الدفع يرتبط بوفيات أقل، وخفض PEEP قد يكون ضارًا"
+          },
+          "summary": {
+            "en": "Single-centre retrospective analysis of ventilator changes around cannulation. The association was U-shaped, with lowest mortality at a driving-pressure cut of about 5.4 cmH2O (P=.006). PEEP reductions were associated with higher mortality (P=.018); respiratory rate and mechanical power changes were not. The authors call for interventional trials before practice changes. PMID 43212754.",
+            "ar": "تحليل استرجاعي من مركز واحد لتغييرات جهاز التنفس حول وقت بدء ECMO. كانت العلاقة على شكل حرف U، وسُجلت أدنى وفيات عند خفض ضغط الدفع بنحو 5.4 cmH2O ‏(P=.006). وارتبط خفض PEEP بوفيات أعلى (P=.018)، دون ارتباط لتغيير معدل التنفس أو القدرة الميكانيكية. ويدعو الباحثون إلى تجارب تدخلية قبل تغيير الممارسة. PMID 43212754."
+          },
+          "url": "https://doi.org/10.1093/ajrccm/aamag681"
+        },
+        {
+          "star": false,
+          "headline": {
+            "en": "Bronchiectasis in England (ERJ, 85,950 patients): prevalence almost tripled from 0.19% to 0.55% between 2010 and 2025",
+            "ar": "توسّع القصبات في إنجلترا (ERJ، ‏85,950 مريضًا): تضاعف الانتشار نحو ثلاث مرات من 0.19% إلى 0.55% بين 2010 و2025"
+          },
+          "summary": {
+            "en": "Linked primary and secondary care data. Incidence rose from 0.39 to 0.55 per 1,000 person-years. Exacerbations fell from 53 to 45 per 100 person-years by 2019, dropped sharply in 2020–2021, then rose again. Better recognition may explain part of the increase (our comment, not a study finding). PMID 43205941.",
+            "ar": "بيانات مترابطة من الرعاية الأولية والثانوية. ارتفع معدل الحدوث من 0.39 إلى 0.55 لكل 1,000 شخص-سنة. وانخفضت التفاقمات من 53 إلى 45 لكل 100 شخص-سنة بحلول 2019، ثم تراجعت بحدة في 2020–2021 قبل أن ترتفع مجددًا. وقد يفسر تحسّن التشخيص جزءًا من الزيادة (تعليق منا وليس من نتائج الدراسة). PMID 43205941."
+          },
+          "url": "https://doi.org/10.1183/13993003.00692-2026"
+        },
+        {
+          "star": false,
+          "headline": {
+            "en": "Maintenance systemic steroids in asthma: meta-analysis of 38 RCTs finds small, uncertain benefit and clear harms (Ann Allergy Asthma Immunol)",
+            "ar": "الستيرويدات الجهازية المستمرة في الربو: تحليل تلوي لـ 38 تجربة يجد فائدة صغيرة غير مؤكدة وأضرارًا واضحة (Ann Allergy Asthma Immunol)"
+          },
+          "summary": {
+            "en": "1,792 participants, up to 26 weeks. Added to standard care, systemic steroids may improve control slightly (ACQ-6 −0.29, low certainty); the effect on severe exacerbations is very uncertain. High-dose ICS alone may beat systemic steroids alone for control and severe exacerbations (OR 0.22, low certainty). Harms rise with dose and duration. This supports keeping long-term oral steroids to a minimum. PMID 43211879.",
+            "ar": "شمل 1,792 مشاركًا لمدة تصل إلى 26 أسبوعًا. عند إضافتها إلى الرعاية القياسية قد تحسّن الستيرويدات الجهازية السيطرة قليلًا (ACQ-6 بمقدار −0.29، يقين منخفض)، أما أثرها في التفاقمات الشديدة فغير مؤكد إلى حد كبير. وقد تتفوق جرعة ICS العالية وحدها على الستيرويدات الجهازية وحدها في السيطرة والتفاقمات الشديدة (OR 0.22، يقين منخفض). وتزداد الأضرار مع الجرعة والمدة. ويدعم ذلك إبقاء الستيرويدات الفموية طويلة الأمد عند الحد الأدنى. PMID 43211879."
+          },
+          "url": "https://doi.org/10.1016/j.anai.2026.12.011"
+        },
+        {
+          "star": false,
+          "headline": {
+            "en": "COPD etiotypes in Nepal, Peru and Uganda (Thorax, n=1,004): biomass/pollution in 70%, smoking in only 27%",
+            "ar": "الأنماط السببية لـ COPD في نيبال وبيرو وأوغندا (Thorax، ‏n=1,004): الكتلة الحيوية والتلوث لدى 70%، والتدخين لدى 27% فقط"
+          },
+          "summary": {
+            "en": "Post hoc analysis using the GOLD 2026 etiotypes. 36.7% had asthma-related COPD, the group with the worst symptoms and airflow limitation, and 39.5% met more than one etiotype. Ask non-smokers about biomass smoke, pollution, childhood asthma and past infection. Cross-sectional data; no treatment conclusions. PMID 43212107.",
+            "ar": "تحليل لاحق باستخدام الأنماط السببية في GOLD 2026. كان لدى 36.7% منهم COPD مرتبط بالربو، وهي الفئة الأشد أعراضًا وتضيقًا في مجرى الهواء، واستوفى 39.5% معايير أكثر من نمط. اسأل غير المدخنين عن دخان الكتلة الحيوية والتلوث وربو الطفولة والعدوى السابقة. البيانات مقطعية ولا تسمح باستنتاجات علاجية. PMID 43212107."
+          },
+          "url": "https://doi.org/10.1136/thorax-2026-225306"
+        },
+        {
+          "star": false,
+          "headline": {
+            "en": "PREPARE secondary analysis (Thorax): reliever-triggered ICS helps asthma control most in patients with low health literacy",
+            "ar": "تحليل ثانوي لتجربة PREPARE ‏(Thorax): استخدام ICS مع كل جرعة من البخاخ الإسعافي يفيد السيطرة على الربو أكثر لدى ذوي الثقافة الصحية المنخفضة"
+          },
+          "summary": {
+            "en": "Black and Latinx adults with moderate to severe asthma. The PARTICS strategy improved ACT versus usual care by 1.68 points with low health literacy and 0.49 with high (interaction p=0.03). Both gains are below the usual 3-point minimal important difference for ACT, so treat this as exploratory support for simple regimens. PMID 43212105.",
+            "ar": "بالغون سود ولاتينيون مصابون بربو متوسط إلى شديد. حسّنت استراتيجية PARTICS درجة ACT مقارنة بالرعاية المعتادة بمقدار 1.68 نقطة لدى ذوي الثقافة الصحية المنخفضة و0.49 لدى ذوي الثقافة المرتفعة (p للتفاعل = 0.03). وكلا التحسنين أقل من الفرق الأدنى المهم المعتاد لـ ACT وهو 3 نقاط، لذا يُعد ذلك دعمًا استكشافيًا للأنظمة العلاجية البسيطة. PMID 43212105."
+          },
+          "url": "https://doi.org/10.1136/thorax-2025-224129"
+        }
+      ]
+    },
+    {
+      "category": "websites",
+      "sourceId": "ats",
+      "source": "ATS — American Thoracic Society",
+      "items": [
+        {
+          "star": false,
+          "headline": {
+            "en": "No new updates",
+            "ar": "لا توجد تحديثات جديدة"
+          },
+          "summary": {
+            "en": "The site was checked; there is nothing new since the previous reports.",
+            "ar": "تم فحص الموقع، ولا يوجد جديد منذ التقارير السابقة."
+          },
+          "url": "https://site.thoracic.org/press-releases"
+        }
+      ]
+    },
+    {
+      "category": "websites",
+      "sourceId": "bts",
+      "source": "BTS — British Thoracic Society",
+      "items": [
+        {
+          "star": false,
+          "headline": {
+            "en": "No new updates",
+            "ar": "لا توجد تحديثات جديدة"
+          },
+          "summary": {
+            "en": "The site was checked; there is nothing new since the previous reports.",
+            "ar": "تم فحص الموقع، ولا يوجد جديد منذ التقارير السابقة."
+          },
+          "url": "https://www.brit-thoracic.org.uk"
+        }
+      ]
+    },
+    {
+      "category": "websites",
+      "sourceId": "ers",
+      "source": "ERS — European Respiratory Society",
+      "items": [
+        {
+          "star": false,
+          "headline": {
+            "en": "No new updates",
+            "ar": "لا توجد تحديثات جديدة"
+          },
+          "summary": {
+            "en": "The site was checked; there is nothing new since the previous reports.",
+            "ar": "تم فحص الموقع، ولا يوجد جديد منذ التقارير السابقة."
+          },
+          "url": "https://www.ersnet.org"
+        }
+      ]
+    },
+    {
+      "category": "websites",
+      "sourceId": "gina",
+      "source": "GINA — Global Initiative for Asthma",
+      "items": [
+        {
+          "star": false,
+          "headline": {
+            "en": "No new updates",
+            "ar": "لا توجد تحديثات جديدة"
+          },
+          "summary": {
+            "en": "The site was checked; there is nothing new since the previous reports.",
+            "ar": "تم فحص الموقع، ولا يوجد جديد منذ التقارير السابقة."
+          },
+          "url": "https://ginasthma.org/category/news/"
+        }
+      ]
+    },
+    {
+      "category": "websites",
+      "sourceId": "gold",
+      "source": "GOLD — COPD",
+      "items": [
+        {
+          "star": false,
+          "headline": {
+            "en": "No new updates",
+            "ar": "لا توجد تحديثات جديدة"
+          },
+          "summary": {
+            "en": "The site was checked; there is nothing new since the previous reports.",
+            "ar": "تم فحص الموقع، ولا يوجد جديد منذ التقارير السابقة."
+          },
+          "url": "https://goldcopd.org"
+        }
+      ]
+    }
+  ]
+}
