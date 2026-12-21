@@ -1,0 +1,254 @@
+{
+  "id": "2026-12-21-daily-digest",
+  "date": "2026-12-21",
+  "taskId": "daily-digest",
+  "generatedAt": "2026-12-21T03:45:00Z",
+  "title": {
+    "en": "New JRS guideline on PH with lung disease; 2026 leg-movement scoring standards for sleep studies; TB is the world's No. 2 infectious killer in GBD 2023",
+    "ar": "إرشاد JRS جديد لارتفاع الضغط الرئوي المصاحب لأمراض الرئة؛ ومعايير 2026 لتقييم حركات الساقين في دراسات النوم؛ والسل ثاني أكبر قاتل معدٍ عالميًا وفق GBD 2023"
+  },
+  "topPick": {
+    "en": "The JRS 2025 guideline on pulmonary hypertension with lung disease: it moves beyond the Group 3 label and helps decide which patients with PH and lung disease may merit a vasodilator trial.",
+    "ar": "إرشاد JRS لعام 2025 حول ارتفاع الضغط الرئوي المصاحب لأمراض الرئة: يتجاوز تصنيف المجموعة 3 ويساعد على تحديد المرضى الذين قد يستحقون تجربة موسّعات الأوعية."
+  },
+  "sections": [
+    {
+      "category": "guidelines",
+      "sourceId": "jrs",
+      "source": "Japanese Respiratory Society (Respir Investig)",
+      "items": [
+        {
+          "star": true,
+          "headline": {
+            "en": "New JRS guideline on pulmonary hypertension with lung disease (2025 edition, published online 19 Dec)",
+            "ar": "إرشاد جديد من JRS لعلاج ارتفاع ضغط الشريان الرئوي المصاحب لأمراض الرئة (إصدار 2025، نُشر إلكترونيًا في 19 ديسمبر)"
+          },
+          "summary": {
+            "en": "Answers 13 clinical questions and goes beyond the Group 3 label: it covers PH with concomitant lung disease in other groups (e.g. PAH with mild parenchymal involvement, CTD-ILD), recognising that some of these patients may respond to pulmonary vasodilators while lung involvement in PAH worsens prognosis. PMID 43216298.",
+            "ar": "يجيب عن 13 سؤالًا سريريًا ويتجاوز تصنيف المجموعة 3: إذ يتناول ارتفاع الضغط الرئوي المصاحب لأمراض الرئة في المجموعات الأخرى (مثل PAH مع إصابة رئوية خفيفة، وILD المرتبط بأمراض النسيج الضام)، مع الإقرار بأن بعض هؤلاء المرضى قد يستجيبون لموسّعات الأوعية الرئوية، وأن الإصابة الرئوية في PAH تسوء معها المآلات. PMID 43216298."
+          },
+          "url": "https://doi.org/10.1016/j.resinv.2026.101538"
+        }
+      ]
+    },
+    {
+      "category": "guidelines",
+      "sourceId": "irlssg",
+      "source": "IRLSSG / EURLSSG with World Sleep Society (Sleep Med)",
+      "items": [
+        {
+          "star": true,
+          "headline": {
+            "en": "2026 international standards for recording and scoring leg movements on polysomnography (replaces the 2016 rules)",
+            "ar": "المعايير الدولية لعام 2026 لتسجيل حركات الساقين وتقييمها في تخطيط النوم المتعدد (تحل محل قواعد 2016)"
+          },
+          "summary": {
+            "en": "Separates manual scoring of individual leg movements from rule-based classification, adopts a single evidence-supported criterion for respiratory-related candidate leg movements, and recommends reporting PLM indices both including and excluding respiratory-related events — relevant to every sleep lab scoring OSA studies. PMID 43216454.",
+            "ar": "تفصل بين التقييم اليدوي لكل حركة ساق وبين التصنيف الآلي القائم على القواعد، وتعتمد معيارًا واحدًا مدعومًا بالدليل لحركات الساق المرتبطة بالأحداث التنفسية، وتوصي بالإبلاغ عن مؤشرات PLM مع الأحداث التنفسية وبدونها — وهذا يهم كل مختبر نوم يقيّم دراسات OSA. PMID 43216454."
+          },
+          "url": "https://doi.org/10.1016/j.sleep.2026.109429"
+        }
+      ]
+    },
+    {
+      "category": "guidelines",
+      "sourceId": "chest-bx",
+      "source": "Commentary on CHEST guideline (Zhonghua Yi Xue Za Zhi)",
+      "items": [
+        {
+          "star": false,
+          "headline": {
+            "en": "Reminder of the 2026 CHEST adult bronchiectasis guideline: 8 questions, 13 conditional recommendations",
+            "ar": "تذكير بإرشاد CHEST لعام 2026 لتوسّع القصبات لدى البالغين: 8 أسئلة و13 توصية مشروطة"
+          },
+          "summary": {
+            "en": "A Chinese interpretation summarises the CHEST treatment guideline (exacerbation antibiotics, Pseudomonas eradication, long-term antibiotic and anti-inflammatory therapy, airway clearance, haemoptysis, surgery) and stresses that it is a focused treatment document, not a full diagnostic and follow-up guide. PMID 43199219.",
+            "ar": "تلخّص قراءة صينية إرشاد CHEST العلاجي (المضادات الحيوية للتفاقمات، واستئصال Pseudomonas، والعلاج طويل الأمد بالمضادات الحيوية ومضادات الالتهاب، وتنظيف المجاري الهوائية، ونفث الدم، والجراحة)، وتؤكد أنه وثيقة علاجية مركّزة وليس دليلًا شاملًا للتشخيص والمتابعة. PMID 43199219."
+          },
+          "url": "https://doi.org/10.3760/cma.j.cn112137-20260801-01909"
+        }
+      ]
+    },
+    {
+      "category": "guidelines",
+      "sourceId": "btg",
+      "source": "Bridging the Gaps Global Lung Cancer Consensus (J Thorac Oncol)",
+      "items": [
+        {
+          "star": false,
+          "headline": {
+            "en": "24 Delphi consensus statements on lung cancer questions lacking trial evidence",
+            "ar": "24 بيانًا توافقيًا بطريقة Delphi حول أسئلة سرطان الرئة التي تفتقر إلى أدلة التجارب"
+          },
+          "summary": {
+            "en": "Covers SCLC surveillance after first-line therapy, perioperative immunotherapy, targeted therapy for EGFR, ALK, RET, KRAS/BRAF/MET, NRG1 and ERBB2 alterations, and AI in management. Expert opinion, useful for MDT discussions. PMID 43205834.",
+            "ar": "يشمل متابعة SCLC بعد العلاج الأول، والعلاج المناعي حول الجراحة، والعلاج الموجّه لطفرات EGFR وALK وRET وKRAS/BRAF/MET وNRG1 وERBB2، واستخدام الذكاء الاصطناعي. رأي خبراء مفيد لنقاشات الفريق متعدد التخصصات. PMID 43205834."
+          },
+          "url": "https://doi.org/10.1016/j.jtho.2026.106327"
+        }
+      ]
+    },
+    {
+      "category": "papers",
+      "sourceId": "pubmed",
+      "source": "PubMed",
+      "items": [
+        {
+          "star": false,
+          "headline": {
+            "en": "AJRCCM: under the new global ARDS definition, SpO2:FiO2 misclassifies severity, mainly over-classifying patients when hyperoxaemic",
+            "ar": "AJRCCM: في التعريف العالمي الجديد لـARDS تُخطئ نسبة SpO2:FiO2 في تصنيف الشدة، وغالبًا تبالغ فيه عند وجود فرط الأكسجة"
+          },
+          "summary": {
+            "en": "Study of the accuracy of SpO2:FiO2-based classification against PaO2:FiO2; the authors report asymmetric over-classification driven by hyperoxaemia (abstract not yet available). Practical point: titrate oxygen so SpO2 is ≤97% before using the ratio. PMID 43207332.",
+            "ar": "دراسة لدقة التصنيف المعتمد على SpO2:FiO2 مقارنةً بـPaO2:FiO2؛ ويشير المؤلفون إلى مبالغة غير متماثلة في التصنيف سببها فرط الأكسجة (الملخص غير متاح بعد). النقطة العملية: اضبط الأكسجين بحيث لا يتجاوز SpO2 ‏97% قبل استخدام هذه النسبة. PMID 43207332."
+          },
+          "url": "https://doi.org/10.1093/ajrccm/aamag652"
+        },
+        {
+          "star": false,
+          "headline": {
+            "en": "AJRCCM: skin pigmentation and pulse-oximetry bias can cause hypopneas to be missed in OSA scoring",
+            "ar": "AJRCCM: لون البشرة وانحياز مقياس التأكسج النبضي قد يؤديان إلى إغفال نوبات نقص التنفس عند تقييم OSA"
+          },
+          "summary": {
+            "en": "Examines whether desaturation-based hypopnea rules under-detect events in people with darker skin because oximeters overestimate SpO2; raises the question of whether scoring rules should rely on oxygen desaturation (abstract not yet available). PMID 43207326.",
+            "ar": "تبحث في ما إذا كانت قواعد نقص التنفس المعتمدة على هبوط التشبع تُغفل أحداثًا لدى ذوي البشرة الداكنة لأن أجهزة قياس التأكسج تبالغ في تقدير SpO2، وتطرح التساؤل عن صحة اعتماد قواعد التقييم على هبوط الأكسجين (الملخص غير متاح بعد). PMID 43207326."
+          },
+          "url": "https://doi.org/10.1093/ajrccm/aamag682"
+        },
+        {
+          "star": false,
+          "headline": {
+            "en": "GBD 2023 (Lancet Infect Dis): M. tuberculosis is the second deadliest pathogen worldwide, with 1.16 million associated deaths",
+            "ar": "دراسة GBD 2023 ‏(Lancet Infect Dis): المتفطرة السلية ثاني أكثر العوامل الممرضة فتكًا عالميًا بـ1.16 مليون وفاة مرتبطة"
+          },
+          "summary": {
+            "en": "Systematic analysis of 101 pathogens in 204 countries: 18.3 million pathogen-associated deaths in 2023. S. aureus led (1.57 M), then TB (1.16 M), E. coli, SARS-CoV-2, S. pneumoniae (0.94 M) and HIV. TB deaths fell by about 1.0 M since 1990, while P. aeruginosa deaths rose by 192,000 — a reminder of the antimicrobial-resistance burden. PMID 43216595.",
+            "ar": "تحليل منهجي لـ101 عامل ممرض في 204 دول: 18.3 مليون وفاة مرتبطة بها في 2023. تصدّرت S. aureus ‏(1.57 مليون) ثم السل (1.16 مليون) ثم E. coli وSARS-CoV-2 وS. pneumoniae ‏(0.94 مليون) وHIV. انخفضت وفيات السل بنحو مليون منذ 1990، بينما ارتفعت وفيات P. aeruginosa بـ192 ألفًا — تذكير بعبء مقاومة المضادات الحيوية. PMID 43216595."
+          },
+          "url": "https://doi.org/10.1016/S1473-3099(26)00583-9"
+        },
+        {
+          "star": false,
+          "headline": {
+            "en": "Stool Xpert Ultra 'trace' results in TB (Clin Microbiol Infect, n=776): likely paucibacillary disease, mostly in young children",
+            "ar": "نتائج 'trace' لاختبار Xpert Ultra في البراز لتشخيص السل (Clin Microbiol Infect، ‏776 مشاركًا): تدل غالبًا على مرض قليل العصيات، خاصة لدى الأطفال الصغار"
+          },
+          "summary": {
+            "en": "Prospective cohort in Eswatini, Mozambique and Tanzania. Among clinically diagnosed patients, 10% had a positive stool Xpert Ultra and 74% of those were trace; children 0–9 years had 8.5-fold higher odds of a trace result. With high clinical suspicion, a stool trace result can support starting treatment. PMID 43216762.",
+            "ar": "دراسة أترابية مستقبلية في إسواتيني وموزمبيق وتنزانيا. بين المرضى المشخّصين سريريًا كان اختبار البراز إيجابيًا لدى 10%، و74% منها نتائج trace؛ وكانت احتمالية نتيجة trace لدى الأطفال 0–9 سنوات أعلى بـ8.5 مرات. مع اشتباه سريري قوي، تدعم نتيجة trace في البراز قرار بدء العلاج. PMID 43216762."
+          },
+          "url": "https://doi.org/10.1016/j.cmi.2026.12.012"
+        }
+      ]
+    },
+    {
+      "category": "websites",
+      "sourceId": "ats",
+      "source": "ATS — American Thoracic Society",
+      "items": [
+        {
+          "star": false,
+          "headline": {
+            "en": "ATS and CHEST file joint amicus brief backing legal challenge to FDA e-cigarette policy (undated on site)",
+            "ar": "ATS وCHEST تقدّمان مذكرة مشتركة لدعم طعن قانوني ضد سياسة FDA بشأن السجائر الإلكترونية (دون تاريخ على الموقع)"
+          },
+          "summary": {
+            "en": "Advocacy item on e-cigarette regulation; no clinical change.",
+            "ar": "خبر مناصرة يتعلق بتنظيم السجائر الإلكترونية؛ لا تغيير سريري."
+          },
+          "url": "https://site.thoracic.org/press-releases/ats-chest-file-joint-amicus-brief-supporting-legal-challenge-to-fda-e-cigarette-policy"
+        },
+        {
+          "star": false,
+          "headline": {
+            "en": "ATS public message: 'COPD: early diagnosis and management for a better life' (undated on site)",
+            "ar": "رسالة توعوية من ATS: 'COPD: التشخيص المبكر والعلاج لحياة أفضل' (دون تاريخ على الموقع)"
+          },
+          "summary": {
+            "en": "Patient-facing awareness release on early COPD diagnosis; useful for patient education.",
+            "ar": "بيان توعوي للمرضى حول التشخيص المبكر لـCOPD؛ مفيد لتثقيف المرضى."
+          },
+          "url": "https://site.thoracic.org/press-releases/copd-early-diagnosis-and-management-for-a-better-life"
+        }
+      ]
+    },
+    {
+      "category": "websites",
+      "sourceId": "bts",
+      "source": "BTS — British Thoracic Society",
+      "items": [
+        {
+          "star": false,
+          "headline": {
+            "en": "No new updates",
+            "ar": "لا توجد تحديثات جديدة"
+          },
+          "summary": {
+            "en": "Site checked today; nothing new since the last report.",
+            "ar": "تم فحص الموقع اليوم؛ لا جديد منذ التقرير السابق."
+          },
+          "url": "https://www.brit-thoracic.org.uk"
+        }
+      ]
+    },
+    {
+      "category": "websites",
+      "sourceId": "ers",
+      "source": "ERS — European Respiratory Society",
+      "items": [
+        {
+          "star": false,
+          "headline": {
+            "en": "No new updates",
+            "ar": "لا توجد تحديثات جديدة"
+          },
+          "summary": {
+            "en": "Site checked today; nothing new since the last report.",
+            "ar": "تم فحص الموقع اليوم؛ لا جديد منذ التقرير السابق."
+          },
+          "url": "https://www.ersnet.org"
+        }
+      ]
+    },
+    {
+      "category": "websites",
+      "sourceId": "gina",
+      "source": "GINA — Global Initiative for Asthma",
+      "items": [
+        {
+          "star": false,
+          "headline": {
+            "en": "No new updates",
+            "ar": "لا توجد تحديثات جديدة"
+          },
+          "summary": {
+            "en": "Site checked today; nothing new since the last report.",
+            "ar": "تم فحص الموقع اليوم؛ لا جديد منذ التقرير السابق."
+          },
+          "url": "https://ginasthma.org/category/news/"
+        }
+      ]
+    },
+    {
+      "category": "websites",
+      "sourceId": "gold",
+      "source": "GOLD — COPD",
+      "items": [
+        {
+          "star": false,
+          "headline": {
+            "en": "No new updates",
+            "ar": "لا توجد تحديثات جديدة"
+          },
+          "summary": {
+            "en": "Site checked today; nothing new since the last report.",
+            "ar": "تم فحص الموقع اليوم؛ لا جديد منذ التقرير السابق."
+          },
+          "url": "https://goldcopd.org"
+        }
+      ]
+    }
+  ]
+}

@@ -1,6 +1,18 @@
 {
   "digests": [
     {
+      "id": "2026-12-21-daily-digest",
+      "date": "2026-12-21",
+      "taskId": "daily-digest",
+      "file": "2026-12-21-daily-digest.json",
+      "title": {
+        "en": "New JRS guideline on PH with lung disease; 2026 leg-movement scoring standards for sleep studies; TB is the world's No. 2 infectious killer in GBD 2023",
+        "ar": "إرشاد JRS جديد لارتفاع الضغط الرئوي المصاحب لأمراض الرئة؛ ومعايير 2026 لتقييم حركات الساقين في دراسات النوم؛ والسل ثاني أكبر قاتل معدٍ عالميًا وفق GBD 2023"
+      },
+      "starCount": 2,
+      "itemCount": 14
+    },
+    {
       "id": "2026-12-20-daily-digest",
       "date": "2026-12-20",
       "taskId": "daily-digest",
