@@ -1,6 +1,18 @@
 {
   "digests": [
     {
+      "id": "2026-12-22-daily-digest",
+      "date": "2026-12-22",
+      "taskId": "daily-digest",
+      "file": "2026-12-22-daily-digest.json",
+      "title": {
+        "en": "Arbidol adds nothing to oseltamivir in severe influenza; PM2.5 tied to worse fibrotic ILD; eosinophils guide ICS step-down in triple-therapy COPD",
+        "ar": "arbidol لا يضيف شيئًا إلى oseltamivir في الإنفلونزا الشديدة؛ وارتباط PM2.5 بتدهور ILD التليفي؛ والحمضات توجّه خفض ICS في العلاج الثلاثي لـCOPD"
+      },
+      "starCount": 0,
+      "itemCount": 11
+    },
+    {
       "id": "2026-12-21-daily-digest",
       "date": "2026-12-21",
       "taskId": "daily-digest",

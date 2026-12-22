@@ -1,0 +1,197 @@
+{
+  "id": "2026-12-22-daily-digest",
+  "date": "2026-12-22",
+  "taskId": "daily-digest",
+  "generatedAt": "2026-12-22T03:50:00Z",
+  "title": {
+    "en": "Arbidol adds nothing to oseltamivir in severe influenza; PM2.5 tied to worse fibrotic ILD; eosinophils guide ICS step-down in triple-therapy COPD",
+    "ar": "arbidol لا يضيف شيئًا إلى oseltamivir في الإنفلونزا الشديدة؛ وارتباط PM2.5 بتدهور ILD التليفي؛ والحمضات توجّه خفض ICS في العلاج الثلاثي لـCOPD"
+  },
+  "topPick": {
+    "en": "STAR RCT: in hypoxaemic hospitalised influenza, adding arbidol to oseltamivir did not shorten time to improvement (11 vs 10 days) or change 28-day mortality — keep to standard antiviral care.",
+    "ar": "تجربة STAR: لدى مرضى الإنفلونزا المنوَّمين المصابين بنقص الأكسجة، لم تُقصّر إضافة arbidol إلى oseltamivir زمن التحسن (11 مقابل 10 أيام) ولم تغيّر الوفيات خلال 28 يومًا؛ فيُلتزم بالعلاج المضاد للفيروسات القياسي."
+  },
+  "sections": [
+    {
+      "category": "papers",
+      "sourceId": "pubmed",
+      "source": "PubMed",
+      "items": [
+        {
+          "star": false,
+          "headline": {
+            "en": "STAR RCT (Clin Microbiol Infect, n=200): adding arbidol (umifenovir) to oseltamivir does not speed recovery in severe influenza with hypoxaemia",
+            "ar": "تجربة STAR العشوائية (Clin Microbiol Infect، ‏n=200): إضافة arbidol ‏(umifenovir) إلى oseltamivir لا تسرّع التعافي في الإنفلونزا الشديدة المصحوبة بنقص الأكسجة"
+          },
+          "summary": {
+            "en": "Multicentre double-blind placebo-controlled trial in hospitalised adults with severe influenza and SpO2 ≤94%. Median time to clinical improvement 11 vs 10 days (P=0.41); 28-day mortality 7.2% vs 7.0%. Secondary infections were lower with arbidol (11.3% vs 25.0%), a hypothesis-generating signal only. Together with last week's REMAP-CAP oseltamivir result, there is still no proven antiviral benefit in critically ill influenza. PMID 43211831.",
+            "ar": "تجربة متعددة المراكز مزدوجة التعمية مقارنةً بدواء وهمي لدى بالغين منوَّمين مصابين بإنفلونزا شديدة وتشبّع أكسجين ≤94%. بلغ متوسط الزمن حتى التحسن السريري 11 يومًا مقابل 10 أيام (P=0.41)، والوفيات خلال 28 يومًا 7.2% مقابل 7.0%. وكانت العدوى الثانوية أقل مع arbidol ‏(11.3% مقابل 25.0%)، وهي إشارة تولّد فرضية فقط. ومع نتيجة REMAP-CAP بشأن oseltamivir الأسبوع الماضي، لا يزال لا يوجد دليل على فائدة مضادات الفيروسات لدى مرضى الإنفلونزا الحرجة. PMID 43211831."
+          },
+          "url": "https://doi.org/10.1016/j.cmi.2026.11.043"
+        },
+        {
+          "star": false,
+          "headline": {
+            "en": "Meta-analysis (Ann Am Thorac Soc, 37 studies): PM2.5 is consistently linked to more fibrotic ILD, more acute exacerbations and higher mortality",
+            "ar": "تحليل تجميعي (Ann Am Thorac Soc، ‏37 دراسة): يرتبط PM2.5 باستمرار بزيادة حدوث أمراض الرئة الخلالية التليفية ونوباتها الحادة ووفياتها"
+          },
+          "summary": {
+            "en": "Systematic review of 37 observational studies, mostly IPF. Per 1 µg/m³ rise in PM2.5: ILD incidence HR 1.14 (1.12–1.17), acute exacerbation HR 1.06 (1.01–1.10), mortality HR 1.12 (1.08–1.16); 32 of 37 studies found harm from at least one pollutant. Data from low- and middle-income countries are scarce. Supports counselling fibrotic ILD patients on pollution exposure — relevant to dust and urban pollution in the Gulf. PMID 43220757.",
+            "ar": "مراجعة منهجية لـ37 دراسة رصدية، معظمها عن IPF. لكل زيادة 1 ميكروغرام/م³ في PM2.5: نسبة خطر حدوث ILD ‏1.14 (1.12–1.17)، والنوبات الحادة 1.06 (1.01–1.10)، والوفيات 1.12 (1.08–1.16)؛ ووجدت 32 من 37 دراسة ضررًا لملوّث واحد على الأقل. والبيانات من الدول منخفضة ومتوسطة الدخل شحيحة. يدعم ذلك إرشاد مرضى ILD التليفي بشأن التعرّض للتلوث، وهو أمر وثيق الصلة بالغبار والتلوث الحضري في الخليج. PMID 43220757."
+          },
+          "url": "https://doi.org/10.1093/annalsats/aaoag390"
+        },
+        {
+          "star": false,
+          "headline": {
+            "en": "RCT (n=600, single centre, China): halving budesonide in BGF triple therapy raises COPD exacerbations when eosinophils ≥300/µL but not below",
+            "ar": "تجربة عشوائية (n=600، مركز واحد، الصين): خفض جرعة budesonide إلى النصف ضمن العلاج الثلاثي BGF يزيد نوبات COPD عند الحمضات ≥300/ميكرولتر وليس دونها"
+          },
+          "summary": {
+            "en": "Double-blind trial in stable COPD on budesonide/glycopyrronium/formoterol with ≥1 prior exacerbation, randomised to budesonide 80 vs 160 µg per actuation for 52 weeks. Overall IRR 1.17 (P=0.064); with eosinophils ≥300 IRR 1.57 (P=0.002), with <300 IRR 1.03 (interaction P=0.006). Pneumonia fell with dose reduction (5.7% vs 10.4%). Consistent with GOLD's eosinophil-guided ICS approach, but single-centre and published in Pak J Pharm Sci — interpret with caution. PMID 43219935.",
+            "ar": "تجربة مزدوجة التعمية لدى مرضى COPD مستقرين على budesonide/glycopyrronium/formoterol مع نوبة سابقة واحدة على الأقل، وُزّعوا عشوائيًا على budesonide ‏80 مقابل 160 ميكروغرام لكل بخة لمدة 52 أسبوعًا. نسبة معدل النوبات الإجمالية 1.17 (P=0.064)؛ وعند الحمضات ≥300 بلغت 1.57 (P=0.002)، ودون 300 بلغت 1.03 (P للتفاعل=0.006). وانخفض الالتهاب الرئوي مع خفض الجرعة (5.7% مقابل 10.4%). تتوافق النتائج مع نهج GOLD الموجَّه بالحمضات لاستخدام ICS، لكنها من مركز واحد ومنشورة في Pak J Pharm Sci، فينبغي تفسيرها بحذر. PMID 43219935."
+          },
+          "url": "https://doi.org/10.36721/PJPS/2026.40.16412.1"
+        }
+      ]
+    },
+    {
+      "category": "guidelines",
+      "sourceId": "scan",
+      "source": "Guidelines scan (PubMed + web)",
+      "items": [
+        {
+          "star": false,
+          "headline": {
+            "en": "No new major respiratory guideline (GOLD, GINA, ERS, ATS, BTS, CHEST, NICE, WHO, AASM, Saudi Thoracic Society) since the last report",
+            "ar": "لا يوجد إرشاد رئيسي جديد في طب الصدر (GOLD أو GINA أو ERS أو ATS أو BTS أو CHEST أو NICE أو WHO أو AASM أو الجمعية السعودية لطب الصدر) منذ التقرير السابق"
+          },
+          "summary": {
+            "en": "PubMed (guideline/consensus filters, entries 18–22 Dec) and web searches found no new statement from the major bodies; recent items (JRS PH-lung disease guideline, ERS paediatric airway-clearance guideline, MHRA Uniphyllin recall) were covered in earlier reports.",
+            "ar": "لم تكشف عمليات البحث في PubMed (مرشحات الإرشادات والإجماع، الإدخالات من 18 إلى 22 ديسمبر) والبحث على الويب عن أي بيان جديد من الهيئات الرئيسية؛ وقد غُطّيت البنود الحديثة (إرشاد JRS لارتفاع الضغط الرئوي مع أمراض الرئة، وإرشاد ERS لتنظيف المسالك الهوائية لدى الأطفال، وسحب MHRA لـUniphyllin) في تقارير سابقة."
+          },
+          "url": "https://pubmed.ncbi.nlm.nih.gov/?term=guideline%5Bti%5D+AND+respiratory"
+        },
+        {
+          "star": false,
+          "headline": {
+            "en": "Chinese expert consensus (2026) on antibody–drug conjugates adds more detailed guidance on managing ADC-related interstitial lung disease",
+            "ar": "إجماع خبراء صيني (2026) بشأن الأجسام المضادة المقترنة بالأدوية (ADC) يضيف توجيهات أكثر تفصيلًا لإدارة مرض الرئة الخلالي المرتبط بها"
+          },
+          "summary": {
+            "en": "Update of the 2023 Chinese Anti-Cancer Association consensus (Cancer Innov), covering 21 approved ADCs, with expanded advice on ILD, gastrointestinal and ocular toxicity. Useful for pulmonologists consulted on drug-induced pneumonitis (e.g. trastuzumab deruxtecan). National consensus; not added to the guideline tracker. PMID 43214327.",
+            "ar": "تحديث لإجماع الجمعية الصينية لمكافحة السرطان لعام 2023 (Cancer Innov)، يشمل 21 دواءً معتمدًا من فئة ADC، مع توسيع التوصيات بشأن ILD والسمية الهضمية والعينية. مفيد لأطباء الصدر الذين يُستشارون في التهاب الرئة الدوائي (مثل trastuzumab deruxtecan). إجماع وطني؛ لم يُضف إلى متتبّع الإرشادات. PMID 43214327."
+          },
+          "url": "https://doi.org/10.1002/cai2.70087"
+        }
+      ]
+    },
+    {
+      "category": "websites",
+      "sourceId": "ats",
+      "source": "ATS — American Thoracic Society",
+      "items": [
+        {
+          "star": false,
+          "headline": {
+            "en": "No new updates",
+            "ar": "لا توجد تحديثات جديدة"
+          },
+          "summary": {
+            "en": "Site checked today; nothing new since the last report.",
+            "ar": "تم فحص الموقع اليوم؛ لا جديد منذ التقرير السابق."
+          },
+          "url": "https://site.thoracic.org/press-releases"
+        }
+      ]
+    },
+    {
+      "category": "websites",
+      "sourceId": "bts",
+      "source": "BTS — British Thoracic Society",
+      "items": [
+        {
+          "star": false,
+          "headline": {
+            "en": "No new updates",
+            "ar": "لا توجد تحديثات جديدة"
+          },
+          "summary": {
+            "en": "Site checked today; nothing new since the last report.",
+            "ar": "تم فحص الموقع اليوم؛ لا جديد منذ التقرير السابق."
+          },
+          "url": "https://www.brit-thoracic.org.uk"
+        }
+      ]
+    },
+    {
+      "category": "websites",
+      "sourceId": "ers",
+      "source": "ERS — European Respiratory Society",
+      "items": [
+        {
+          "star": false,
+          "headline": {
+            "en": "ERS welcomes progress on the EU Tobacco Taxation Directive",
+            "ar": "ERS ترحّب بالتقدّم في توجيه الاتحاد الأوروبي بشأن ضرائب التبغ"
+          },
+          "summary": {
+            "en": "ERS (21 Dec) backs the advance of the revised EU directive, which would raise minimum tobacco taxes and extend them to newer nicotine products — a tobacco-control policy item, not clinical guidance.",
+            "ar": "تدعم ERS (21 ديسمبر) المضي في مراجعة توجيه الاتحاد الأوروبي الذي سيرفع الحد الأدنى لضرائب التبغ ويمدّها إلى منتجات النيكوتين الأحدث؛ وهو بند في سياسات مكافحة التبغ وليس توجيهًا سريريًا."
+          },
+          "url": "https://www.ersnet.org/news-and-features/news/ers-welcomes-progress-on-eu-tobacco-taxation-directive/"
+        },
+        {
+          "star": false,
+          "headline": {
+            "en": "ERS President's New Year message, with key dates and deadlines for 2027",
+            "ar": "رسالة رئيس ERS بمناسبة العام الجديد مع أهم المواعيد والمهل لعام 2027"
+          },
+          "summary": {
+            "en": "Includes the ERS Congress 2027 (Milan, 11–14 Sep) abstract and clinical-case window, which closes on 4 Feb 2027.",
+            "ar": "تتضمن نافذة تقديم الملخصات والحالات السريرية لمؤتمر ERS 2027 (ميلانو، 11–14 سبتمبر)، التي تُغلق في 4 فبراير 2027."
+          },
+          "url": "https://www.ersnet.org/news-and-features/news/a-new-year-message-from-the-ers-president-plus-key-dates-and-deadlines-for-2027/"
+        }
+      ]
+    },
+    {
+      "category": "websites",
+      "sourceId": "gina",
+      "source": "GINA — Global Initiative for Asthma",
+      "items": [
+        {
+          "star": false,
+          "headline": {
+            "en": "No new updates",
+            "ar": "لا توجد تحديثات جديدة"
+          },
+          "summary": {
+            "en": "Site checked today; nothing new since the last report.",
+            "ar": "تم فحص الموقع اليوم؛ لا جديد منذ التقرير السابق."
+          },
+          "url": "https://ginasthma.org/category/news/"
+        }
+      ]
+    },
+    {
+      "category": "websites",
+      "sourceId": "gold",
+      "source": "GOLD — COPD",
+      "items": [
+        {
+          "star": false,
+          "headline": {
+            "en": "No new updates",
+            "ar": "لا توجد تحديثات جديدة"
+          },
+          "summary": {
+            "en": "Site checked today; nothing new since the last report.",
+            "ar": "تم فحص الموقع اليوم؛ لا جديد منذ التقرير السابق."
+          },
+          "url": "https://goldcopd.org"
+        }
+      ]
+    }
+  ]
+}
