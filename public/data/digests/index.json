@@ -1,6 +1,18 @@
 {
   "digests": [
     {
+      "id": "2026-12-23-daily-digest",
+      "date": "2026-12-23",
+      "taskId": "daily-digest",
+      "file": "2026-12-23-daily-digest.json",
+      "title": {
+        "en": "RELIANT-2: robotic bronchoscopy with cone-beam CT lifts peripheral-lesion yield to 76%; smear status, not symptoms, drives infectiousness of asymptomatic TB; MART programme cuts SABA overuse",
+        "ar": "RELIANT-2: تنظير القصبات الروبوتي مع CBCT يرفع المردود التشخيصي للآفات المحيطية إلى 76%؛ وحالة اللطاخة لا الأعراض تحدد عدوى السل غير العرضي؛ وبرنامج MART يحدّ من الإفراط في SABA"
+      },
+      "starCount": 0,
+      "itemCount": 14
+    },
+    {
       "id": "2026-12-22-daily-digest",
       "date": "2026-12-22",
       "taskId": "daily-digest",

@@ -1,0 +1,233 @@
+{
+  "id": "2026-12-23-daily-digest",
+  "date": "2026-12-23",
+  "taskId": "daily-digest",
+  "generatedAt": "2026-12-23T03:55:00Z",
+  "title": {
+    "en": "RELIANT-2: robotic bronchoscopy with cone-beam CT lifts peripheral-lesion yield to 76%; smear status, not symptoms, drives infectiousness of asymptomatic TB; MART programme cuts SABA overuse",
+    "ar": "RELIANT-2: تنظير القصبات الروبوتي مع CBCT يرفع المردود التشخيصي للآفات المحيطية إلى 76%؛ وحالة اللطاخة لا الأعراض تحدد عدوى السل غير العرضي؛ وبرنامج MART يحدّ من الإفراط في SABA"
+  },
+  "topPick": {
+    "en": "RELIANT-2 (Eur Respir J): in 440 patients with peripheral lung lesions, robotic bronchoscopy with integrated cone-beam CT gave a specific diagnosis in 76% vs 60% with electromagnetic navigation plus tomosynthesis, with fewer pneumothoraces (1 vs 7).",
+    "ar": "تجربة RELIANT-2 ‏(Eur Respir J): لدى 440 مريضًا بآفات رئوية محيطية، أعطى تنظير القصبات الروبوتي مع CBCT المدمج تشخيصًا محددًا في 76% مقابل 60% مع الملاحة الكهرومغناطيسية والتصوير المقطعي الرقمي، مع استرواح صدري أقل (1 مقابل 7)."
+  },
+  "sections": [
+    {
+      "category": "papers",
+      "sourceId": "pubmed",
+      "source": "PubMed",
+      "items": [
+        {
+          "star": false,
+          "headline": {
+            "en": "RELIANT-2 RCT (Eur Respir J, n=440): robotic bronchoscopy with cone-beam CT beats electromagnetic navigation with tomosynthesis for peripheral lung lesions — diagnostic yield 76% vs 60%",
+            "ar": "تجربة RELIANT-2 العشوائية (Eur Respir J، ‏n=440): تنظير القصبات الروبوتي مع التصوير المقطعي المخروطي يتفوق على الملاحة الكهرومغناطيسية مع التصوير المقطعي الرقمي في آفات الرئة المحيطية — مردود تشخيصي 76% مقابل 60%"
+          },
+          "summary": {
+            "en": "Multicentre US cluster-randomised superiority trial (procedure rooms randomised daily), with pathologists blinded. Strict diagnostic yield was 76.1% with robotic-assisted bronchoscopy plus integrated CBCT vs 59.5% with ENB plus digital tomosynthesis (adjusted OR 2.13, 95% CI 1.40–3.24; absolute difference 16.6 points). Pneumothorax: 1 vs 7 patients. The first head-to-head RCT of the two advanced-bronchoscopy platforms; relevant to equipment choices in nodule services. PMID 43223651.",
+            "ar": "تجربة أمريكية متعددة المراكز عشوائية عنقودية للتفوّق (تُوزَّع غرف الإجراءات عشوائيًا يوميًا)، مع تعمية أخصائيي علم الأمراض. بلغ المردود التشخيصي الصارم 76.1% مع تنظير القصبات الروبوتي والتصوير المقطعي المخروطي CBCT المدمج مقابل 59.5% مع الملاحة الكهرومغناطيسية ENB والتصوير المقطعي الرقمي (نسبة أرجحية معدّلة 2.13، فاصل ثقة 95%: 1.40–3.24؛ فرق مطلق 16.6 نقطة). الاسترواح الصدري: مريض واحد مقابل 7. هذه أول تجربة عشوائية تقارن المنصّتين مباشرة، وهي مهمة لقرارات تجهيز خدمات العقيدات الرئوية. PMID 43223651."
+          },
+          "url": "https://doi.org/10.1183/13993003.00565-2026"
+        },
+        {
+          "star": false,
+          "headline": {
+            "en": "Asymptomatic TB is not uniformly low-risk (Clin Infect Dis, Japan, 7,117 household contacts): smear-positive asymptomatic cases double household infection, smear-negative ones do not",
+            "ar": "السل غير العرضي ليس منخفض الخطورة دائمًا (Clin Infect Dis، اليابان، 7117 مخالطًا منزليًا): الحالات غير العرضية إيجابية اللطاخة تضاعف العدوى المنزلية، بخلاف سلبية اللطاخة"
+          },
+          "summary": {
+            "en": "National cohort linking contact investigations to surveillance (2021–2023; 3,200 index patients). Crude household IGRA positivity: 6.1% for asymptomatic TB vs 13.2% for respiratory-symptomatic TB. Against a low-exposure reference, contacts of asymptomatic smear-negative cases showed no clear excess (PR 0.86, 0.48–1.56), but contacts of asymptomatic smear-positive cases did (PR 2.23, 1.34–3.77). Supports prioritising contact tracing by bacteriological status, not symptoms alone — relevant to active case-finding and screening programmes. PMID 43226664.",
+            "ar": "دراسة أترابية وطنية تربط تحقيقات المخالطين ببيانات الترصد (2021–2023؛ 3200 مريض مؤشّر). بلغت إيجابية اختبار IGRA الخام لدى المخالطين المنزليين 6.1% للسل غير العرضي مقابل 13.2% للسل المصحوب بأعراض تنفسية. ومقارنةً بمجموعة مرجعية منخفضة التعرّض، لم تظهر زيادة واضحة لدى مخالطي الحالات غير العرضية سلبية اللطاخة (نسبة الانتشار 0.86، ‏0.48–1.56)، بينما ارتفعت لدى مخالطي الحالات غير العرضية إيجابية اللطاخة (2.23، ‏1.34–3.77). يدعم ذلك ترتيب أولويات تتبّع المخالطين وفق الحالة الجرثومية لا الأعراض وحدها، وهو مهم لبرامج الكشف النشط والتحرّي. PMID 43226664."
+          },
+          "url": "https://doi.org/10.1093/cid/ciag749"
+        },
+        {
+          "star": false,
+          "headline": {
+            "en": "ALIKE RCT (Eur Respir J, n=110 lung transplant recipients): low-dose everolimus + low-dose tacrolimus after alemtuzumab did not protect kidney function, but CLAD and death/retransplant were lower",
+            "ar": "تجربة ALIKE العشوائية (Eur Respir J، ‏110 من متلقي زراعة الرئة): الجمع بين everolimus وtacrolimus بجرعات منخفضة بعد alemtuzumab لم يحمِ وظيفة الكلى، لكن CLAD والوفاة أو إعادة الزراعة كانت أقل"
+          },
+          "summary": {
+            "en": "Single-centre open-label trial (Vienna) in bilateral lung transplant recipients. eGFR at 24 months was identical (68.9 vs 69.0 mL/min/1.73 m²; primary endpoint negative). CLAD cumulative incidence 9.3% vs 25% (HR 0.40, P=0.057) and freedom from death or retransplant 91% vs 80% (HR 0.38, P=0.046); serious adverse events similar. Secondary signals are hypothesis-generating and need a multicentre trial. PMID 43223650.",
+            "ar": "تجربة أحادية المركز مفتوحة (فيينا) لدى متلقي زراعة الرئتين. كان معدل الترشيح الكبيبي بعد 24 شهرًا متماثلًا (68.9 مقابل 69.0 مل/دقيقة/1.73 م²؛ النقطة النهائية الأولية سلبية). بلغ الحدوث التراكمي لـCLAD ‏9.3% مقابل 25% (HR 0.40، ‏P=0.057)، والبقاء دون وفاة أو إعادة زراعة 91% مقابل 80% (HR 0.38، ‏P=0.046)، مع تشابه الأحداث الضائرة الخطيرة. الإشارات الثانوية مولّدة لفرضيات وتحتاج إلى تجربة متعددة المراكز. PMID 43223650."
+          },
+          "url": "https://doi.org/10.1183/13993003.00766-2026"
+        },
+        {
+          "star": false,
+          "headline": {
+            "en": "SENTINEL (ERJ Open Res, 14,202 patients, England): a primary-care programme switching SABA over-users to ICS-formoterol MART cut SABA use, exacerbations, ED visits and inhaler carbon footprint",
+            "ar": "برنامج SENTINEL (ERJ Open Res، ‏14202 مريضًا، إنجلترا): برنامج في الرعاية الأولية لنقل مفرطي استخدام SABA إلى MART بـICS-formoterol خفّض استخدام SABA والنوبات وزيارات الطوارئ والبصمة الكربونية للبخاخات"
+          },
+          "summary": {
+            "en": "Pre/post quality-improvement evaluation across six primary care networks (2018–2023). SABA prescriptions fell by ~1.9 per patient per year overall and ~6.3–6.5 in those started on MART; exacerbations per 100 patient-years fell (−3.6 to −7.6), asthma ED attendances and admissions fell, and greenhouse-gas emissions dropped 26%. Observational design, but a practical model for implementing GINA Track 1 locally. PMID 43225794.",
+            "ar": "تقييم قبلي وبعدي لمشروع تحسين جودة في ست شبكات رعاية أولية (2018–2023). انخفضت وصفات SABA بنحو 1.9 لكل مريض سنويًا إجمالًا، وبنحو 6.3–6.5 لدى من بدؤوا MART؛ وانخفضت النوبات لكل 100 مريض-سنة (من −3.6 إلى −7.6)، وتراجعت زيارات الطوارئ وحالات التنويم بسبب الربو، وانخفضت انبعاثات غازات الدفيئة 26%. التصميم رصدي، لكنه نموذج عملي لتطبيق المسار الأول في GINA محليًا. PMID 43225794."
+          },
+          "url": "https://doi.org/10.1183/23120541.00370-2026"
+        },
+        {
+          "star": false,
+          "headline": {
+            "en": "Quantitative CT (ERJ Open Res, 2 US cohorts, n=893): a data-driven CT fibrosis score predicts 3-year transplant-free survival better than clinical risk factors in both IPF and non-IPF fibrotic ILD",
+            "ar": "التصوير المقطعي الكمّي (ERJ Open Res، أترابيتان أمريكيتان، ‏n=893): مؤشر تليّف مستخلص آليًا من CT يتنبأ بالبقاء دون زراعة لثلاث سنوات أفضل من عوامل الخطر السريرية في IPF وغيره من أمراض الرئة الخلالية التليفية"
+          },
+          "summary": {
+            "en": "Data-driven textural analysis (DTA) in the Pulmonary Fibrosis Foundation registry with replication in a Chicago cohort. Each 1% rise in DTA-fibrosis score: HR 1.03 for death or transplant in both IPF and non-IPF ILD. C-index 0.69 vs 0.62 (IPF) and 0.80 vs 0.65 (non-IPF) compared with clinical risk factors. Supports CT fibrosis extent as a prognostic marker across ILD subtypes. PMID 43225787.",
+            "ar": "تحليل نسيجي مستخلص من البيانات (DTA) في سجل Pulmonary Fibrosis Foundation، مع تكرار النتائج في أترابية شيكاغو. كل زيادة 1% في مؤشر DTA للتليّف: نسبة خطر 1.03 للوفاة أو الزراعة في IPF وغيره. بلغ مؤشر C ‏0.69 مقابل 0.62 (IPF) و0.80 مقابل 0.65 (غير IPF) مقارنةً بعوامل الخطر السريرية. يدعم ذلك اعتماد امتداد التليّف في CT مؤشرًا إنذاريًا عبر أنواع ILD. PMID 43225787."
+          },
+          "url": "https://doi.org/10.1183/23120541.00290-2026"
+        },
+        {
+          "star": false,
+          "headline": {
+            "en": "Pleural infection deaths rose ~30% between 2005–09 and 2015–19 (ERJ Open Res, WHO mortality database, 24 countries), with men at 2.7-fold higher risk",
+            "ar": "ارتفعت وفيات عدوى الجنبة بنحو 30% بين 2005–2009 و2015–2019 (ERJ Open Res، قاعدة بيانات الوفيات لمنظمة الصحة العالمية، 24 دولة)، مع خطر أعلى 2.7 مرة لدى الرجال"
+          },
+          "summary": {
+            "en": "Death-certificate analysis (ICD-10 J86) from 1994–2020. Age-standardised mortality remains low (highest ~3 per million in men in South Africa and Brazil) but rose fastest in Germany (+8%/year in men) and the USA, while France, Spain and South Africa declined. Highlights pleural infection as a growing burden and the need for standard case definitions. PMID 43225791.",
+            "ar": "تحليل لشهادات الوفاة (ICD-10 J86) من 1994 إلى 2020. لا تزال الوفيات المعيارية للعمر منخفضة (أعلاها نحو 3 لكل مليون لدى الرجال في جنوب أفريقيا والبرازيل)، لكنها ارتفعت أسرع ما يكون في ألمانيا (+8% سنويًا لدى الرجال) والولايات المتحدة، بينما انخفضت في فرنسا وإسبانيا وجنوب أفريقيا. يبرز ذلك عدوى الجنبة عبئًا متزايدًا والحاجة إلى تعريفات حالة موحّدة. PMID 43225791."
+          },
+          "url": "https://doi.org/10.1183/23120541.00551-2026"
+        }
+      ]
+    },
+    {
+      "category": "guidelines",
+      "sourceId": "scan",
+      "source": "Guidelines scan (PubMed + web)",
+      "items": [
+        {
+          "star": false,
+          "headline": {
+            "en": "No new major respiratory guideline this week (GOLD, GINA, ERS, ATS, BTS, CHEST, NICE, WHO, AASM, Saudi Thoracic Society)",
+            "ar": "لا توجد إرشادات تنفسية رئيسية جديدة هذا الأسبوع (GOLD وGINA وERS وATS وBTS وCHEST وNICE وWHO وAASM والجمعية السعودية لأمراض الصدر)"
+          },
+          "summary": {
+            "en": "PubMed (guideline/consensus, last 7 days) and web searches found no new or updated guideline from the major bodies beyond items already reported (JRS PH-lung disease guideline, ESC anticoagulant-level statement).",
+            "ar": "لم تُظهر عمليات البحث في PubMed (الإرشادات والإجماعات خلال آخر 7 أيام) وعلى الويب أي إرشادات جديدة أو محدّثة من الهيئات الرئيسية غير ما سبق نشره (إرشادات JRS لارتفاع ضغط الشريان الرئوي مع أمراض الرئة، وبيان ESC بشأن قياس مستويات مضادات التخثر)."
+          },
+          "url": "https://pubmed.ncbi.nlm.nih.gov/?term=guideline%5Bti%5D+AND+respiratory"
+        },
+        {
+          "star": false,
+          "headline": {
+            "en": "Canadian CAN-PCC guideline (CMAJ): 15 conditional recommendations to prevent post-COVID-19 condition by preventing SARS-CoV-2 infection",
+            "ar": "إرشادات CAN-PCC الكندية (CMAJ): 15 توصية مشروطة للوقاية من حالة ما بعد COVID-19 عبر منع العدوى بـSARS-CoV-2"
+          },
+          "summary": {
+            "en": "GRADE-based guideline (McMaster/Cochrane Canada). Suggests vaccination per national guidance, community masking during high transmission, indoor ventilation and filtration, and public education; gargling and nasal rinses are also suggested. All recommendations rest on low to very low certainty evidence.",
+            "ar": "إرشادات مبنية على منهجية GRADE (McMaster وCochrane Canada). تقترح التطعيم وفق التوجيهات الوطنية، وارتداء الكمامات في المجتمع خلال فترات الانتقال المرتفع، وتحسين التهوية والترشيح في الأماكن المغلقة، وتثقيف الجمهور؛ كما تقترح الغرغرة وغسول الأنف. تستند جميع التوصيات إلى أدلة منخفضة أو منخفضة جدًا اليقين."
+          },
+          "url": "https://doi.org/10.1503/cmaj.251297"
+        },
+        {
+          "star": false,
+          "headline": {
+            "en": "US expert consensus (Pulm Circ): practical protocol for switching PAH patients from parenteral prostacyclins to oral selexipag",
+            "ar": "إجماع خبراء أمريكي (Pulm Circ): بروتوكول عملي لتحويل مرضى PAH من البروستاسيكلينات الوريدية/تحت الجلد إلى selexipag الفموي"
+          },
+          "summary": {
+            "en": "Modified Delphi panel of experienced US clinicians. Eligibility should weigh risk status, functional class and recent hospitalisation together, never one criterion alone; typical starting dose 200 µg twice daily; inpatient transitions usually take 4–7 days with at least daily titration, outpatient transitions longer; titrate to the maximum tolerated dose. Expert opinion, not a society guideline.",
+            "ar": "لجنة Delphi معدّلة من أطباء أمريكيين ذوي خبرة. ينبغي تقييم الأهلية بالجمع بين فئة الخطورة والفئة الوظيفية والتنويم الحديث، وليس بمعيار واحد؛ والجرعة الابتدائية المعتادة 200 ميكروغرام مرتين يوميًا؛ ويستغرق التحويل داخل المستشفى عادةً 4–7 أيام مع معايرة يومية على الأقل، ويطول في العيادات الخارجية؛ وتُعاير الجرعة حتى أعلى جرعة محتملة. هذا رأي خبراء وليس إرشادات جمعية علمية."
+          },
+          "url": "https://doi.org/10.1002/pul2.70467"
+        }
+      ]
+    },
+    {
+      "category": "websites",
+      "sourceId": "ats",
+      "source": "ATS — American Thoracic Society",
+      "items": [
+        {
+          "star": false,
+          "headline": {
+            "en": "No new updates",
+            "ar": "لا توجد تحديثات جديدة"
+          },
+          "summary": {
+            "en": "Checked today: nothing new since the last report.",
+            "ar": "تم الفحص اليوم: لا جديد منذ التقرير السابق."
+          },
+          "url": "https://site.thoracic.org/press-releases"
+        }
+      ]
+    },
+    {
+      "category": "websites",
+      "sourceId": "bts",
+      "source": "BTS — British Thoracic Society",
+      "items": [
+        {
+          "star": false,
+          "headline": {
+            "en": "BTS Summer Meeting 2027 announced",
+            "ar": "الإعلان عن اجتماع BTS الصيفي 2027"
+          },
+          "summary": {
+            "en": "BTS has posted details of its Summer Meeting 2027 (via Google News, 22 Dec); site not read directly. Congress logistics only.",
+            "ar": "نشرت BTS تفاصيل اجتماعها الصيفي لعام 2027 (عبر Google News، ‏22 ديسمبر)؛ ولم يُقرأ الموقع مباشرة. معلومات تنظيمية للمؤتمر فقط."
+          },
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5tUjJWaGZGQ01WdndqUVVaM3g2VE9KZUVqc2FtLTJIRTBMeU1DbFJBY0ZLU2hsM2FMZDdKb2hId05hbTc5VTk3NVVtVHJteWtwZmVQWF9FU1dxUmRGcy1tUFlfVktrNmlXcE53QWFyS0VIUkQ1WmI5UC1pXzUwd1E?oc=5"
+        }
+      ]
+    },
+    {
+      "category": "websites",
+      "sourceId": "ers",
+      "source": "ERS — European Respiratory Society",
+      "items": [
+        {
+          "star": false,
+          "headline": {
+            "en": "ERS Early Detection Conference: opportunities for sleep and intensive care specialists",
+            "ar": "مؤتمر ERS للكشف المبكر: فرص لأخصائيي النوم والعناية المركزة"
+          },
+          "summary": {
+            "en": "ERS feature (22 Dec) promoting its Early Detection Conference and its relevance to sleep and critical-care physicians. Educational/congress item.",
+            "ar": "مقال من ERS ‏(22 ديسمبر) يروّج لمؤتمر الكشف المبكر وأهميته لأطباء النوم والعناية المركزة. بند تعليمي متعلق بالمؤتمرات."
+          },
+          "url": "https://www.ersnet.org/news-and-features/congress-category/ers-early-detection-conference-opportunities-for-sleep-and-critical-care-specialists/"
+        }
+      ]
+    },
+    {
+      "category": "websites",
+      "sourceId": "gina",
+      "source": "GINA — Global Initiative for Asthma",
+      "items": [
+        {
+          "star": false,
+          "headline": {
+            "en": "No new updates",
+            "ar": "لا توجد تحديثات جديدة"
+          },
+          "summary": {
+            "en": "Checked today: nothing new since the last report.",
+            "ar": "تم الفحص اليوم: لا جديد منذ التقرير السابق."
+          },
+          "url": "https://ginasthma.org/category/news/"
+        }
+      ]
+    },
+    {
+      "category": "websites",
+      "sourceId": "gold",
+      "source": "GOLD — COPD",
+      "items": [
+        {
+          "star": false,
+          "headline": {
+            "en": "No new updates",
+            "ar": "لا توجد تحديثات جديدة"
+          },
+          "summary": {
+            "en": "Checked today: nothing new since the last report.",
+            "ar": "تم الفحص اليوم: لا جديد منذ التقرير السابق."
+          },
+          "url": "https://goldcopd.org"
+        }
+      ]
+    }
+  ]
+}
