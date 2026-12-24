@@ -1,6 +1,18 @@
 {
   "digests": [
     {
+      "id": "2026-12-24-daily-digest",
+      "date": "2026-12-24",
+      "taskId": "daily-digest",
+      "file": "2026-12-24-daily-digest.json",
+      "title": {
+        "en": "New CHEST guideline on reversing oral anticoagulants in major bleeding; pooled phase 3 data support mepolizumab in eosinophilic COPD; catheter-directed thrombolysis in intermediate-risk PE: fewer decompensations, no proven survival gain",
+        "ar": "إرشاد CHEST جديد لعكس مضادات التخثر الفموية عند النزف الكبير؛ وبيانات مجمّعة من المرحلة الثالثة تدعم mepolizumab في COPD اليوزيني؛ والحل الخثري الموجّه بالقثطار في PE متوسط الخطورة: تدهور أقل دون فائدة مثبتة في البقاء"
+      },
+      "starCount": 1,
+      "itemCount": 12
+    },
+    {
       "id": "2026-12-23-daily-digest",
       "date": "2026-12-23",
       "taskId": "daily-digest",

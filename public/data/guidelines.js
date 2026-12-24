@@ -2,8 +2,16 @@
    Change tables summarise the official documents and published summaries; wording is paraphrased.
    "verified" = date the citation/changes were checked. Always confirm against the original document (url/doi).
    importance: High | Moderate | Low; practice:true = potentially practice-changing. */
-window.PA_GUIDES_VERIFIED = "2026-12-19";
+window.PA_GUIDES_VERIFIED = "2026-12-24";
 window.PA_GUIDES = [
+{id:"chest-oac-bleeding-2026",org:"CHEST",title:"Management of Serious/Life-threatening Bleeding and Urgent Surgery in Patients Taking Oral Anticoagulant Therapy: An American College of Chest Physicians Clinical Practice Guideline",short:"CHEST anticoagulant reversal 2026",year:2026,date:"2026-12-22",status:"current",areas:["pe"],url:"https://doi.org/10.1016/j.chest.2026.11.048",doi:"10.1016/j.chest.2026.11.048",pmid:"43228259",evidence:"CHEST guideline using GRADE: 8 PICO questions, 7 recommendations, all conditional (no strong recommendations).",verified:"2026-12-24",
+ source:"Chest, published online 22 Dec 2026 (PubMed abstract). Read the full guideline for the individual recommendations.",
+ changes:[
+  {area:"VKA with major bleeding",prev:"Not compared (no earlier edition in this tracker)",latest:"Suggests reversal with PCC over FFP",what:"New document",importance:"Moderate",practice:true},
+  {area:"VKA needing urgent/emergency surgery",prev:"Not compared (no earlier edition in this tracker)",latest:"Suggests reversal with FFP or PCC over no reversal",what:"New document",importance:"Moderate",practice:true},
+  {area:"DOAC with major bleeding",prev:"Not compared (no earlier edition in this tracker)",latest:"Suggests reversal over no reversal when it may limit or stop further bleeding",what:"New document",importance:"Moderate",practice:true},
+  {area:"After major bleeding (VKA or DOAC)",prev:"Not compared (no earlier edition in this tracker)",latest:"Suggests resuming anticoagulant therapy over not resuming",what:"New document",importance:"Moderate",practice:true}
+ ]},
 {id:"ers-paed-acm-2026",org:"ERS",title:"ERS guidelines for airway clearance management of children and adolescents with chronic suppurative lung diseases, bronchiectasis unrelated to cystic fibrosis or hospitalised pneumonia",short:"ERS paediatric airway clearance 2026",year:2026,date:"2026-12-17",status:"current",areas:["bronchiectasis"],url:"https://doi.org/10.1183/13993003.01724-2026",doi:"10.1183/13993003.01724-2026",pmid:"43205944",evidence:"ERS Task Force guideline using GRADE: systematic reviews, six PICO questions and two narrative questions.",verified:"2026-12-19",
  source:"Eur Respir J, published online 17 Dec 2026 (PubMed abstract). Read the full guideline for the individual recommendations.",
  changes:[

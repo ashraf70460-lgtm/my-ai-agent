@@ -1,0 +1,209 @@
+{
+  "id": "2026-12-24-daily-digest",
+  "date": "2026-12-24",
+  "taskId": "daily-digest",
+  "generatedAt": "2026-12-24T03:50:00Z",
+  "title": {
+    "en": "New CHEST guideline on reversing oral anticoagulants in major bleeding; pooled phase 3 data support mepolizumab in eosinophilic COPD; catheter-directed thrombolysis in intermediate-risk PE: fewer decompensations, no proven survival gain",
+    "ar": "إرشاد CHEST جديد لعكس مضادات التخثر الفموية عند النزف الكبير؛ وبيانات مجمّعة من المرحلة الثالثة تدعم mepolizumab في COPD اليوزيني؛ والحل الخثري الموجّه بالقثطار في PE متوسط الخطورة: تدهور أقل دون فائدة مثبتة في البقاء"
+  },
+  "topPick": {
+    "en": "Pooled METREX/METREO/MATINEE analysis (Lancet Respir Med, n=2,089): monthly mepolizumab 100 mg on top of triple therapy cut moderate/severe COPD exacerbations by about 19–28% across eosinophil thresholds (≥150 to ≥500 cells/µL), and ED/hospital exacerbations by ~23–29%.",
+    "ar": "تحليل مجمّع لتجارب METREX وMETREO وMATINEE ‏(Lancet Respir Med، ‏n=2089): خفّض mepolizumab ‏100 ملغ شهريًا مع العلاج الثلاثي تفاقمات COPD المتوسطة والشديدة بنحو 19–28% عبر عتبات اليوزينيات (من ≥150 إلى ≥500 خلية/ميكرولتر)، والتفاقمات المستدعية للطوارئ أو الاستشفاء بنحو 23–29%."
+  },
+  "sections": [
+    {
+      "category": "guidelines",
+      "sourceId": "guidelines",
+      "source": "Guidelines & statements",
+      "items": [
+        {
+          "star": true,
+          "headline": {
+            "en": "CHEST clinical practice guideline: managing serious bleeding and urgent surgery in patients on oral anticoagulants (VKA or DOAC)",
+            "ar": "إرشاد CHEST للممارسة السريرية: تدبير النزف الخطير والجراحة العاجلة لدى المرضى على مضادات التخثر الفموية (VKA أو DOAC)"
+          },
+          "summary": {
+            "en": "GRADE guideline (CHEST, 22 Dec): 8 PICO questions, 7 conditional recommendations, none strong. Suggests PCC over FFP for VKA-associated major bleeding; FFP or PCC over no reversal before urgent surgery on a VKA; DOAC reversal when it may limit or stop bleeding; and resuming anticoagulation after major bleeding rather than stopping. Relevant to PE and VTE patients. PMID 43228259.",
+            "ar": "إرشاد قائم على GRADE ‏(CHEST، 22 ديسمبر): 8 أسئلة PICO و7 توصيات مشروطة دون أي توصية قوية. يقترح PCC بدل FFP في النزف الكبير المرتبط بـ VKA؛ وFFP أو PCC بدل عدم العكس قبل الجراحة العاجلة لدى مرضى VKA؛ وعكس DOAC عندما يمكن أن يحدّ من النزف أو يوقفه؛ واستئناف مضاد التخثر بعد النزف الكبير بدل إيقافه. ذو صلة بمرضى PE وVTE. ‏PMID 43228259."
+          },
+          "url": "https://doi.org/10.1016/j.chest.2026.11.048"
+        },
+        {
+          "star": false,
+          "headline": {
+            "en": "No other new major respiratory guideline this week (GOLD, GINA, ERS, ATS, BTS, NICE, WHO, AASM, Saudi Thoracic Society)",
+            "ar": "لا إرشادات تنفسية رئيسية جديدة أخرى هذا الأسبوع (GOLD وGINA وERS وATS وBTS وNICE وWHO وAASM والجمعية السعودية لطب وجراحة الصدر)"
+          },
+          "summary": {
+            "en": "PubMed (guideline/consensus/statement, last 7 days) and web searches found nothing new beyond items already reported.",
+            "ar": "لم يكشف البحث في PubMed (إرشادات/إجماع/بيانات، آخر 7 أيام) ولا البحث على الويب عن جديد سوى ما سبق نشره."
+          },
+          "url": "https://pubmed.ncbi.nlm.nih.gov/?term=guideline%5Bti%5D+AND+respiratory"
+        }
+      ]
+    },
+    {
+      "category": "papers",
+      "sourceId": "pubmed",
+      "source": "PubMed",
+      "items": [
+        {
+          "star": false,
+          "headline": {
+            "en": "Mepolizumab in eosinophilic COPD (Lancet Respir Med): pooled phase 3 analysis shows fewer exacerbations at every eosinophil threshold",
+            "ar": "mepolizumab في COPD اليوزيني (Lancet Respir Med): تحليل مجمّع للمرحلة الثالثة يُظهر تفاقمات أقل عند كل عتبات اليوزينيات"
+          },
+          "summary": {
+            "en": "Post-hoc pooling of METREX, METREO and MATINEE (n=2,089 on triple therapy with ≥2 moderate or ≥1 severe exacerbation). Exacerbation rate ratio 0.81 (BEC ≥150/≥300 history), 0.79 (≥300) and 0.72 (≥500); ED/hospital exacerbations RR 0.77 and 0.71. SGRQ improved only at BEC ≥300 (−2.2 points). Supports biologic add-on for eosinophilic exacerbators; GSK-funded, post-hoc. PMID 43227953.",
+            "ar": "تجميع لاحق لتجارب METREX وMETREO وMATINEE ‏(n=2089 على العلاج الثلاثي مع تفاقمين متوسطين أو تفاقم شديد على الأقل). نسبة معدل التفاقم 0.81 (BEC ‏≥150 أو ≥300 سابقًا) و0.79 (≥300) و0.72 (≥500)؛ ونسبة تفاقمات الطوارئ/الاستشفاء 0.77 و0.71. تحسّن SGRQ فقط عند BEC ‏≥300 ‏(−2.2 نقطة). يدعم إضافة العلاج البيولوجي لمرضى التفاقمات اليوزينية؛ تحليل لاحق بتمويل GSK. ‏PMID 43227953."
+          },
+          "url": "https://doi.org/10.1016/S2213-2600(26)00348-6"
+        },
+        {
+          "star": false,
+          "headline": {
+            "en": "Catheter-directed thrombolysis in intermediate-risk PE (CHEST meta-analysis, 28 studies, n=14,321): fewer decompensations, uncertain bleeding, no proven survival benefit",
+            "ar": "الحل الخثري الموجّه بالقثطار في PE متوسط الخطورة (تحليل تلوي في CHEST، ‏28 دراسة، n=14321): تدهور أقل ونزف غير مؤكد ولا فائدة مثبتة في البقاء"
+          },
+          "summary": {
+            "en": "Across 7 RCTs (n=1,476), CDT plus anticoagulation probably reduced cardiorespiratory decompensation (OR 0.30), driven largely by HI-PEITHO; randomised major-bleeding estimates were imprecise (OR 1.08) and 90-day mortality very uncertain. Intermediate-high-risk analyses including observational data showed more major bleeding (OR 1.91). Authors conclude routine CDT is not supported. PMID 43228260.",
+            "ar": "في 7 تجارب معشّاة (n=1476)، قلّل CDT مع مضادات التخثر على الأرجح التدهور القلبي التنفسي (OR ‏0.30)، ويعود ذلك أساسًا إلى HI-PEITHO؛ وكانت تقديرات النزف الكبير غير دقيقة (OR ‏1.08) والوفيات عند 90 يومًا غير مؤكدة جدًا. وأظهرت تحليلات الفئة المتوسطة-العالية الخطورة مع البيانات الرصدية نزفًا كبيرًا أكثر (OR ‏1.91). يخلص المؤلفون إلى عدم دعم الاستخدام الروتيني لـ CDT. ‏PMID 43228260."
+          },
+          "url": "https://doi.org/10.1016/j.chest.2026.12.016"
+        },
+        {
+          "star": false,
+          "headline": {
+            "en": "EAACI task force meta-analysis: montelukast and other LTRAs in children — no significant rise in diagnosed psychiatric disorders, but a consistent sleep/behaviour signal",
+            "ar": "تحليل تلوي لفريق عمل EAACI: montelukast ومضادات مستقبلات الليكوترين لدى الأطفال — لا زيادة معنوية في الاضطرابات النفسية المشخّصة، لكن إشارة ثابتة لاضطرابات النوم والسلوك"
+          },
+          "summary": {
+            "en": "70 studies (cohorts, pooled RCT analyses, pharmacovigilance). Pooled HRs: composite neuropsychiatric events 0.96, ADHD 1.08, affective 1.25, psychotic 1.35, suicide/attempt 1.27 (all CIs crossing 1; very low certainty). Prospective and pharmacovigilance data repeatedly reported sleep and behavioural symptoms — counsel families and monitor. Pediatr Allergy Immunol. PMID 43229762.",
+            "ar": "70 دراسة (أتراب وتحليلات مجمّعة للتجارب وبيانات التيقظ الدوائي). نسب الخطورة المجمّعة: الأحداث العصبية النفسية المركّبة 0.96، وADHD ‏1.08، والاضطرابات الوجدانية 1.25، والذهانية 1.35، والانتحار/محاولته 1.27 (جميع فترات الثقة تعبر 1؛ يقين منخفض جدًا). ورصدت البيانات الاستباقية وبيانات التيقظ مرارًا أعراض النوم والسلوك — يُنصح بإرشاد الأسر والمتابعة. Pediatr Allergy Immunol. ‏PMID 43229762."
+          },
+          "url": "https://doi.org/10.1111/pai.70603"
+        },
+        {
+          "star": false,
+          "headline": {
+            "en": "ALPS follow-up (Ann Am Thorac Soc, n=1,218): late-preterm antenatal betamethasone did not reduce school-age respiratory symptoms",
+            "ar": "متابعة ALPS ‏(Ann Am Thorac Soc، ‏n=1218): لم يقلّل betamethasone قبل الولادة في الخداج المتأخر الأعراض التنفسية في سن المدرسة"
+          },
+          "summary": {
+            "en": "Follow-up of the ALPS randomised trial using caregiver text messaging over one year in children aged ≥6. No difference in any respiratory symptoms (primary outcome); exploratory analyses showed fewer doctor/urgent/ED visits with betamethasone (20.5% vs 29.3%; aRR 0.73). Reassuring on long-term respiratory safety. PMID 43228882.",
+            "ar": "متابعة لتجربة ALPS المعشّاة عبر رسائل نصية لمقدّمي الرعاية لمدة عام لدى أطفال بعمر ≥6 سنوات. لا فرق في أي أعراض تنفسية (النتيجة الأولية)؛ وأظهرت التحليلات الاستكشافية زيارات أقل للطبيب أو الطوارئ مع betamethasone ‏(20.5% مقابل 29.3%؛ aRR ‏0.73). نتيجة مطمئنة بشأن السلامة التنفسية بعيدة المدى. ‏PMID 43228882."
+          },
+          "url": "https://doi.org/10.1093/annalsats/aaoag395"
+        },
+        {
+          "star": false,
+          "headline": {
+            "en": "ILD-associated pulmonary hypertension in France (ERJ Open Res, nationwide claims data): incidence ~5 per million/year, 3-year survival only 52%",
+            "ar": "ارتفاع ضغط الشريان الرئوي المرتبط بـ ILD في فرنسا (ERJ Open Res، بيانات وطنية): معدل حدوث نحو 5 لكل مليون سنويًا، والبقاء لثلاث سنوات 52% فقط"
+          },
+          "summary": {
+            "en": "SNDS study of 759 incident ILD-PH cases (2017–19; 73% confirmed by right-heart catheterisation): prevalence 7.35/million, 2.6 hospitalisations per patient-year, 48% received PH-specific therapy. Highlights the poor prognosis of Group 3 PH and the value of screening ILD patients for PH. PMID 43225793.",
+            "ar": "دراسة SNDS على 759 حالة جديدة من ILD-PH ‏(2017–2019؛ 73% مؤكدة بقثطرة القلب الأيمن): انتشار 7.35 لكل مليون، و2.6 استشفاء لكل مريض-سنة، وتلقى 48% علاجًا نوعيًا لـ PH. تبرز سوء إنذار PH من المجموعة الثالثة وقيمة تحرّي PH لدى مرضى ILD. ‏PMID 43225793."
+          },
+          "url": "https://doi.org/10.1183/23120541.00633-2026"
+        }
+      ]
+    },
+    {
+      "category": "websites",
+      "sourceId": "ats",
+      "source": "ATS — American Thoracic Society",
+      "items": [
+        {
+          "star": false,
+          "headline": {
+            "en": "No new updates",
+            "ar": "لا توجد تحديثات جديدة"
+          },
+          "summary": {
+            "en": "The site was checked; nothing new since the last reports.",
+            "ar": "تم فحص الموقع؛ لا جديد منذ التقارير الأخيرة."
+          },
+          "url": "https://site.thoracic.org/press-releases"
+        }
+      ]
+    },
+    {
+      "category": "websites",
+      "sourceId": "bts",
+      "source": "BTS — British Thoracic Society",
+      "items": [
+        {
+          "star": false,
+          "headline": {
+            "en": "No new updates",
+            "ar": "لا توجد تحديثات جديدة"
+          },
+          "summary": {
+            "en": "The site was checked; nothing new since the last reports.",
+            "ar": "تم فحص الموقع؛ لا جديد منذ التقارير الأخيرة."
+          },
+          "url": "https://www.brit-thoracic.org.uk"
+        }
+      ]
+    },
+    {
+      "category": "websites",
+      "sourceId": "ers",
+      "source": "ERS — European Respiratory Society",
+      "items": [
+        {
+          "star": false,
+          "headline": {
+            "en": "No new updates",
+            "ar": "لا توجد تحديثات جديدة"
+          },
+          "summary": {
+            "en": "The site was checked; nothing new since the last reports.",
+            "ar": "تم فحص الموقع؛ لا جديد منذ التقارير الأخيرة."
+          },
+          "url": "https://www.ersnet.org"
+        }
+      ]
+    },
+    {
+      "category": "websites",
+      "sourceId": "gina",
+      "source": "GINA — Global Initiative for Asthma",
+      "items": [
+        {
+          "star": false,
+          "headline": {
+            "en": "No new updates",
+            "ar": "لا توجد تحديثات جديدة"
+          },
+          "summary": {
+            "en": "The site was checked; nothing new since the last reports.",
+            "ar": "تم فحص الموقع؛ لا جديد منذ التقارير الأخيرة."
+          },
+          "url": "https://ginasthma.org/category/news/"
+        }
+      ]
+    },
+    {
+      "category": "websites",
+      "sourceId": "gold",
+      "source": "GOLD — COPD",
+      "items": [
+        {
+          "star": false,
+          "headline": {
+            "en": "No new updates",
+            "ar": "لا توجد تحديثات جديدة"
+          },
+          "summary": {
+            "en": "The site was checked; nothing new since the last reports.",
+            "ar": "تم فحص الموقع؛ لا جديد منذ التقارير الأخيرة."
+          },
+          "url": "https://goldcopd.org"
+        }
+      ]
+    }
+  ]
+}
