@@ -1,6 +1,18 @@
 {
   "briefings": [
     {
+      "id": "2026-12-25-weekly",
+      "period": "weekly",
+      "date": "2026-12-25",
+      "range": "2026-12-18 → 2026-12-24",
+      "file": "2026-12-25-weekly.json",
+      "title": {
+        "en": "Weekly consultant briefing — 18–24 Dec 2026",
+        "ar": "الملخص الأسبوعي — 18–24 ديسمبر 2026"
+      },
+      "items": 48
+    },
+    {
       "id": "2026-12-18-weekly",
       "period": "weekly",
       "date": "2026-12-18",
