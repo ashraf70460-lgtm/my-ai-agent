@@ -1,0 +1,221 @@
+{
+  "id": "2026-12-25-daily-digest",
+  "date": "2026-12-25",
+  "taskId": "daily-digest",
+  "generatedAt": "2026-12-25T03:50:00Z",
+  "title": {
+    "en": "ISTH consensus on multigene thrombophilia panels in VTE; SpO2/FiO2 cannot replace PaO2/FiO2 for individual ARDS decisions; oral morphine gives little relief of chronic breathlessness in COPD",
+    "ar": "إجماع ISTH حول لوحات الجينات المتعددة لفحص أهبة التخثر في VTE؛ نسبة SpO2/FiO2 لا تغني عن PaO2/FiO2 في قرارات ARDS الفردية؛ المورفين الفموي لا يخفف ضيق التنفس المزمن في COPD إلا قليلًا"
+  },
+  "topPick": {
+    "en": "PRoPERLy-II (Thorax, 2,578 ventilated patients): SpO2-based estimates of PaO2/FiO2 show proportional bias and wide limits of agreement and shift patients toward more severe ARDS categories — useful for screening when blood gases are unavailable, but keep arterial gases for individual diagnosis and treatment decisions.",
+    "ar": "دراسة PRoPERLy-II (مجلة Thorax، 2578 مريضًا على التهوية الآلية): تقديرات PaO2/FiO2 المستندة إلى SpO2 تُظهر انحيازًا متناسبًا وحدود اتفاق واسعة، وتنقل المرضى نحو فئات ARDS أشد — مفيدة للفرز عند تعذّر غازات الدم، لكن يبقى غاز الدم الشرياني هو المرجع للتشخيص وقرارات العلاج الفردية."
+  },
+  "sections": [
+    {
+      "category": "guidelines",
+      "sourceId": "guidelines",
+      "source": "Guidelines & statements",
+      "items": [
+        {
+          "star": true,
+          "headline": {
+            "en": "ISTH SSC expert consensus: when to use multigene panel testing for inherited thrombophilia in venous thromboembolism (J Thromb Haemost)",
+            "ar": "إجماع خبراء لجنة SSC التابعة لـ ISTH: متى تُستخدم لوحات الاختبار الجيني المتعدد لأهبة التخثر الوراثية في الانصمام الخثاري الوريدي (J Thromb Haemost)"
+          },
+          "summary": {
+            "en": "Two ISTH subcommittees review the benefits and pitfalls of multigene panels, which go beyond the five classic thrombophilias (antithrombin, protein C and S deficiency, factor V Leiden, prothrombin G20210A), and give a multidisciplinary consensus on their clinical use in VTE. Conventional testing remains reserved for selected patients. PMID 43234159.",
+            "ar": "تستعرض لجنتان فرعيتان في ISTH فوائد ومحاذير اللوحات الجينية المتعددة التي تتجاوز أهبات التخثر الخمس التقليدية (عوز مضاد الثرومبين والبروتين C والبروتين S، والعامل V لايدن، وطفرة البروثرومبين G20210A)، وتقدّمان إجماعًا متعدد التخصصات حول استخدامها السريري في VTE. ويبقى الفحص التقليدي مقتصرًا على مرضى مختارين. PMID 43234159."
+          },
+          "url": "https://doi.org/10.1016/j.jtha.2026.12.005"
+        },
+        {
+          "star": false,
+          "headline": {
+            "en": "NHLBI workshop report: sleep health and dysfunction across pulmonary vascular disease (CHEST)",
+            "ar": "تقرير ورشة عمل NHLBI: صحة النوم واضطراباته عبر طيف أمراض الأوعية الرئوية (CHEST)"
+          },
+          "summary": {
+            "en": "Research-agenda report, not a guideline: sets out what is known about links between sleep-disordered breathing, circadian factors and pulmonary hypertension, and prioritises mechanistic studies and identification of sleep–PVD subgroups for joint management. PMID 43234046.",
+            "ar": "تقرير لتحديد أولويات البحث وليس إرشادًا سريريًا: يلخّص المعروف عن العلاقة بين اضطرابات التنفس أثناء النوم والعوامل اليوماوية وارتفاع ضغط الشريان الرئوي، ويعطي الأولوية للدراسات الآلية ولتحديد مجموعات المرضى التي تحتاج إلى تدبير مشترك. PMID 43234046."
+          },
+          "url": "https://doi.org/10.1016/j.chest.2026.11.049"
+        },
+        {
+          "star": false,
+          "headline": {
+            "en": "No other new major respiratory guideline this week (GOLD, GINA, ERS, ATS, BTS, CHEST, NICE, WHO, AASM, Saudi Thoracic Society)",
+            "ar": "لا توجد إرشادات تنفسية كبرى جديدة أخرى هذا الأسبوع (GOLD وGINA وERS وATS وBTS وCHEST وNICE وWHO وAASM والجمعية السعودية لأمراض الصدر)"
+          },
+          "summary": {
+            "en": "PubMed and web scan of the last 7 days found no further new or updated guideline from the major bodies.",
+            "ar": "لم يكشف البحث في PubMed والويب خلال الأيام السبعة الماضية عن إرشادات جديدة أو محدّثة أخرى من الهيئات الكبرى."
+          },
+          "url": "https://pubmed.ncbi.nlm.nih.gov/?term=guideline%5Bti%5D+AND+respiratory"
+        }
+      ]
+    },
+    {
+      "category": "papers",
+      "sourceId": "pubmed",
+      "source": "PubMed",
+      "items": [
+        {
+          "star": false,
+          "headline": {
+            "en": "PRoPERLy-II (Thorax, n=2,578): SpO2/FiO2 is a screening tool, not a substitute for PaO2/FiO2 in ventilated patients",
+            "ar": "PRoPERLy-II (Thorax، ن=2578): نسبة SpO2/FiO2 أداة فرز وليست بديلًا عن PaO2/FiO2 لدى مرضى التهوية الآلية"
+          },
+          "summary": {
+            "en": "Pooled individual data from four prospective ventilation cohorts (77% ARDS). All SpO2-to-PaO2 conversion equations underestimated at low and overestimated at high PaO2/FiO2, with wide limits of agreement, and systematically shifted patients toward more severe ARDS classes. Relevant now that the global ARDS definition accepts SpO2/FiO2. PMID 43234597.",
+            "ar": "بيانات فردية مجمّعة من أربع أفواج استباقية للتهوية (77% منهم ARDS). جميع معادلات تحويل SpO2 إلى PaO2 قلّلت التقدير عند القيم المنخفضة وبالغت فيه عند القيم المرتفعة لـ PaO2/FiO2، مع حدود اتفاق واسعة، ونقلت المرضى بانتظام إلى فئات ARDS أشد. وهذا مهم بعد أن أصبح التعريف العالمي لـ ARDS يقبل SpO2/FiO2. PMID 43234597."
+          },
+          "url": "https://doi.org/10.1136/thorax-2026-225533"
+        },
+        {
+          "star": false,
+          "headline": {
+            "en": "Meta-analysis of 8 RCTs: oral morphine barely improves chronic breathlessness in COPD",
+            "ar": "تحليل تجميعي لـ 8 تجارب معشاة: المورفين الفموي بالكاد يحسّن ضيق التنفس المزمن في COPD"
+          },
+          "summary": {
+            "en": "Frequentist and Bayesian meta-analysis (Front Pharmacol). Chronic daily breathlessness: MD −0.18 on a 0–10 scale (95% CI −0.47 to 0.12), only 0.7% probability of a ≥1-point gain; CAT −1.33 (95% CI −2.76 to 0.11). A possible effect on acute exertional breathlessness (SMD −0.57) was not robust. Low/very low certainty; adverse-event signals should weigh in decisions. PMID 43225245.",
+            "ar": "تحليل تجميعي بالنهجين التكراري والبايزي (Front Pharmacol). في ضيق التنفس اليومي المزمن: فرق متوسط −0.18 على مقياس 0–10 (فاصل ثقة 95%: −0.47 إلى 0.12)، واحتمال تحسّن بنقطة واحدة على الأقل 0.7% فقط؛ وتغيّر CAT −1.33 (−2.76 إلى 0.11). أما الأثر المحتمل على ضيق التنفس الجهدي الحاد (SMD −0.57) فلم يكن متينًا. اليقين منخفض أو منخفض جدًا، وينبغي مراعاة إشارات الآثار الجانبية. PMID 43225245."
+          },
+          "url": "https://doi.org/10.3389/fphar.2026.1975474"
+        },
+        {
+          "star": false,
+          "headline": {
+            "en": "SPHERe RCT (ERJ Open Res, n=153): remote group exercise rehabilitation did not improve walking distance in pulmonary hypertension",
+            "ar": "تجربة SPHERe المعشاة (ERJ Open Res، ن=153): إعادة التأهيل الجماعية عن بُعد بالتمارين لم تحسّن مسافة المشي في ارتفاع ضغط الشريان الرئوي"
+          },
+          "summary": {
+            "en": "Pragmatic UK multicentre trial across PH groups 1–5 (54% group 2 or 3, including lung-disease PH). An 8-week online supervised programme with psychosocial support was safe but gave no difference in shuttle-walk distance at 4 months (+0.54 m, 95% CI −25 to 26) or in quality of life. PMID 43225722.",
+            "ar": "تجربة بريطانية براغماتية متعددة المراكز شملت مجموعات PH من 1 إلى 5 (54% من المجموعتين 2 أو 3، ومنها PH المرتبط بأمراض الرئة). برنامج إلكتروني مُشرف عليه لمدة 8 أسابيع مع دعم نفسي واجتماعي كان آمنًا، لكنه لم يُحدث فرقًا في مسافة اختبار المشي المكوكي بعد 4 أشهر (+0.54 م، فاصل ثقة 95%: −25 إلى 26) ولا في جودة الحياة. PMID 43225722."
+          },
+          "url": "https://doi.org/10.1183/23120541.00384-2026"
+        },
+        {
+          "star": false,
+          "headline": {
+            "en": "EMBARC-BRIDGE (ERJ Open Res, n=227): airway immunoglobulin balance shifts from IgA toward IgG as bronchiectasis becomes more severe",
+            "ar": "EMBARC-BRIDGE (ERJ Open Res، ن=227): يتحوّل توازن الغلوبولينات المناعية في المجاري الهوائية من IgA نحو IgG مع ازدياد شدة توسع القصبات"
+          },
+          "summary": {
+            "en": "European registry sputum analysis: IgA share fell from 94% (mild BSI) to 91% (severe) and the IgA/IgG ratio from 23 to 14 (p-trend ≈0.02); IgG correlated with severity in COPD-related and post-infective bronchiectasis. Hypothesis-generating marker of impaired mucosal defence. PMID 43225715.",
+            "ar": "تحليل للقشع من السجل الأوروبي: انخفضت نسبة IgA من 94% (BSI خفيف) إلى 91% (شديد)، وانخفضت نسبة IgA/IgG من 23 إلى 14 (p-trend نحو 0.02)؛ وارتبط IgG بالشدة في توسع القصبات المرتبط بـ COPD أو التالي للعدوى. مؤشر مولّد للفرضيات على ضعف الدفاع المخاطي. PMID 43225715."
+          },
+          "url": "https://doi.org/10.1183/23120541.01215-2025"
+        },
+        {
+          "star": false,
+          "headline": {
+            "en": "Retraction notice: meta-analysis of focused transthoracic echocardiography for diagnosing acute PE (Eur J Emerg Med)",
+            "ar": "إشعار سحب: تحليل تجميعي لتخطيط صدى القلب الموجّه عبر الصدر في تشخيص PE الحاد (Eur J Emerg Med)"
+          },
+          "summary": {
+            "en": "The journal has retracted this diagnostic-accuracy meta-analysis; do not cite its accuracy figures in teaching or protocols. PMID 43233421.",
+            "ar": "سحبت المجلة هذا التحليل التجميعي لدقة التشخيص؛ فلا ينبغي الاستشهاد بأرقام الدقة الواردة فيه في التعليم أو البروتوكولات. PMID 43233421."
+          },
+          "url": "https://doi.org/10.1097/MEJ.0000000000001394"
+        }
+      ]
+    },
+    {
+      "category": "websites",
+      "sourceId": "ats",
+      "source": "ATS — American Thoracic Society",
+      "items": [
+        {
+          "star": false,
+          "headline": {
+            "en": "No new updates",
+            "ar": "لا توجد تحديثات جديدة"
+          },
+          "summary": {
+            "en": "Site checked today; nothing new since the previous reports.",
+            "ar": "تم فحص الموقع اليوم؛ لا جديد منذ التقارير السابقة."
+          },
+          "url": "https://site.thoracic.org/press-releases"
+        }
+      ]
+    },
+    {
+      "category": "websites",
+      "sourceId": "bts",
+      "source": "BTS — British Thoracic Society",
+      "items": [
+        {
+          "star": false,
+          "headline": {
+            "en": "No new updates",
+            "ar": "لا توجد تحديثات جديدة"
+          },
+          "summary": {
+            "en": "Site checked today; nothing new since the previous reports.",
+            "ar": "تم فحص الموقع اليوم؛ لا جديد منذ التقارير السابقة."
+          },
+          "url": "https://www.brit-thoracic.org.uk"
+        }
+      ]
+    },
+    {
+      "category": "websites",
+      "sourceId": "ers",
+      "source": "ERS — European Respiratory Society",
+      "items": [
+        {
+          "star": false,
+          "headline": {
+            "en": "No new updates",
+            "ar": "لا توجد تحديثات جديدة"
+          },
+          "summary": {
+            "en": "Site checked today; nothing new since the previous reports.",
+            "ar": "تم فحص الموقع اليوم؛ لا جديد منذ التقارير السابقة."
+          },
+          "url": "https://www.ersnet.org"
+        }
+      ]
+    },
+    {
+      "category": "websites",
+      "sourceId": "gina",
+      "source": "GINA — Global Initiative for Asthma",
+      "items": [
+        {
+          "star": false,
+          "headline": {
+            "en": "No new updates",
+            "ar": "لا توجد تحديثات جديدة"
+          },
+          "summary": {
+            "en": "Site checked today; nothing new since the previous reports.",
+            "ar": "تم فحص الموقع اليوم؛ لا جديد منذ التقارير السابقة."
+          },
+          "url": "https://ginasthma.org/category/news/"
+        }
+      ]
+    },
+    {
+      "category": "websites",
+      "sourceId": "gold",
+      "source": "GOLD — COPD",
+      "items": [
+        {
+          "star": false,
+          "headline": {
+            "en": "No new updates",
+            "ar": "لا توجد تحديثات جديدة"
+          },
+          "summary": {
+            "en": "Site checked today; nothing new since the previous reports.",
+            "ar": "تم فحص الموقع اليوم؛ لا جديد منذ التقارير السابقة."
+          },
+          "url": "https://goldcopd.org"
+        }
+      ]
+    }
+  ]
+}

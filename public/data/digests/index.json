@@ -1,6 +1,18 @@
 {
   "digests": [
     {
+      "id": "2026-12-25-daily-digest",
+      "date": "2026-12-25",
+      "taskId": "daily-digest",
+      "file": "2026-12-25-daily-digest.json",
+      "title": {
+        "en": "ISTH consensus on multigene thrombophilia panels in VTE; SpO2/FiO2 cannot replace PaO2/FiO2 for individual ARDS decisions; oral morphine gives little relief of chronic breathlessness in COPD",
+        "ar": "إجماع ISTH حول لوحات الجينات المتعددة لفحص أهبة التخثر في VTE؛ نسبة SpO2/FiO2 لا تغني عن PaO2/FiO2 في قرارات ARDS الفردية؛ المورفين الفموي لا يخفف ضيق التنفس المزمن في COPD إلا قليلًا"
+      },
+      "starCount": 1,
+      "itemCount": 13
+    },
+    {
       "id": "2026-12-24-daily-digest",
       "date": "2026-12-24",
       "taskId": "daily-digest",
