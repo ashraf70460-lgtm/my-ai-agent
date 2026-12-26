@@ -1,6 +1,18 @@
 {
   "digests": [
     {
+      "id": "2026-12-26-daily-digest",
+      "date": "2026-12-26",
+      "taskId": "daily-digest",
+      "file": "2026-12-26-daily-digest.json",
+      "title": {
+        "en": "Type-2 biologics in eosinophilic COPD: benefit differs by drug; adding clindamycin to ceftriaxone in older adults with CAP and sepsis linked to higher mortality",
+        "ar": "المستحضرات الحيوية المستهدفة للالتهاب من النمط 2 في COPD اليوزيني: الفائدة تختلف باختلاف الدواء؛ وإضافة clindamycin إلى ceftriaxone لدى كبار السن المصابين بالتهاب رئوي مكتسب من المجتمع وإنتان ترتبط بوفيات أعلى"
+      },
+      "starCount": 0,
+      "itemCount": 10
+    },
+    {
       "id": "2026-12-25-daily-digest",
       "date": "2026-12-25",
       "taskId": "daily-digest",

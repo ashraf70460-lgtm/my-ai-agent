@@ -1,0 +1,155 @@
+{
+  "id": "2026-12-26-daily-digest",
+  "date": "2026-12-26",
+  "taskId": "daily-digest",
+  "generatedAt": "2026-12-26T03:45:00Z",
+  "title": {
+    "en": "Type-2 biologics in eosinophilic COPD: benefit differs by drug; adding clindamycin to ceftriaxone in older adults with CAP and sepsis linked to higher mortality",
+    "ar": "المستحضرات الحيوية المستهدفة للالتهاب من النمط 2 في COPD اليوزيني: الفائدة تختلف باختلاف الدواء؛ وإضافة clindamycin إلى ceftriaxone لدى كبار السن المصابين بالتهاب رئوي مكتسب من المجتمع وإنتان ترتبط بوفيات أعلى"
+  },
+  "topPick": {
+    "en": "Meta-analysis of 7 RCTs (6,479 patients): type-2 biologics cut moderate-to-severe COPD exacerbations by ~18% overall, with the largest effect for dupilumab (RR 0.68), then mepolizumab (0.82) and benralizumab (0.92). Lung function and mortality did not improve.",
+    "ar": "تحليل تجميعي لسبع تجارب عشوائية (6,479 مريضًا): خفّضت المستحضرات الحيوية للنمط 2 نوبات تفاقم COPD المتوسطة إلى الشديدة بنحو 18% إجمالًا، وكان الأثر الأكبر لـ dupilumab (RR 0.68)، ثم mepolizumab (0.82)، ثم benralizumab (0.92). ولم تتحسن وظائف الرئة ولا الوفيات."
+  },
+  "sections": [
+    {
+      "category": "guidelines",
+      "sourceId": "guidelines-scan",
+      "source": "Guidelines & statements",
+      "items": [
+        {
+          "star": false,
+          "headline": {
+            "en": "No new major respiratory guideline in the last few days (GOLD, GINA, ERS, ATS, BTS, CHEST, NICE, WHO, AASM, Saudi Thoracic Society)",
+            "ar": "لا توجد إرشادات تنفسية رئيسية جديدة خلال الأيام الأخيرة (GOLD وGINA وERS وATS وBTS وCHEST وNICE وWHO وAASM والجمعية السعودية لأمراض الصدر)"
+          },
+          "summary": {
+            "en": "PubMed (practice guidelines, consensus and statements, last 8 days) and a web search found nothing new beyond the items already reported this week; the holiday period is quiet.",
+            "ar": "لم يُظهر البحث في PubMed (الإرشادات والإجماعات والبيانات الرسمية خلال آخر 8 أيام) ولا البحث على الويب أي جديد غير ما ورد في تقارير هذا الأسبوع؛ فترة العطلات هادئة."
+          },
+          "url": "https://pubmed.ncbi.nlm.nih.gov/?term=guideline%5Bti%5D+AND+respiratory"
+        }
+      ]
+    },
+    {
+      "category": "papers",
+      "sourceId": "pubmed",
+      "source": "PubMed",
+      "items": [
+        {
+          "star": false,
+          "headline": {
+            "en": "Meta-analysis (Respir Med, 7 RCTs, n=6,479): type-2 biologics reduce exacerbations in eosinophilic COPD, and the effect differs by mechanism — dupilumab strongest",
+            "ar": "تحليل تجميعي (Respir Med، 7 تجارب عشوائية، n=6,479): المستحضرات الحيوية للنمط 2 تقلل نوبات التفاقم في COPD اليوزيني، ويختلف الأثر حسب آلية العمل — وأقواها dupilumab"
+          },
+          "summary": {
+            "en": "Placebo-controlled RCTs of dupilumab, mepolizumab and benralizumab: moderate-to-severe exacerbations RR 0.82 (0.73–0.92), severe exacerbations RR 0.77, SGRQ −1.7 points; no significant gain in FEV1 or mortality. By class: dupilumab RR 0.68, mepolizumab 0.82, benralizumab 0.92 (p for difference 0.001); dupilumab ranked first in the network analysis. Adding RESOLUTE kept the main result (RR 0.83) but made the severe-exacerbation effect non-significant. Supports choosing an IL-4Rα/IL-5 agent over anti-IL-5R when adding a biologic, though trial populations differ. PMID 43240654.",
+            "ar": "تجارب عشوائية مقارنة بالدواء الوهمي لـ dupilumab وmepolizumab وbenralizumab: نسبة معدل نوبات التفاقم المتوسطة إلى الشديدة 0.82 (0.73–0.92)، والشديدة 0.77، وتحسّن SGRQ بمقدار 1.7 نقطة؛ دون فائدة معتدّ بها في FEV1 أو الوفيات. حسب الفئة: dupilumab ‏0.68، وmepolizumab ‏0.82، وbenralizumab ‏0.92 (قيمة p للفرق 0.001)، وجاء dupilumab أولًا في التحليل الشبكي. وبإضافة تجربة RESOLUTE بقيت النتيجة الرئيسية (0.83) لكن أثر النوبات الشديدة لم يعد معتدًّا به. يدعم ذلك تفضيل dupilumab أو mepolizumab عند إضافة مستحضر حيوي، مع مراعاة اختلاف المجموعات بين التجارب. PMID 43240654."
+          },
+          "url": "https://doi.org/10.1016/j.rmed.2026.109386"
+        },
+        {
+          "star": false,
+          "headline": {
+            "en": "CHEST cohort (Japan, n=156,945): adding clindamycin to ceftriaxone in older adults with CAP and sepsis is linked to higher in-hospital mortality",
+            "ar": "دراسة أترابية في CHEST (اليابان، n=156,945): إضافة clindamycin إلى ceftriaxone لدى كبار السن المصابين بالتهاب رئوي مكتسب من المجتمع وإنتان ترتبط بارتفاع الوفيات داخل المستشفى"
+          },
+          "summary": {
+            "en": "Nationwide administrative data, adults ≥65 y, propensity-weighted: ceftriaxone + clindamycin vs ceftriaxone alone had in-hospital mortality 22.5% vs 18.7% (OR 1.26, 95% CI 1.18–1.35), fewer antibiotic-free days and longer stay; no difference in C. difficile. Harm was clearer in non-aspiration pneumonia (OR 1.60) than in aspiration pneumonia (OR 1.08, NS). Observational, but it backs guideline advice not to add routine anaerobic cover. PMID 43240825.",
+            "ar": "بيانات إدارية وطنية لبالغين بعمر 65 سنة فأكثر مع ترجيح بدرجة الميل: بلغت الوفيات داخل المستشفى 22.5% مع ceftriaxone + clindamycin مقابل 18.7% مع ceftriaxone وحده (OR 1.26، 95% CI 1.18–1.35)، مع أيام أقل بلا مضادات حيوية وإقامة أطول، ودون فرق في عدوى C. difficile. كان الضرر أوضح في الالتهاب الرئوي غير الاستنشاقي (OR 1.60) منه في الاستنشاقي (OR 1.08، غير معتدّ به). دراسة رصدية، لكنها تدعم توصية الإرشادات بعدم إضافة تغطية روتينية للّاهوائيات. PMID 43240825."
+          },
+          "url": "https://doi.org/10.1016/j.chest.2026.12.021"
+        },
+        {
+          "star": false,
+          "headline": {
+            "en": "French registry (J Heart Lung Transplant, n=119): inhaled treprostinil for severe PH-ILD gives a modest PVR fall, no change in 6MWD or FVC",
+            "ar": "سجل فرنسي (J Heart Lung Transplant، n=119): treprostinil المستنشق في ارتفاع ضغط الشريان الرئوي المرتبط بأمراض الرئة الخلالية الشديد يخفّض PVR بشكل متواضع دون تغيّر في 6MWD أو FVC"
+          },
+          "summary": {
+            "en": "Compassionate-use cohort (median age 72, 30% IPF): PVR fell by a median 0.56 WU, with no change in 6-minute walk distance or FVC; 4.2% stopped for intolerance and 41 patients died over ~11 months. Exploratory adjusted 1-year transplant-free survival was 59% on treprostinil vs 85% on PDE5 inhibitors and 77% untreated — not a valid efficacy comparison. Real-world results look weaker than INCREASE in more advanced patients. PMID 43240728.",
+            "ar": "مجموعة ضمن برنامج الاستخدام الرحيم (متوسط العمر 72 سنة، 30% مصابون بـ IPF): انخفض PVR بوسيط 0.56 وحدة Wood، دون تغيّر في مسافة المشي 6 دقائق أو FVC؛ وأوقف 4.2% العلاج لعدم التحمل، وتوفي 41 مريضًا خلال نحو 11 شهرًا. وكانت البقيا المعدّلة دون زراعة لسنة (تحليل استكشافي) 59% مع treprostinil مقابل 85% مع مثبطات PDE5 و77% دون علاج — وهي مقارنة لا تصلح للحكم على الفعالية. تبدو النتائج الواقعية أضعف من تجربة INCREASE لدى مرضى أكثر تقدمًا. PMID 43240728."
+          },
+          "url": "https://doi.org/10.1016/j.healun.2026.12.011"
+        },
+        {
+          "star": false,
+          "headline": {
+            "en": "ERJ Open Res (Ontario, 31 hospitals, n=2,496): one in three adults hospitalised with RSV would have been excluded from the phase 3 vaccine trials — and they die more often",
+            "ar": "ERJ Open Res (أونتاريو، 31 مستشفى، n=2,496): واحد من كل ثلاثة بالغين أُدخلوا المستشفى بسبب RSV كان سيُستبعد من تجارب اللقاح من المرحلة 3 — ووفياتهم أعلى"
+          },
+          "summary": {
+            "en": "Pre-vaccine era cohort (2015–2023): 35% were trial-ineligible (age <60 or transplant, dementia, kidney failure, autoimmune disease, HIV or cancer). In-hospital mortality 9.7% vs 5.6%; adjusted hazard of in-hospital death 1.76 (1.25–2.48). Vaccine efficacy data do not cover the highest-risk inpatients, many of whom are our immunocompromised and multimorbid patients. PMID 43225732.",
+            "ar": "مجموعة من حقبة ما قبل اللقاح (2015–2023): كان 35% غير مؤهلين للتجارب (العمر أقل من 60 سنة، أو زراعة أعضاء، أو خرف، أو فشل كلوي، أو مرض مناعي ذاتي، أو HIV، أو سرطان). بلغت الوفيات داخل المستشفى 9.7% مقابل 5.6%، ونسبة الخطر المعدّلة للوفاة 1.76 (1.25–2.48). أي أن بيانات فعالية اللقاحات لا تشمل أعلى المرضى خطورة، ومنهم كثير من مرضانا ذوي المناعة المثبطة والأمراض المتعددة. PMID 43225732."
+          },
+          "url": "https://doi.org/10.1183/23120541.00627-2026"
+        }
+      ]
+    },
+    {
+      "category": "websites",
+      "sourceId": "ats",
+      "source": "ATS — American Thoracic Society",
+      "items": [
+        {
+          "star": false,
+          "headline": { "en": "No new updates", "ar": "لا توجد تحديثات جديدة" },
+          "summary": { "en": "The press-release page lists only items already reported this month.", "ar": "لا تعرض صفحة البيانات الصحفية إلا عناصر سبق ذكرها هذا الشهر." },
+          "url": "https://site.thoracic.org/press-releases"
+        }
+      ]
+    },
+    {
+      "category": "websites",
+      "sourceId": "bts",
+      "source": "BTS — British Thoracic Society",
+      "items": [
+        {
+          "star": false,
+          "headline": { "en": "No new updates", "ar": "لا توجد تحديثات جديدة" },
+          "summary": { "en": "No new news items on the site.", "ar": "لا توجد أخبار جديدة على الموقع." },
+          "url": "https://www.brit-thoracic.org.uk"
+        }
+      ]
+    },
+    {
+      "category": "websites",
+      "sourceId": "ers",
+      "source": "ERS — European Respiratory Society",
+      "items": [
+        {
+          "star": false,
+          "headline": { "en": "No new updates", "ar": "لا توجد تحديثات جديدة" },
+          "summary": { "en": "The only recent item (Early Detection Conference, 22 Dec) was already reported.", "ar": "العنصر الحديث الوحيد (مؤتمر الكشف المبكر، 22 ديسمبر) سبق ذكره." },
+          "url": "https://www.ersnet.org"
+        }
+      ]
+    },
+    {
+      "category": "websites",
+      "sourceId": "gina",
+      "source": "GINA — Global Initiative for Asthma",
+      "items": [
+        {
+          "star": false,
+          "headline": { "en": "No new updates", "ar": "لا توجد تحديثات جديدة" },
+          "summary": { "en": "No new posts in the news feed.", "ar": "لا توجد منشورات جديدة في موجز الأخبار." },
+          "url": "https://ginasthma.org/category/news/"
+        }
+      ]
+    },
+    {
+      "category": "websites",
+      "sourceId": "gold",
+      "source": "GOLD — COPD",
+      "items": [
+        {
+          "star": false,
+          "headline": { "en": "No new updates", "ar": "لا توجد تحديثات جديدة" },
+          "summary": { "en": "No new posts in the news feed.", "ar": "لا توجد منشورات جديدة في موجز الأخبار." },
+          "url": "https://goldcopd.org"
+        }
+      ]
+    }
+  ]
+}
