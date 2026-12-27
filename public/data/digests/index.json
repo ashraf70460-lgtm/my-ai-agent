@@ -1,6 +1,18 @@
 {
   "digests": [
     {
+      "id": "2026-12-27-daily-digest",
+      "date": "2026-12-27",
+      "taskId": "daily-digest",
+      "file": "2026-12-27-daily-digest.json",
+      "title": {
+        "en": "Bronchiectasis exacerbations fall into four reproducible symptom phenotypes; bronchodilator reversibility drives asthma–COPD overlap relabelling; BPaL regimens deliver high TB cure rates at lower cost",
+        "ar": "تفاقمات توسّع القصبات تنقسم إلى أربعة أنماط عرضية متكررة؛ الاستجابة للموسّع القصبي تقود إعادة تشخيص التداخل بين الربو وCOPD؛ أنظمة BPaL تحقق معدلات شفاء عالية للسل بتكلفة أقل"
+      },
+      "starCount": 0,
+      "itemCount": 11
+    },
+    {
       "id": "2026-12-26-daily-digest",
       "date": "2026-12-26",
       "taskId": "daily-digest",

@@ -1,0 +1,197 @@
+{
+  "id": "2026-12-27-daily-digest",
+  "date": "2026-12-27",
+  "taskId": "daily-digest",
+  "generatedAt": "2026-12-27T03:36:58Z",
+  "title": {
+    "en": "Bronchiectasis exacerbations fall into four reproducible symptom phenotypes; bronchodilator reversibility drives asthma–COPD overlap relabelling; BPaL regimens deliver high TB cure rates at lower cost",
+    "ar": "تفاقمات توسّع القصبات تنقسم إلى أربعة أنماط عرضية متكررة؛ الاستجابة للموسّع القصبي تقود إعادة تشخيص التداخل بين الربو وCOPD؛ أنظمة BPaL تحقق معدلات شفاء عالية للسل بتكلفة أقل"
+  },
+  "topPick": {
+    "en": "A quiet holiday week with no new major guideline. Today's most useful read for practice: the ERJ Open Research letter showing that COPD patients are often relabelled as asthma–COPD overlap on bronchodilator reversibility alone — with more ICS and more pneumonia but no fewer exacerbations. Base an added asthma diagnosis on history and biomarkers, not on BDR.",
+    "ar": "أسبوع عطلات هادئ دون إرشادات رئيسية جديدة. أكثر ما يفيد الممارسة اليوم: رسالة ERJ Open Research التي تُظهر أن مرضى COPD يُعاد تشخيصهم كثيرًا على أنهم تداخل ربو–COPD استنادًا إلى الاستجابة للموسّع القصبي وحدها، مع زيادة ICS والالتهاب الرئوي دون انخفاض التفاقمات. ينبغي أن يُبنى تشخيص الربو المصاحب على السيرة المرضية والمؤشرات الحيوية لا على الاستجابة للموسّع."
+  },
+  "sections": [
+    {
+      "category": "guidelines",
+      "sourceId": "guidelines",
+      "source": "Guidelines & statements",
+      "items": [
+        {
+          "star": false,
+          "headline": {
+            "en": "No new major respiratory guideline in the last few days (GOLD, GINA, ERS, ATS, BTS, CHEST, NICE, WHO, AASM, Saudi Thoracic Society)",
+            "ar": "لا توجد إرشادات تنفسية رئيسية جديدة في الأيام الأخيرة (GOLD وGINA وERS وATS وBTS وCHEST وNICE وWHO وAASM والجمعية السعودية لأمراض الصدر)"
+          },
+          "summary": {
+            "en": "PubMed (guideline/consensus/statement, last 7 days) and web searches found no new or updated guideline from the major bodies over the holiday period.",
+            "ar": "لم يكشف البحث في PubMed (إرشادات/إجماع/بيانات خلال آخر 7 أيام) ولا البحث على الإنترنت عن أي إرشاد جديد أو محدّث من الهيئات الرئيسية خلال فترة العطلات."
+          },
+          "url": "https://pubmed.ncbi.nlm.nih.gov/?term=guideline%5Bti%5D+AND+respiratory"
+        },
+        {
+          "star": false,
+          "headline": {
+            "en": "Ghana: GRADE-ADOLOPMENT guideline on nurse-led self-management support for adults with TB–HIV co-infection",
+            "ar": "غانا: إرشاد مُكيَّف بمنهجية GRADE-ADOLOPMENT لدعم التدبير الذاتي بقيادة التمريض للبالغين المصابين بعدوى السل وHIV المشتركة"
+          },
+          "summary": {
+            "en": "National adaptation (Clin Public Health Guidel): one conditional recommendation that primary-care nurses offer self-management support (counselling and skills training) to adults with TB–HIV, with implementation and monitoring measures. Of limited direct relevance outside programme settings.",
+            "ar": "تكييف وطني (Clin Public Health Guidel): توصية مشروطة واحدة بأن يقدّم ممرضو الرعاية الأولية دعم التدبير الذاتي (الإرشاد والتدريب على المهارات) للبالغين المصابين بالسل وHIV، مع إجراءات للتنفيذ والمتابعة. أهميته المباشرة محدودة خارج إطار البرامج الوطنية."
+          },
+          "url": "https://doi.org/10.1002/gin2.70102"
+        }
+      ]
+    },
+    {
+      "category": "papers",
+      "sourceId": "pubmed",
+      "source": "PubMed",
+      "items": [
+        {
+          "star": false,
+          "headline": {
+            "en": "SPACE-BE (ERJ Open Res, n=200 hospitalised): bronchiectasis exacerbations fall into four symptom phenotypes that recur in the same patient",
+            "ar": "دراسة SPACE-BE (ERJ Open Res، ‏200 مريض في المستشفى): تفاقمات توسّع القصبات تنقسم إلى أربعة أنماط عرضية تتكرّر لدى المريض نفسه"
+          },
+          "summary": {
+            "en": "Prospective Hong Kong cohort (median age 77; 31% post-TB). Cluster analysis found haemoptysis-predominant (18%; 14% respiratory failure, no deaths), systemic-inflammatory (28%), dyspnoea-obstructive (31%; highest 1-year recurrence 58%) and dyspnoea-suppurative (24%; 69% respiratory failure, 15% in-hospital mortality) phenotypes. Core symptoms were reproducible at the next exacerbation (kappa 0.66–0.93). Single-centre research letter; hypothesis-generating, but a practical way to triage risk at admission. PMID 43225776.",
+            "ar": "دراسة أترابية مستقبلية من هونغ كونغ (وسيط العمر 77 عامًا؛ 31% تالية للسل). أظهر التحليل العنقودي أربعة أنماط: غلبة النفث الدموي (18%؛ فشل تنفسي 14% دون وفيات)، والالتهابي الجهازي (28%)، والزلّة الانسدادية (31%؛ أعلى معدل نكس خلال سنة 58%)، والزلّة القيحية (24%؛ فشل تنفسي 69% ووفيات داخل المستشفى 15%). وكانت الأعراض الأساسية متكررة في التفاقم التالي (kappa بين 0.66 و0.93). رسالة بحثية من مركز واحد تولّد فرضيات، لكنها توفر وسيلة عملية لتقدير الخطورة عند الدخول. PMID 43225776."
+          },
+          "url": "https://doi.org/10.1183/23120541.01042-2026"
+        },
+        {
+          "star": false,
+          "headline": {
+            "en": "ERJ Open Res (n=428 COPD patients): relabelling COPD as asthma–COPD overlap is driven mainly by bronchodilator reversibility, not clinical evidence of asthma",
+            "ar": "ERJ Open Res (‏428 مريض COPD): إعادة تشخيص COPD على أنه تداخل ربو–COPD تعتمد أساسًا على الاستجابة للموسّع القصبي لا على دلائل سريرية للربو"
+          },
+          "summary": {
+            "en": "Retrospective matched study from a tertiary PFT lab: 228 patients relabelled as ACO vs 200 who stayed COPD. Positive BDR was cited in >80% of relabelling letters and was far commoner in the relabelled group (64% vs 24%); odds rose with BDR size regardless of the clinical likelihood of asthma, while patients with real asthma 'red flags' but no BDR were rarely relabelled. After relabelling, ICS doses rose and pneumonia cases almost doubled (8→15) without fewer frequent exacerbators. A reminder that BDR alone should not make the diagnosis. PMID 43225723.",
+            "ar": "دراسة استعادية مطابَقة من مختبر وظائف رئة جامعي: 228 مريضًا أُعيد تشخيصهم ACO مقابل 200 بقوا على تشخيص COPD. ذُكرت الاستجابة الإيجابية للموسّع القصبي في أكثر من 80% من رسائل إعادة التشخيص، وكانت أكثر شيوعًا في المجموعة المعاد تشخيصها (64% مقابل 24%)، وزادت الأرجحية مع حجم الاستجابة بصرف النظر عن الاحتمال السريري للربو، بينما نادرًا ما أُعيد تشخيص من لديهم علامات ربو واضحة دون استجابة. وبعد إعادة التشخيص ارتفعت جرعات ICS وتضاعفت حالات الالتهاب الرئوي تقريبًا (من 8 إلى 15) دون انخفاض في التفاقمات المتكررة. تذكير بأن الاستجابة للموسّع وحدها لا تكفي للتشخيص. PMID 43225723."
+          },
+          "url": "https://doi.org/10.1183/23120541.00958-2026"
+        },
+        {
+          "star": false,
+          "headline": {
+            "en": "Systematic review (BMJ Glob Health, 23 studies, 15 countries): BPaL-based regimens for drug-resistant TB achieve 77–100% success and cut costs by 36–80%",
+            "ar": "مراجعة منهجية (BMJ Glob Health، ‏23 دراسة في 15 دولة): أنظمة BPaL للسل المقاوم للأدوية تحقق نجاحًا بين 77% و100% وتخفض التكاليف بنسبة 36–80%"
+          },
+          "summary": {
+            "en": "Bedaquiline–pretomanid–linezolid regimens showed treatment success of 77–100% vs 59–65% with older standard regimens; adverse events were common but dose-related and manageable, with no new safety signal. Direct and indirect costs fell by 36–80%, with projected national budget savings of 15–32%. Narrative synthesis (no pooled estimate), framed through a gender lens. Supports wider roll-out of short all-oral regimens. PMID 43240966.",
+            "ar": "أظهرت أنظمة bedaquiline–pretomanid–linezolid معدلات نجاح علاجي بين 77% و100% مقابل 59–65% للأنظمة القياسية الأقدم؛ وكانت الآثار الجانبية شائعة لكنها مرتبطة بالجرعة ويمكن التعامل معها، دون إشارة أمان جديدة. وانخفضت التكاليف المباشرة وغير المباشرة بنسبة 36–80%، مع وفورات متوقعة في الميزانيات الوطنية بين 15% و32%. تجميع سردي (دون تقدير مجمّع) من منظور النوع الاجتماعي. يدعم التوسع في الأنظمة الفموية القصيرة. PMID 43240966."
+          },
+          "url": "https://doi.org/10.1136/bmjgh-2025-023049"
+        },
+        {
+          "star": false,
+          "headline": {
+            "en": "Thorax (SPIROMICS, MESA Lung, COPDGene; >5,000 participants): plasma proteins such as SHBG and renin track CT airway remodelling in COPD",
+            "ar": "Thorax (‏SPIROMICS وMESA Lung وCOPDGene؛ أكثر من 5,000 مشارك): بروتينات بلازمية مثل SHBG وrenin ترتبط بإعادة تشكّل المسالك الهوائية على CT في COPD"
+          },
+          "summary": {
+            "en": "Harmonised CT airway measures were linked with SomaScan proteomics in 1,909 SPIROMICS participants, replicated in 2,360 MESA Lung and 1,015 COPDGene participants. Seventeen proteins replicated in MESA and 11 in COPDGene; lower SHBG was consistently linked to higher lobar wall-area %, and renin to segmental airway narrowing and wall thickening. Mechanistic, cross-sectional work — candidate biomarkers for airway-predominant COPD, not yet clinical tools. PMID 43228581.",
+            "ar": "رُبطت قياسات المسالك الهوائية الموحّدة على CT بتحليل البروتينات (SomaScan) لدى 1,909 مشاركين في SPIROMICS، مع تكرار النتائج لدى 2,360 في MESA Lung و1,015 في COPDGene. تكرّر 17 بروتينًا في MESA و11 في COPDGene؛ وارتبط انخفاض SHBG باستمرار بزيادة نسبة مساحة الجدار الفصّي، وrenin بتضيّق المسالك القطعية وزيادة سماكة جدرانها. عمل آلي مقطعي يقدّم مؤشرات حيوية مرشحة لنمط COPD الغالب على المسالك الهوائية، وليست أدوات سريرية بعد. PMID 43228581."
+          },
+          "url": "https://doi.org/10.1136/thorax-2026-225407"
+        }
+      ]
+    },
+    {
+      "category": "websites",
+      "sourceId": "ats",
+      "source": "ATS — American Thoracic Society",
+      "items": [
+        {
+          "star": false,
+          "headline": {
+            "en": "No new updates",
+            "ar": "لا توجد تحديثات جديدة"
+          },
+          "summary": {
+            "en": "The site was checked today; nothing new since the previous reports.",
+            "ar": "تم فحص الموقع اليوم، ولا جديد منذ التقارير السابقة."
+          },
+          "url": "https://site.thoracic.org/press-releases"
+        }
+      ]
+    },
+    {
+      "category": "websites",
+      "sourceId": "bts",
+      "source": "BTS — British Thoracic Society",
+      "items": [
+        {
+          "star": false,
+          "headline": {
+            "en": "No new updates",
+            "ar": "لا توجد تحديثات جديدة"
+          },
+          "summary": {
+            "en": "The site was checked today; nothing new since the previous reports.",
+            "ar": "تم فحص الموقع اليوم، ولا جديد منذ التقارير السابقة."
+          },
+          "url": "https://www.brit-thoracic.org.uk"
+        }
+      ]
+    },
+    {
+      "category": "websites",
+      "sourceId": "ers",
+      "source": "ERS — European Respiratory Society",
+      "items": [
+        {
+          "star": false,
+          "headline": {
+            "en": "No new updates",
+            "ar": "لا توجد تحديثات جديدة"
+          },
+          "summary": {
+            "en": "The site was checked today; nothing new since the previous reports.",
+            "ar": "تم فحص الموقع اليوم، ولا جديد منذ التقارير السابقة."
+          },
+          "url": "https://www.ersnet.org"
+        }
+      ]
+    },
+    {
+      "category": "websites",
+      "sourceId": "gina",
+      "source": "GINA — Global Initiative for Asthma",
+      "items": [
+        {
+          "star": false,
+          "headline": {
+            "en": "No new updates",
+            "ar": "لا توجد تحديثات جديدة"
+          },
+          "summary": {
+            "en": "The site was checked today; nothing new since the previous reports.",
+            "ar": "تم فحص الموقع اليوم، ولا جديد منذ التقارير السابقة."
+          },
+          "url": "https://ginasthma.org/category/news/"
+        }
+      ]
+    },
+    {
+      "category": "websites",
+      "sourceId": "gold",
+      "source": "GOLD — COPD",
+      "items": [
+        {
+          "star": false,
+          "headline": {
+            "en": "No new updates",
+            "ar": "لا توجد تحديثات جديدة"
+          },
+          "summary": {
+            "en": "The site was checked today; nothing new since the previous reports.",
+            "ar": "تم فحص الموقع اليوم، ولا جديد منذ التقارير السابقة."
+          },
+          "url": "https://goldcopd.org"
+        }
+      ]
+    }
+  ]
+}
