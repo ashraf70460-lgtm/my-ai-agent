@@ -1,6 +1,18 @@
 {
   "digests": [
     {
+      "id": "2026-12-28-daily-digest",
+      "date": "2026-12-28",
+      "taskId": "daily-digest",
+      "file": "2026-12-28-daily-digest.json",
+      "title": {
+        "en": "Quiet holiday week: no new major respiratory guideline; neighbourhood opportunity linked to fewer paediatric asthma ED visits and admissions",
+        "ar": "أسبوع عطلات هادئ: لا إرشادات تنفسية رئيسية جديدة؛ وارتباط الفرص الأفضل في الحي بانخفاض زيارات الطوارئ والتنويم بسبب الربو لدى الأطفال"
+      },
+      "starCount": 0,
+      "itemCount": 7
+    },
+    {
       "id": "2026-12-27-daily-digest",
       "date": "2026-12-27",
       "taskId": "daily-digest",

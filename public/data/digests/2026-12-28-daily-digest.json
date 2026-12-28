@@ -1,0 +1,74 @@
+{
+  "id": "2026-12-28-daily-digest",
+  "date": "2026-12-28",
+  "taskId": "daily-digest",
+  "generatedAt": "2026-12-28T03:50:00Z",
+  "title": {
+    "en": "Quiet holiday week: no new major respiratory guideline; neighbourhood opportunity linked to fewer paediatric asthma ED visits and admissions",
+    "ar": "أسبوع عطلات هادئ: لا إرشادات تنفسية رئيسية جديدة؛ وارتباط الفرص الأفضل في الحي بانخفاض زيارات الطوارئ والتنويم بسبب الربو لدى الأطفال"
+  },
+  "topPick": {
+    "en": "Very little new respiratory literature was indexed over the holiday period, and no major society issued a guideline. The one paper that meets the bar (Ann Am Thorac Soc, 57,100 children in New York State) shows that higher neighbourhood opportunity — especially healthy environment and housing — is associated with about 27 fewer asthma ED visits per 1,000 children. It is a reminder to ask about housing and exposures in children with frequent attacks.",
+    "ar": "فُهرِس القليل جدًا من الأبحاث التنفسية الجديدة خلال فترة العطلات، ولم تُصدر أي جمعية رئيسية إرشادات جديدة. والبحث الوحيد الذي يستوفي المعايير (Ann Am Thorac Soc، ‏57,100 طفل في ولاية نيويورك) يُظهر أن ارتفاع مستوى الفرص في الحي، ولا سيما البيئة الصحية والسكن، يرتبط بانخفاض نحو 27 زيارة طوارئ بسبب الربو لكل 1,000 طفل. وهو تذكير بضرورة السؤال عن السكن والتعرضات البيئية لدى الأطفال الذين تتكرر نوباتهم."
+  },
+  "sections": [
+    {
+      "category": "guidelines",
+      "sourceId": "guidelines-scan",
+      "source": "Guidelines scan (PubMed + web)",
+      "items": [
+        {
+          "star": false,
+          "headline": {
+            "en": "No new major respiratory guideline this week (GOLD, GINA, ERS, ATS, BTS, CHEST, NICE, WHO, AASM, Saudi Thoracic Society)",
+            "ar": "لا إرشادات تنفسية رئيسية جديدة هذا الأسبوع (GOLD وGINA وERS وATS وBTS وCHEST وNICE وWHO وAASM والجمعية السعودية لطب وجراحة الصدر)"
+          },
+          "summary": {
+            "en": "PubMed (guideline/consensus/statement, entries 21–28 Dec) and web searches found only items already covered in earlier reports (Ghana TB–HIV self-management adaptation, PAH selexipag-transition consensus, Canadian post-COVID-19 guideline) and non-respiratory statements. The BTS/BIA/NICE joint TB guideline remains in development.",
+            "ar": "لم يُظهر البحث في PubMed (إرشادات/إجماع/بيانات، المُدخلة بين 21 و28 ديسمبر) والبحث على الويب سوى مواد سبق تناولها في تقارير سابقة (تكييف إرشادات الإدارة الذاتية للسل المصاحب لـHIV في غانا، وإجماع الانتقال إلى selexipag في PAH، والإرشادات الكندية لحالة ما بعد COVID-19)، إضافة إلى بيانات غير تنفسية. ولا تزال الإرشادات المشتركة للسل من BTS وBIA وNICE قيد الإعداد."
+          },
+          "url": "https://pubmed.ncbi.nlm.nih.gov/?term=guideline%5Bti%5D+AND+respiratory"
+        }
+      ]
+    },
+    {
+      "category": "papers",
+      "sourceId": "pubmed",
+      "source": "PubMed",
+      "items": [
+        {
+          "star": false,
+          "headline": {
+            "en": "Ann Am Thorac Soc (New York State, n=57,100 children): higher neighbourhood opportunity linked to fewer asthma ED visits and admissions",
+            "ar": "Ann Am Thorac Soc (ولاية نيويورك، 57,100 طفل): ارتفاع مستوى الفرص في الحي يرتبط بانخفاض زيارات الطوارئ والتنويم بسبب الربو"
+          },
+          "summary": {
+            "en": "Retrospective statewide cohort of children aged 2–17 with asthma (2023), using causal-forest analysis of the Child Opportunity Index; 59% lived in low-opportunity areas. High opportunity was associated with 27 fewer ED visits (95% CI 15–39) and 6.5 fewer hospitalisations (95% CI 0.5–12.5) per 1,000 children, with the largest effects for healthy environment, housing, education and wealth, and in Black and Hispanic children and urban counties. Observational, but it points to where housing and environmental interventions may cut paediatric asthma morbidity. PMID 43242746.",
+            "ar": "دراسة أترابية استعادية على مستوى الولاية للأطفال المصابين بالربو بعمر 2–17 عامًا (2023)، باستخدام تحليل causal forest لمؤشر فرص الطفل (Child Opportunity Index)؛ وكان 59% منهم يعيشون في مناطق منخفضة الفرص. ارتبط ارتفاع الفرص بانخفاض 27 زيارة طوارئ (95% CI ‏15–39) و6.5 حالات تنويم (95% CI ‏0.5–12.5) لكل 1,000 طفل، وكان الأثر الأكبر في مجالات البيئة الصحية والسكن والتعليم والثروة، ولدى الأطفال السود واللاتينيين وفي المقاطعات الحضرية. دراسة رصدية، لكنها تحدد أين قد تخفّض تدخلات السكن والبيئة عبء الربو لدى الأطفال. PMID 43242746."
+          },
+          "url": "https://doi.org/10.1093/annalsats/aaoag393"
+        }
+      ]
+    },
+    {
+      "category": "websites", "sourceId": "ats", "source": "ATS — American Thoracic Society",
+      "items": [{ "star": false, "headline": {"en": "No new updates", "ar": "لا توجد تحديثات جديدة"}, "summary": {"en": "Press-release page read directly; all listed items were covered in earlier reports.", "ar": "قُرئت صفحة البيانات الصحفية مباشرة؛ وجميع المواد المدرجة سبق تناولها في تقارير سابقة."}, "url": "https://site.thoracic.org/press-releases" }]
+    },
+    {
+      "category": "websites", "sourceId": "bts", "source": "BTS — British Thoracic Society",
+      "items": [{ "star": false, "headline": {"en": "No new updates", "ar": "لا توجد تحديثات جديدة"}, "summary": {"en": "Site checked; no new items in the last 3 days.", "ar": "تم فحص الموقع؛ لا مواد جديدة خلال الأيام الثلاثة الماضية."}, "url": "https://www.brit-thoracic.org.uk" }]
+    },
+    {
+      "category": "websites", "sourceId": "ers", "source": "ERS — European Respiratory Society",
+      "items": [{ "star": false, "headline": {"en": "No new updates", "ar": "لا توجد تحديثات جديدة"}, "summary": {"en": "News feed checked; no new items in the last 3 days.", "ar": "تم فحص موجز الأخبار؛ لا مواد جديدة خلال الأيام الثلاثة الماضية."}, "url": "https://www.ersnet.org" }]
+    },
+    {
+      "category": "websites", "sourceId": "gina", "source": "GINA — Global Initiative for Asthma",
+      "items": [{ "star": false, "headline": {"en": "No new updates", "ar": "لا توجد تحديثات جديدة"}, "summary": {"en": "News feed checked; no new items in the last 3 days.", "ar": "تم فحص موجز الأخبار؛ لا مواد جديدة خلال الأيام الثلاثة الماضية."}, "url": "https://ginasthma.org/category/news/" }]
+    },
+    {
+      "category": "websites", "sourceId": "gold", "source": "GOLD — COPD",
+      "items": [{ "star": false, "headline": {"en": "No new updates", "ar": "لا توجد تحديثات جديدة"}, "summary": {"en": "News feed checked; no new items in the last 3 days.", "ar": "تم فحص موجز الأخبار؛ لا مواد جديدة خلال الأيام الثلاثة الماضية."}, "url": "https://goldcopd.org" }]
+    }
+  ]
+}
