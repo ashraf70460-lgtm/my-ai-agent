@@ -1,0 +1,221 @@
+{
+  "id": "2026-12-29-daily-digest",
+  "date": "2026-12-29",
+  "taskId": "daily-digest",
+  "generatedAt": "2026-12-29T03:50:00Z",
+  "title": {
+    "en": "New ESCMID/ESOT vaccination guideline for transplant recipients; ICS in COPD–bronchiectasis overlap (TEMPESTAS); COMISA emerges as a distinct sleep phenotype",
+    "ar": "إرشادات ESCMID/ESOT جديدة لتطعيم متلقّي زراعة الأعضاء؛ ICS في تداخل COPD مع توسّع القصبات (TEMPESTAS)؛ وCOMISA نمط نوم مستقل"
+  },
+  "topPick": {
+    "en": "ESCMID/ESOT guideline on vaccinating adult solid organ transplant recipients: favour adjuvanted influenza, hepatitis B and RSV vaccines, repeat doses, and vaccinate after the first 6–12 months — directly relevant to lung transplant follow-up.",
+    "ar": "إرشادات ESCMID/ESOT لتطعيم البالغين من متلقّي زراعة الأعضاء الصلبة: تفضيل لقاحات الإنفلونزا والتهاب الكبد B وRSV المعزَّزة بمساعد، وتكرار الجرعات، والتطعيم بعد أول 6–12 شهرًا — ذات صلة مباشرة بمتابعة زراعة الرئة."
+  },
+  "sections": [
+    {
+      "category": "guidelines",
+      "sourceId": "guidelines",
+      "source": "Guidelines & statements",
+      "items": [
+        {
+          "star": true,
+          "headline": {
+            "en": "ESCMID/ESOT guideline: vaccination of adult solid organ transplant recipients (Transpl Int) — 43 recommendations on 24 vaccines",
+            "ar": "إرشادات ESCMID/ESOT: تطعيم البالغين من متلقّي زراعة الأعضاء الصلبة (Transpl Int) — 43 توصية تشمل 24 لقاحًا"
+          },
+          "summary": {
+            "en": "GRADE-based guideline: immune responses are reduced but often protective; immunogenicity improves with repeat doses (COVID-19, hepatitis B), adjuvanted vaccines (hepatitis B, influenza, RSV) and vaccinating after the first 6–12 months post-transplant. Live vaccines generally contraindicated. Relevant to lung transplant candidates and recipients. PMID 43249628.",
+            "ar": "إرشادات مبنية على منهجية GRADE: الاستجابة المناعية أضعف لكنها كثيرًا ما تحقق الحماية؛ وتتحسن مع تكرار الجرعات (COVID-19 والتهاب الكبد B) واستخدام اللقاحات المعزَّزة بمساعد (التهاب الكبد B والإنفلونزا وRSV) والتطعيم بعد مرور 6–12 شهرًا على الزراعة. اللقاحات الحية ممنوعة عمومًا. مهمة لمرشحي زراعة الرئة ومتلقّيها. PMID 43249628."
+          },
+          "url": "https://doi.org/10.3389/ti.2026.17959"
+        },
+        {
+          "star": false,
+          "headline": {
+            "en": "EPPVDN 2026 consensus statement: left atrial hypertension and post-capillary PH in infants, children and young adults (J Heart Lung Transplant)",
+            "ar": "بيان إجماع EPPVDN لعام 2026: ارتفاع ضغط الأذين الأيسر وارتفاع ضغط الشريان الرئوي ما بعد الشعيري لدى الرضّع والأطفال والشباب (J Heart Lung Transplant)"
+          },
+          "summary": {
+            "en": "Endorsed by AEPC, EACTS, ISHLT and others; consolidates diagnosis and management of post-capillary PH from congenital/acquired left heart disease and stresses under-recognised diastolic LV dysfunction. Mainly paediatric, useful for transition clinics. PMID 43245103.",
+            "ar": "معتمد من AEPC وEACTS وISHLT وغيرها؛ يجمع أسس تشخيص وعلاج PH ما بعد الشعيري الناتج عن أمراض القلب الأيسر الخَلقية أو المكتسبة، ويؤكد على اختلال الوظيفة الانبساطية للبطين الأيسر الذي كثيرًا ما يُغفل. موجّه أساسًا لطب الأطفال ومفيد لعيادات الانتقال. PMID 43245103."
+          },
+          "url": "https://doi.org/10.1016/j.healun.2026.01.014"
+        },
+        {
+          "star": false,
+          "headline": {
+            "en": "No other new major respiratory guideline this week (GOLD, GINA, ERS, ATS, BTS, CHEST, NICE, WHO, AASM, Saudi Thoracic Society)",
+            "ar": "لا توجد إرشادات تنفسية رئيسية أخرى جديدة هذا الأسبوع (GOLD وGINA وERS وATS وBTS وCHEST وNICE وWHO وAASM والجمعية السعودية لطب الصدر)"
+          },
+          "summary": {
+            "en": "PubMed (guideline/consensus filters, last 7 days) and a web scan found nothing new beyond items already reported.",
+            "ar": "لم يُظهر بحث PubMed (مرشحات الإرشادات والإجماع خلال 7 أيام) ومسح الويب أي جديد سوى ما سبق نشره."
+          },
+          "url": "https://pubmed.ncbi.nlm.nih.gov/?term=guideline%5Bti%5D+AND+respiratory"
+        }
+      ]
+    },
+    {
+      "category": "papers",
+      "sourceId": "pubmed",
+      "source": "PubMed",
+      "items": [
+        {
+          "star": false,
+          "headline": {
+            "en": "TEMPESTAS pilot RCT (ERJ Open Res): ICS-containing triple vs dual bronchodilator therapy in COPD with bronchiectasis — no change in sputum bacterial load",
+            "ar": "تجربة TEMPESTAS التجريبية المعشّاة (ERJ Open Res): العلاج الثلاثي المحتوي على ICS مقابل موسّعَي القصبات في COPD المصاحب لتوسّع القصبات — لا تغيّر في الحمل البكتيري للبلغم"
+          },
+          "summary": {
+            "en": "Open-label, multicentre; only 23 of 80 planned enrolled (16 evaluable). At 1 year, no difference in sputum CFU (−0.32 log; p=0.42); SGRQ activity improved with triple therapy; two pneumonia admissions, both on triple therapy with high baseline Streptococcus/Rothia. Underpowered and hypothesis-generating, but a reminder to weigh microbiology before ICS in overlap. PMID 43249943.",
+            "ar": "دراسة مفتوحة متعددة المراكز؛ سُجّل 23 مريضًا فقط من 80 مخططًا (16 قابلون للتقييم). بعد سنة لم يختلف عدد المستعمرات في البلغم (−0.32 لوغاريتم؛ p=0.42)؛ وتحسّن مجال النشاط في SGRQ مع العلاج الثلاثي؛ وحدثت حالتا تنويم بسبب ذات الرئة في مجموعة العلاج الثلاثي لدى مريضين لديهما وفرة عالية من Streptococcus وRothia. الدراسة ضعيفة القوة الإحصائية ومولِّدة للفرضيات، لكنها تذكّر بمراعاة الميكروبيولوجيا قبل إعطاء ICS في حالات التداخل. PMID 43249943."
+          },
+          "url": "https://doi.org/10.1183/23120541.01039-2026"
+        },
+        {
+          "star": false,
+          "headline": {
+            "en": "TOP-ILD 52-week results (ERJ Open Res, n=34): upfront nintedanib + tacrolimus + prednisolone in treatment-naive progressive pulmonary fibrosis",
+            "ar": "نتائج TOP-ILD بعد 52 أسبوعًا (ERJ Open Res، n=34): العلاج الثلاثي المبكر بـ nintedanib وtacrolimus وprednisolone في التليّف الرئوي المترقّي غير المعالج سابقًا"
+          },
+          "summary": {
+            "en": "Single-arm phase 2: 85% stayed on triple therapy; FVC change +1.8%/year; survival 93.9%; acute exacerbation 3%. Treatment failure 53.7%, mostly from DLCO decline; higher mMRC, lower SpO2 and BAL eosinophilia predicted failure. Encouraging but uncontrolled — needs an RCT. PMID 43249978.",
+            "ar": "دراسة مرحلة ثانية أحادية الذراع: استمر 85% على العلاج الثلاثي؛ تغيّر FVC +1.8% سنويًا؛ البقاء 93.9%؛ التفاقم الحاد 3%. بلغ فشل العلاج 53.7%، معظمه بسبب انخفاض DLCO؛ وتنبّأ بالفشل ارتفاعُ mMRC وانخفاض SpO2 وفرط الحمضات في غسيل القصبات. نتائج مشجعة لكنها غير مضبوطة وتحتاج إلى تجربة معشّاة. PMID 43249978."
+          },
+          "url": "https://doi.org/10.1183/23120541.01088-2026"
+        },
+        {
+          "star": false,
+          "headline": {
+            "en": "COMISA is more than the sum of its parts (Ann Am Thorac Soc, 152,487 patients, 240 US sleep centres)",
+            "ar": "اجتماع الأرق وانقطاع النفس الانسدادي (COMISA) أكثر من مجرد مجموع الاضطرابين (Ann Am Thorac Soc، 152,487 مريضًا من 240 مركز نوم أمريكي)"
+          },
+          "summary": {
+            "en": "Insomnia symptoms and OSA (AHI >15) showed true statistical interactions for depression, headache, chronic pain, daytime sleepiness and arousal indices, and lower minimum SpO2 — supporting COMISA as a distinct phenotype that warrants combined CBT-I and OSA treatment pathways. PMID 43245066.",
+            "ar": "أظهرت أعراض الأرق وOSA (AHI أكبر من 15) تفاعلات إحصائية حقيقية فيما يخص الاكتئاب والصداع والألم المزمن والنعاس النهاري ومؤشرات الاستثارة، وانخفاض أدنى SpO2 — مما يدعم اعتبار COMISA نمطًا سريريًا مستقلًا يستدعي مسارات علاج مشتركة تجمع CBT-I وعلاج OSA. PMID 43245066."
+          },
+          "url": "https://doi.org/10.1093/annalsats/aaoag392"
+        },
+        {
+          "star": false,
+          "headline": {
+            "en": "Korea IPF Cohort (Respirology, n=1,830): smoking history linked to more acute exacerbations of IPF, but not faster FVC decline",
+            "ar": "سجل التليّف الرئوي مجهول السبب الكوري (Respirology، n=1,830): ارتباط التدخين السابق بزيادة التفاقمات الحادة في IPF دون تسارع انخفاض FVC"
+          },
+          "summary": {
+            "en": "Never smokers (28%) had a lower risk of acute exacerbation than ever smokers (sex-adjusted aHR 0.69); the mortality association lost significance after sex adjustment; FVC decline did not differ. Smoking history adds prognostic information beyond FVC. PMID 43243782.",
+            "ar": "كان لدى غير المدخنين (28%) خطر أقل للتفاقم الحاد مقارنة بمن سبق لهم التدخين (aHR بعد التعديل حسب الجنس 0.69)؛ وفقد الارتباط بالوفيات دلالته بعد التعديل حسب الجنس؛ ولم يختلف معدل انخفاض FVC. يضيف تاريخ التدخين معلومات إنذارية تتجاوز FVC. PMID 43243782."
+          },
+          "url": "https://doi.org/10.1002/resp.70360"
+        },
+        {
+          "star": false,
+          "headline": {
+            "en": "New Zealand national cohort (ERJ Open Res, 625,450 people with asthma): high oral steroid burden but only 1% biologic use in difficult-to-treat asthma",
+            "ar": "دراسة أترابية وطنية في نيوزيلندا (ERJ Open Res، 625,450 مريض ربو): عبء مرتفع من الكورتيكوستيرويدات الفموية مقابل استخدام البيولوجيات لدى 1% فقط في الربو صعب العلاج"
+          },
+          "summary": {
+            "en": "16% had difficult-to-treat asthma; 4.7% received ≥500 mg and 1.8% ≥1 g cumulative OCS in 12 months, yet biologic use was ~1%, with socioeconomic and ethnic disparities persisting after severity adjustment. A prompt to audit cumulative OCS and refer for biologics. PMID 43249975.",
+            "ar": "كان 16% مصابين بربو صعب العلاج؛ وتلقّى 4.7% جرعة تراكمية من OCS لا تقل عن 500 ملغ و1.8% لا تقل عن 1 غ خلال 12 شهرًا، بينما بلغ استخدام البيولوجيات نحو 1%، مع استمرار فروق اجتماعية واقتصادية وعرقية بعد التعديل حسب الشدة. دعوة لمراجعة الجرعات التراكمية من OCS والإحالة للعلاج البيولوجي. PMID 43249975."
+          },
+          "url": "https://doi.org/10.1183/23120541.00830-2026"
+        }
+      ]
+    },
+    {
+      "category": "websites",
+      "sourceId": "ats",
+      "source": "ATS — American Thoracic Society",
+      "items": [
+        {
+          "star": false,
+          "headline": {
+            "en": "No new updates",
+            "ar": "لا توجد تحديثات جديدة"
+          },
+          "summary": {
+            "en": "The site was checked today; no new items in the last 3 days.",
+            "ar": "تم فحص الموقع اليوم؛ لا توجد عناصر جديدة خلال الأيام الثلاثة الماضية."
+          },
+          "url": "https://site.thoracic.org/press-releases"
+        }
+      ]
+    },
+    {
+      "category": "websites",
+      "sourceId": "bts",
+      "source": "BTS — British Thoracic Society",
+      "items": [
+        {
+          "star": false,
+          "headline": {
+            "en": "No new updates",
+            "ar": "لا توجد تحديثات جديدة"
+          },
+          "summary": {
+            "en": "The site was checked today; no new items in the last 3 days.",
+            "ar": "تم فحص الموقع اليوم؛ لا توجد عناصر جديدة خلال الأيام الثلاثة الماضية."
+          },
+          "url": "https://www.brit-thoracic.org.uk"
+        }
+      ]
+    },
+    {
+      "category": "websites",
+      "sourceId": "ers",
+      "source": "ERS — European Respiratory Society",
+      "items": [
+        {
+          "star": false,
+          "headline": {
+            "en": "No new updates",
+            "ar": "لا توجد تحديثات جديدة"
+          },
+          "summary": {
+            "en": "The site was checked today; no new items in the last 3 days.",
+            "ar": "تم فحص الموقع اليوم؛ لا توجد عناصر جديدة خلال الأيام الثلاثة الماضية."
+          },
+          "url": "https://www.ersnet.org"
+        }
+      ]
+    },
+    {
+      "category": "websites",
+      "sourceId": "gina",
+      "source": "GINA — Global Initiative for Asthma",
+      "items": [
+        {
+          "star": false,
+          "headline": {
+            "en": "No new updates",
+            "ar": "لا توجد تحديثات جديدة"
+          },
+          "summary": {
+            "en": "The site was checked today; no new items in the last 3 days.",
+            "ar": "تم فحص الموقع اليوم؛ لا توجد عناصر جديدة خلال الأيام الثلاثة الماضية."
+          },
+          "url": "https://ginasthma.org/category/news/"
+        }
+      ]
+    },
+    {
+      "category": "websites",
+      "sourceId": "gold",
+      "source": "GOLD — COPD",
+      "items": [
+        {
+          "star": false,
+          "headline": {
+            "en": "No new updates",
+            "ar": "لا توجد تحديثات جديدة"
+          },
+          "summary": {
+            "en": "The site was checked today; no new items in the last 3 days.",
+            "ar": "تم فحص الموقع اليوم؛ لا توجد عناصر جديدة خلال الأيام الثلاثة الماضية."
+          },
+          "url": "https://goldcopd.org"
+        }
+      ]
+    }
+  ]
+}

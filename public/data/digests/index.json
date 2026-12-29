@@ -1,6 +1,18 @@
 {
   "digests": [
     {
+      "id": "2026-12-29-daily-digest",
+      "date": "2026-12-29",
+      "taskId": "daily-digest",
+      "file": "2026-12-29-daily-digest.json",
+      "title": {
+        "en": "New ESCMID/ESOT vaccination guideline for transplant recipients; ICS in COPD–bronchiectasis overlap (TEMPESTAS); COMISA emerges as a distinct sleep phenotype",
+        "ar": "إرشادات ESCMID/ESOT جديدة لتطعيم متلقّي زراعة الأعضاء؛ ICS في تداخل COPD مع توسّع القصبات (TEMPESTAS)؛ وCOMISA نمط نوم مستقل"
+      },
+      "starCount": 1,
+      "itemCount": 13
+    },
+    {
       "id": "2026-12-28-daily-digest",
       "date": "2026-12-28",
       "taskId": "daily-digest",
