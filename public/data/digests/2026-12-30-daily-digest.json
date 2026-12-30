@@ -1,0 +1,197 @@
+{
+  "id": "2026-12-30-daily-digest",
+  "date": "2026-12-30",
+  "taskId": "daily-digest",
+  "generatedAt": "2026-12-30T03:50:00Z",
+  "title": {
+    "en": "Sivelestat RCT in pulmonary ARDS: better oxygenation and fewer intubations; sex differences in COPD–OSA overlap; 129Xe MRI normal values",
+    "ar": "تجربة عشوائية لـ sivelestat في ARDS الرئوي المنشأ: أكسجة أفضل وحالات تنبيب أقل؛ فروق بين الجنسين في تداخل COPD وOSA؛ وقيم مرجعية طبيعية لتصوير 129Xe MRI"
+  },
+  "topPick": {
+    "en": "Double-blind multicentre RCT (n=146, 19 Chinese centres): sivelestat in mild-to-moderate pulmonary ARDS improved PaO2/FiO2 at day 8 (+53% vs +30%) and cut new invasive ventilation (10.0% vs 25.4%) — but the trial stopped early on a surrogate endpoint, so mortality benefit remains unproven.",
+    "ar": "تجربة عشوائية مزدوجة التعمية متعددة المراكز (146 مريضًا، 19 مركزًا في الصين): حسّن sivelestat نسبة PaO2/FiO2 في اليوم الثامن (+53% مقابل +30%) لدى مرضى ARDS الخفيف إلى المتوسط ذي المنشأ الرئوي، وقلّل الحاجة إلى تهوية آلية غازية جديدة (10.0% مقابل 25.4%) — غير أن التجربة أُوقفت مبكرًا اعتمادًا على نقطة نهاية بديلة، فلم تثبت فائدة على الوفيات بعد."
+  },
+  "sections": [
+    {
+      "category": "guidelines",
+      "sourceId": "guidelines",
+      "source": "Guidelines & statements",
+      "items": [
+        {
+          "star": false,
+          "headline": {
+            "en": "No new major respiratory guideline in the last few days (GOLD, GINA, ERS, ATS, BTS, CHEST, NICE, WHO, AASM, Saudi Thoracic Society)",
+            "ar": "لا إرشادات تنفسية رئيسية جديدة في الأيام الأخيرة (GOLD وGINA وERS وATS وBTS وCHEST وNICE وWHO وAASM والجمعية السعودية لأمراض الصدر)"
+          },
+          "summary": {
+            "en": "PubMed (guideline/consensus/statement titles, entries 23–30 Dec) and web searches found no new or updated guideline from the major respiratory bodies; items already covered this week are not repeated.",
+            "ar": "لم يُظهر البحث في PubMed (عناوين الإرشادات والإجماع والبيانات المُدخلة بين 23 و30 ديسمبر) ولا البحث على الويب أي إرشادات جديدة أو محدّثة من الهيئات التنفسية الكبرى؛ ولم تُكرَّر البنود التي غُطّيت هذا الأسبوع."
+          },
+          "url": "https://pubmed.ncbi.nlm.nih.gov/?term=guideline%5Bti%5D+AND+respiratory"
+        },
+        {
+          "star": false,
+          "headline": {
+            "en": "SCAI SHOCK classification 2026 expert consensus update (J Soc Cardiovasc Angiogr Interv) — includes right ventricular-predominant and mixed shock",
+            "ar": "تحديث إجماع الخبراء لعام 2026 لتصنيف SCAI SHOCK (J Soc Cardiovasc Angiogr Interv) — يشمل الصدمة ذات الغلبة البطينية اليمنى والصدمة المختلطة"
+          },
+          "summary": {
+            "en": "Refines stages A–E: hypoperfusion rather than hypotension separates B from C; stage D = failure of initial support; device use alone should not define the stage; stresses serial reassessment. Of ICU relevance for RV-predominant shock such as high-risk PE. PMID 43245992.",
+            "ar": "يُنقّح المراحل A–E: نقص التروية لا انخفاض الضغط هو ما يميّز المرحلة B عن C؛ والمرحلة D تعني فشل الدعم الأولي؛ ولا يُحدَّد الطور باستخدام الأجهزة وحده؛ ويؤكد إعادة التقييم المتكررة. مهم في العناية المركزة للصدمة ذات الغلبة البطينية اليمنى مثل PE عالي الخطورة. PMID 43245992."
+          },
+          "url": "https://doi.org/10.1016/j.jscai.2026.105736"
+        }
+      ]
+    },
+    {
+      "category": "papers",
+      "sourceId": "pubmed",
+      "source": "PubMed",
+      "items": [
+        {
+          "star": false,
+          "headline": {
+            "en": "Sivelestat RCT (Clin Exp Pharmacol Physiol, n=146): neutrophil elastase inhibition improves oxygenation and reduces intubation in mild-to-moderate pulmonary ARDS",
+            "ar": "تجربة sivelestat العشوائية (Clin Exp Pharmacol Physiol، 146 مريضًا): تثبيط إيلاستاز العدلات يحسّن الأكسجة ويقلل التنبيب في ARDS الرئوي الخفيف إلى المتوسط"
+          },
+          "summary": {
+            "en": "Double-blind, placebo-controlled, 19 centres in China; 0.2 mg/kg/h IV for up to 7 days within 72 h of onset. Relative PaO2/FiO2 gain at day 8: 53% vs 30% (adjusted difference 0.24, p=0.019); new invasive ventilation 10.0% vs 25.4%. Stopped early for efficacy; surrogate primary endpoint, no mortality signal reported — hypothesis-strengthening, not yet practice-changing. PMID 43251762.",
+            "ar": "تجربة مزدوجة التعمية مقابل الدواء الوهمي في 19 مركزًا صينيًا؛ تسريب وريدي 0.2 ملغ/كغ/ساعة حتى 7 أيام خلال 72 ساعة من البدء. التحسن النسبي في PaO2/FiO2 في اليوم الثامن: 53% مقابل 30% (الفرق المعدّل 0.24، p=0.019)؛ والتهوية الغازية الجديدة 10.0% مقابل 25.4%. أُوقفت مبكرًا للفعالية؛ ونقطة النهاية الأولية بديلة ولم يُذكر أثر على الوفيات — تدعم الفرضية لكنها لا تغيّر الممارسة بعد. PMID 43251762."
+          },
+          "url": "https://doi.org/10.1111/1440-1681.70179"
+        },
+        {
+          "star": false,
+          "headline": {
+            "en": "COPD–OSA overlap syndrome (Ann Am Thorac Soc, n=869): men have worse AHI, more hyperinflation and cardiovascular disease; women more asthma, anxiety and depression",
+            "ar": "متلازمة تداخل COPD وOSA (Ann Am Thorac Soc، 869 مريضًا): لدى الرجال AHI أسوأ وفرط انتفاخ أكبر وأمراض قلبية وعائية أكثر؛ ولدى النساء ربو وقلق واكتئاب أكثر"
+          },
+          "summary": {
+            "en": "Spirometry-confirmed COPD plus PSG-confirmed OSA. Despite lower BMI, men had median AHI 10 events/h higher, more N1 and less N3 sleep, and RV/TLC 18 points higher; no sex difference in hypoxaemia, sleepiness or FEV1. Supports sex-aware phenotyping and screening in overlap patients. PMID 43253238.",
+            "ar": "مرضى COPD مؤكد بقياس التنفس مع OSA مؤكد بتخطيط النوم. رغم انخفاض BMI، كان لدى الرجال AHI أعلى بمقدار 10 أحداث/ساعة، ونوم N1 أكثر وN3 أقل، وRV/TLC أعلى بـ 18 نقطة؛ دون فرق بين الجنسين في نقص الأكسجة أو النعاس أو FEV1. يدعم تحديد النمط الظاهري مع مراعاة الجنس عند مرضى التداخل. PMID 43253238."
+          },
+          "url": "https://doi.org/10.1093/annalsats/aaoag378"
+        },
+        {
+          "star": false,
+          "headline": {
+            "en": "Hyperpolarised 129Xe MRI (Ann Am Thorac Soc, 327 healthy people aged 5–81, 11 sites): first multicentre upper limits of normal for ventilation defect percent",
+            "ar": "تصوير 129Xe MRI المستقطب (Ann Am Thorac Soc، 327 شخصًا سليمًا بأعمار 5–81 سنة، 11 مركزًا): أول حدود عليا طبيعية متعددة المراكز لنسبة عيوب التهوية"
+          },
+          "summary": {
+            "en": "Ventilation defect percent rises with age and is higher in men; values differ by quantification method, so method-specific reference equations were derived. A prerequisite for using 129Xe MRI in clinical trials and routine airway-disease assessment. PMID 43245076.",
+            "ar": "تزداد نسبة عيوب التهوية مع العمر وتكون أعلى لدى الرجال؛ وتختلف القيم باختلاف طريقة القياس، لذا اشتُقّت معادلات مرجعية خاصة بكل طريقة. شرط أساسي لاستخدام 129Xe MRI في التجارب السريرية والتقييم الروتيني لأمراض المسالك الهوائية. PMID 43245076."
+          },
+          "url": "https://doi.org/10.1093/annalsats/aaoag394"
+        },
+        {
+          "star": false,
+          "headline": {
+            "en": "LEAD cohort (Respirology, Austria, n=2,814 aged 6–30): lung-function growth failure and catch-up are both common — and partly modifiable",
+            "ar": "دراسة LEAD (Respirology، النمسا، 2,814 مشاركًا بأعمار 6–30 سنة): فشل نمو وظائف الرئة واللحاق بالركب كلاهما شائع — وقابل للتعديل جزئيًا"
+          },
+          "summary": {
+            "en": "Over 4.4 years, 4.4% of children fell below the FEV1 LLN and 2.6% caught up; in adolescents/young adults 1.7% declined and 3.4% caught up. Growth failure linked to low lean mass, smoking initiation and prior pneumonia; catch-up linked to higher and rising TLC. Supports early-life prevention of low lung-function trajectories toward COPD. PMID 43252854.",
+            "ar": "خلال 4.4 سنوات، انخفض FEV1 لدى 4.4% من الأطفال إلى ما دون LLN بينما لحق 2.6% بالمعدل الطبيعي؛ ولدى المراهقين والشباب تراجع 1.7% ولحق 3.4%. ارتبط فشل النمو بانخفاض الكتلة العضلية وبدء التدخين والالتهاب الرئوي السابق؛ وارتبط اللحاق بارتفاع TLC وزيادتها. يدعم الوقاية المبكرة من مسارات وظائف الرئة المنخفضة المؤدية إلى COPD. PMID 43252854."
+          },
+          "url": "https://doi.org/10.1002/resp.70359"
+        }
+      ]
+    },
+    {
+      "category": "websites",
+      "sourceId": "ats",
+      "source": "ATS — American Thoracic Society",
+      "items": [
+        {
+          "star": false,
+          "headline": {
+            "en": "No new updates",
+            "ar": "لا توجد تحديثات جديدة"
+          },
+          "summary": {
+            "en": "Site checked today; no new items in the last 3 days beyond those already reported.",
+            "ar": "تم فحص الموقع اليوم؛ لا توجد بنود جديدة خلال الأيام الثلاثة الأخيرة غير ما سبق نشره."
+          },
+          "url": "https://site.thoracic.org/press-releases"
+        }
+      ]
+    },
+    {
+      "category": "websites",
+      "sourceId": "bts",
+      "source": "BTS — British Thoracic Society",
+      "items": [
+        {
+          "star": false,
+          "headline": {
+            "en": "No new updates",
+            "ar": "لا توجد تحديثات جديدة"
+          },
+          "summary": {
+            "en": "Site checked today; no new items in the last 3 days beyond those already reported.",
+            "ar": "تم فحص الموقع اليوم؛ لا توجد بنود جديدة خلال الأيام الثلاثة الأخيرة غير ما سبق نشره."
+          },
+          "url": "https://www.brit-thoracic.org.uk"
+        }
+      ]
+    },
+    {
+      "category": "websites",
+      "sourceId": "ers",
+      "source": "ERS — European Respiratory Society",
+      "items": [
+        {
+          "star": false,
+          "headline": {
+            "en": "No new updates",
+            "ar": "لا توجد تحديثات جديدة"
+          },
+          "summary": {
+            "en": "Site checked today; no new items in the last 3 days beyond those already reported.",
+            "ar": "تم فحص الموقع اليوم؛ لا توجد بنود جديدة خلال الأيام الثلاثة الأخيرة غير ما سبق نشره."
+          },
+          "url": "https://www.ersnet.org"
+        }
+      ]
+    },
+    {
+      "category": "websites",
+      "sourceId": "gina",
+      "source": "GINA — Global Initiative for Asthma",
+      "items": [
+        {
+          "star": false,
+          "headline": {
+            "en": "No new updates",
+            "ar": "لا توجد تحديثات جديدة"
+          },
+          "summary": {
+            "en": "Site checked today; no new items in the last 3 days beyond those already reported.",
+            "ar": "تم فحص الموقع اليوم؛ لا توجد بنود جديدة خلال الأيام الثلاثة الأخيرة غير ما سبق نشره."
+          },
+          "url": "https://ginasthma.org/category/news/"
+        }
+      ]
+    },
+    {
+      "category": "websites",
+      "sourceId": "gold",
+      "source": "GOLD — COPD",
+      "items": [
+        {
+          "star": false,
+          "headline": {
+            "en": "No new updates",
+            "ar": "لا توجد تحديثات جديدة"
+          },
+          "summary": {
+            "en": "Site checked today; no new items in the last 3 days beyond those already reported.",
+            "ar": "تم فحص الموقع اليوم؛ لا توجد بنود جديدة خلال الأيام الثلاثة الأخيرة غير ما سبق نشره."
+          },
+          "url": "https://goldcopd.org"
+        }
+      ]
+    }
+  ]
+}

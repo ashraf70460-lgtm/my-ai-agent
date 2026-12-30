@@ -1,6 +1,18 @@
 {
   "digests": [
     {
+      "id": "2026-12-30-daily-digest",
+      "date": "2026-12-30",
+      "taskId": "daily-digest",
+      "file": "2026-12-30-daily-digest.json",
+      "title": {
+        "en": "Sivelestat RCT in pulmonary ARDS: better oxygenation and fewer intubations; sex differences in COPD–OSA overlap; 129Xe MRI normal values",
+        "ar": "تجربة عشوائية لـ sivelestat في ARDS الرئوي المنشأ: أكسجة أفضل وحالات تنبيب أقل؛ فروق بين الجنسين في تداخل COPD وOSA؛ وقيم مرجعية طبيعية لتصوير 129Xe MRI"
+      },
+      "starCount": 0,
+      "itemCount": 11
+    },
+    {
       "id": "2026-12-29-daily-digest",
       "date": "2026-12-29",
       "taskId": "daily-digest",
