@@ -1,6 +1,18 @@
 {
   "digests": [
     {
+      "id": "2026-12-31-daily-digest",
+      "date": "2026-12-31",
+      "taskId": "daily-digest",
+      "file": "2026-12-31-daily-digest.json",
+      "title": {
+        "en": "High-dose NAC cuts COPD exacerbations (meta-analysis); BNP and troponin add separate prognostic value in PE; physiotherapy for breathing pattern disorder in difficult asthma",
+        "ar": "N-acetylcysteine بجرعة عالية يقلّل نوبات تفاقم COPD (تحليل تجميعي)؛ BNP والتروبونين يضيفان قيمة إنذارية منفصلة في PE؛ وعلاج طبيعي لاضطراب نمط التنفس في الربو صعب العلاج"
+      },
+      "starCount": 0,
+      "itemCount": 12
+    },
+    {
       "id": "2026-12-30-daily-digest",
       "date": "2026-12-30",
       "taskId": "daily-digest",

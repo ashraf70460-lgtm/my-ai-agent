@@ -1,0 +1,209 @@
+{
+  "id": "2026-12-31-daily-digest",
+  "date": "2026-12-31",
+  "taskId": "daily-digest",
+  "generatedAt": "2026-12-31T03:45:00Z",
+  "title": {
+    "en": "High-dose NAC cuts COPD exacerbations (meta-analysis); BNP and troponin add separate prognostic value in PE; physiotherapy for breathing pattern disorder in difficult asthma",
+    "ar": "N-acetylcysteine بجرعة عالية يقلّل نوبات تفاقم COPD (تحليل تجميعي)؛ BNP والتروبونين يضيفان قيمة إنذارية منفصلة في PE؛ وعلاج طبيعي لاضطراب نمط التنفس في الربو صعب العلاج"
+  },
+  "topPick": {
+    "en": "Meta-analysis of 3 RCTs (n=2,094): oral NAC ≥1,200 mg/day reduced COPD exacerbation rates by 24% (NNT ≈4.5/year), with most benefit in frequent exacerbators on ICS — a reasonable add-on for selected patients.",
+    "ar": "تحليل تجميعي لثلاث تجارب عشوائية (n=2,094): NAC الفموي ≥1,200 ملغ/يوم خفّض معدل نوبات تفاقم COPD بنسبة 24% (العدد اللازم للعلاج نحو 4.5 سنويًا)، مع فائدة أكبر لدى كثيري النوبات المستخدمين لـ ICS، ما يجعله خيارًا إضافيًا معقولًا لمرضى مختارين."
+  },
+  "sections": [
+    {
+      "category": "guidelines",
+      "sourceId": "guidelines",
+      "source": "Guidelines & statements",
+      "items": [
+        {
+          "star": false,
+          "headline": {
+            "en": "No new major respiratory guideline in the last few days (GOLD, GINA, ERS, ATS, BTS, CHEST, NICE, WHO, AASM, Saudi Thoracic Society)",
+            "ar": "لا إرشادات تنفسية رئيسية جديدة في الأيام الأخيرة (GOLD وGINA وERS وATS وBTS وCHEST وNICE وWHO وAASM والجمعية السعودية لأمراض الصدر)"
+          },
+          "summary": {
+            "en": "PubMed (guideline/consensus/statement titles, entries 23–31 Dec) and web searches found no new or updated guideline from the major respiratory bodies; items already covered this week are not repeated.",
+            "ar": "لم يُظهر البحث في PubMed (عناوين الإرشادات والإجماع والبيانات المُدخلة بين 23 و31 ديسمبر) ولا البحث على الويب أي إرشادات جديدة أو محدّثة من الهيئات التنفسية الكبرى؛ ولم تُكرَّر البنود التي غُطّيت هذا الأسبوع."
+          },
+          "url": "https://pubmed.ncbi.nlm.nih.gov/?term=guideline%5Bti%5D+AND+respiratory"
+        },
+        {
+          "star": false,
+          "headline": {
+            "en": "Pulmonary Fibrosis Foundation working group document: updates in familial pulmonary fibrosis (CHEST)",
+            "ar": "وثيقة فريق عمل Pulmonary Fibrosis Foundation: مستجدات التليّف الرئوي العائلي (CHEST)"
+          },
+          "summary": {
+            "en": "Narrative working-group review, not a graded guideline. Proposes widening familial pulmonary fibrosis to include interstitial lung abnormalities in relatives, and a practical framework of systematic family history, genetic counselling and testing, and ILA screening of at-risk relatives. PMID 43254300.",
+            "ar": "مراجعة سردية من فريق عمل وليست إرشادًا مُدرَّج الأدلة. تقترح توسيع تعريف التليّف الرئوي العائلي ليشمل اضطرابات الرئة الخلالية (ILA) لدى الأقارب، وتقدّم إطارًا عمليًا يقوم على أخذ التاريخ العائلي بشكل منهجي، والاستشارة والاختبار الجيني، وفحص الأقارب المعرّضين للخطر بحثًا عن ILA. PMID 43254300."
+          },
+          "url": "https://doi.org/10.1016/j.chest.2026.12.033"
+        }
+      ]
+    },
+    {
+      "category": "papers",
+      "sourceId": "pubmed",
+      "source": "PubMed",
+      "items": [
+        {
+          "star": false,
+          "headline": {
+            "en": "Meta-analysis (Respir Med, 3 RCTs, n=2,094): long-term high-dose N-acetylcysteine cuts COPD exacerbations by about a quarter",
+            "ar": "تحليل تجميعي (Respir Med، 3 تجارب عشوائية، n=2,094): N-acetylcysteine بجرعة عالية وطويلة الأمد يقلّل نوبات تفاقم COPD بنحو الربع"
+          },
+          "summary": {
+            "en": "Oral NAC ≥1,200 mg/day vs placebo for 52–104 weeks: annualised exacerbation rate RR 0.76 (95% CI 0.62–0.92; NNT ≈4.5 per year), exacerbations shorter by 3.6 days; high certainty for the primary outcome. Benefit was larger with more severe COPD, more prior exacerbations, fewer current smokers and ICS use — supports targeted use as an add-on. PMID 43254180.",
+            "ar": "مقارنة NAC الفموي ≥1,200 ملغ/يوم مع الدواء الوهمي لمدة 52–104 أسابيع: نسبة خطر معدل التفاقم السنوي 0.76 (فاصل ثقة 95%: 0.62–0.92؛ العدد اللازم للعلاج نحو 4.5 سنويًا)، وقِصَر مدة النوبة 3.6 أيام؛ مع يقين مرتفع للنتيجة الرئيسية. كانت الفائدة أكبر مع شدة المرض الأعلى وكثرة النوبات السابقة وقلة المدخنين الحاليين واستخدام ICS، ما يدعم استخدامه الانتقائي علاجًا إضافيًا. PMID 43254180."
+          },
+          "url": "https://doi.org/10.1016/j.rmed.2026.109389"
+        },
+        {
+          "star": false,
+          "headline": {
+            "en": "PROTECT cohort (CHEST, n=848 normotensive PE): BNP and troponin are not interchangeable — each adds independent prognostic value",
+            "ar": "مجموعة PROTECT (CHEST، n=848 مريض PE دون هبوط ضغط): BNP والتروبونين ليسا قابلين للتبادل، ولكل منهما قيمة إنذارية مستقلة"
+          },
+          "summary": {
+            "en": "Agreement between positive cTnI and BNP was only fair (kappa 0.23). Both independently predicted a 30-day complicated course (cTnI OR 1.98; BNP OR 2.70); events 17.6% if both positive vs 4.1% if both negative; BNP discriminated better than cTnI (AUROC 0.68 vs 0.60). Measuring both may better identify intermediate-high-risk PE. PMID 43254298.",
+            "ar": "كان التوافق بين إيجابية cTnI وBNP متوسطًا فقط (kappa 0.23). تنبّأ كلاهما باستقلال بمسار معقّد خلال 30 يومًا (cTnI: OR 1.98؛ BNP: OR 2.70)؛ وبلغت الأحداث 17.6% عند إيجابية الاثنين مقابل 4.1% عند سلبيتهما؛ وكان BNP أفضل تمييزًا من cTnI (AUROC 0.68 مقابل 0.60). قياس الاثنين معًا قد يحسّن تحديد مرضى PE ذوي الخطورة المتوسطة-المرتفعة. PMID 43254298."
+          },
+          "url": "https://doi.org/10.1016/j.chest.2026.12.025"
+        },
+        {
+          "star": false,
+          "headline": {
+            "en": "Feasibility RCT (Thorax, n=30): targeted physiotherapy for breathing pattern disorder in difficult-to-treat asthma improves quality of life and breathlessness",
+            "ar": "تجربة جدوى عشوائية (Thorax، n=30): علاج طبيعي موجّه لاضطراب نمط التنفس في الربو صعب العلاج يحسّن جودة الحياة وضيق النفس"
+          },
+          "summary": {
+            "en": "Single-blind trial of 12 weeks of individualised physiotherapy vs usual care: 86% uptake, 100% completion; AQLQ +0.83, Nijmegen −12.9, Dyspnoea-12 −12.5 points vs control. Small and feasibility-focused, but supports screening for and treating breathing pattern disorder as a treatable trait. PMID 43254601.",
+            "ar": "تجربة أحادية التعمية لعلاج طبيعي فردي لمدة 12 أسبوعًا مقابل الرعاية المعتادة: نسبة قبول 86% وإكمال 100%؛ وتحسّن AQLQ بمقدار 0.83 وNijmegen بمقدار 12.9 وDyspnoea-12 بمقدار 12.5 نقطة مقارنة بالمجموعة الضابطة. الدراسة صغيرة وتركّز على الجدوى، لكنها تدعم تحرّي اضطراب نمط التنفس وعلاجه بوصفه سمة قابلة للعلاج. PMID 43254601."
+          },
+          "url": "https://doi.org/10.1136/thorax-2026-226094"
+        },
+        {
+          "star": false,
+          "headline": {
+            "en": "Clin Infect Dis (12 US hospitals, n=22,268): no pathogen found in three-quarters of adults hospitalised with CAP",
+            "ar": "Clin Infect Dis (12 مستشفى أمريكيًا، n=22,268): لم يُعثر على عامل ممرض لدى ثلاثة أرباع البالغين المنوّمين بالتهاب رئوي مكتسب من المجتمع"
+          },
+          "summary": {
+            "en": "Retrospective cohort 2022–2025: a pathogen was detected in 26% overall (41% severe vs 24% non-severe CAP). Bacteria were found more often in severe CAP (28% vs 12%); Enterobacterales (11%) led in severe CAP, and SARS-CoV-2 remained common at every severity. Relevant to empirical cover and testing strategy. PMID 43257637.",
+            "ar": "مجموعة استرجاعية 2022–2025: اكتُشف عامل ممرض لدى 26% إجمالًا (41% في الالتهاب الرئوي الشديد مقابل 24% في غير الشديد). كانت البكتيريا أكثر في الحالات الشديدة (28% مقابل 12%)، وتصدّرت Enterobacterales (11%) الحالات الشديدة، وبقي SARS-CoV-2 شائعًا في جميع درجات الشدة. ذو صلة بالتغطية التجريبية واستراتيجية الفحوص. PMID 43257637."
+          },
+          "url": "https://doi.org/10.1093/cid/ciag797"
+        },
+        {
+          "star": false,
+          "headline": {
+            "en": "Network meta-analysis (Prev Med, 11 trials, 6,360 adults): intensive counselling plus NRT is the most promising smoking-cessation approach in pulmonary TB under DOTS",
+            "ar": "تحليل تجميعي شبكي (Prev Med، 11 تجربة، 6,360 بالغًا): الإرشاد المكثّف مع NRT هو النهج الأكثر وعدًا للإقلاع عن التدخين لدى مرضى السل الرئوي ضمن DOTS"
+          },
+          "summary": {
+            "en": "Intensive individual counselling plus nicotine replacement ranked best vs usual care (OR 19.5; 11.2 after removing one high-risk trial), while single agents showed no clear benefit. Certainty low to very low, so conditional integration into TB programmes only. PMID 43254321.",
+            "ar": "احتلّ الإرشاد الفردي المكثّف مع العلاج البديل للنيكوتين المرتبة الأولى مقارنة بالرعاية المعتادة (OR 19.5؛ و11.2 بعد استبعاد تجربة عالية الخطورة للتحيّز)، بينما لم تُظهر العلاجات المفردة فائدة واضحة. اليقين منخفض إلى منخفض جدًا، لذا يُدمج في برامج السل بشكل مشروط فقط. PMID 43254321."
+          },
+          "url": "https://doi.org/10.1016/j.ypmed.2026.108760"
+        }
+      ]
+    },
+    {
+      "category": "websites",
+      "sourceId": "ats",
+      "source": "ATS — American Thoracic Society",
+      "items": [
+        {
+          "star": false,
+          "headline": {
+            "en": "No new updates",
+            "ar": "لا توجد تحديثات جديدة"
+          },
+          "summary": {
+            "en": "Site checked today; no new items in the last 3 days beyond those already reported.",
+            "ar": "تم فحص الموقع اليوم؛ لا توجد بنود جديدة خلال الأيام الثلاثة الأخيرة غير ما سبق نشره."
+          },
+          "url": "https://site.thoracic.org/press-releases"
+        }
+      ]
+    },
+    {
+      "category": "websites",
+      "sourceId": "bts",
+      "source": "BTS — British Thoracic Society",
+      "items": [
+        {
+          "star": false,
+          "headline": {
+            "en": "No new updates",
+            "ar": "لا توجد تحديثات جديدة"
+          },
+          "summary": {
+            "en": "Site checked today; no new items in the last 3 days beyond those already reported.",
+            "ar": "تم فحص الموقع اليوم؛ لا توجد بنود جديدة خلال الأيام الثلاثة الأخيرة غير ما سبق نشره."
+          },
+          "url": "https://www.brit-thoracic.org.uk"
+        }
+      ]
+    },
+    {
+      "category": "websites",
+      "sourceId": "ers",
+      "source": "ERS — European Respiratory Society",
+      "items": [
+        {
+          "star": false,
+          "headline": {
+            "en": "No new updates",
+            "ar": "لا توجد تحديثات جديدة"
+          },
+          "summary": {
+            "en": "Site checked today; no new items in the last 3 days beyond those already reported.",
+            "ar": "تم فحص الموقع اليوم؛ لا توجد بنود جديدة خلال الأيام الثلاثة الأخيرة غير ما سبق نشره."
+          },
+          "url": "https://www.ersnet.org"
+        }
+      ]
+    },
+    {
+      "category": "websites",
+      "sourceId": "gina",
+      "source": "GINA — Global Initiative for Asthma",
+      "items": [
+        {
+          "star": false,
+          "headline": {
+            "en": "No new updates",
+            "ar": "لا توجد تحديثات جديدة"
+          },
+          "summary": {
+            "en": "Site checked today; no new items in the last 3 days beyond those already reported.",
+            "ar": "تم فحص الموقع اليوم؛ لا توجد بنود جديدة خلال الأيام الثلاثة الأخيرة غير ما سبق نشره."
+          },
+          "url": "https://ginasthma.org/category/news/"
+        }
+      ]
+    },
+    {
+      "category": "websites",
+      "sourceId": "gold",
+      "source": "GOLD — COPD",
+      "items": [
+        {
+          "star": false,
+          "headline": {
+            "en": "No new updates",
+            "ar": "لا توجد تحديثات جديدة"
+          },
+          "summary": {
+            "en": "Site checked today; no new items in the last 3 days beyond those already reported.",
+            "ar": "تم فحص الموقع اليوم؛ لا توجد بنود جديدة خلال الأيام الثلاثة الأخيرة غير ما سبق نشره."
+          },
+          "url": "https://goldcopd.org"
+        }
+      ]
+    }
+  ]
+}
