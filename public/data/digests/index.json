@@ -1,6 +1,18 @@
 {
   "digests": [
     {
+      "id": "2027-01-01-daily-digest",
+      "date": "2027-01-01",
+      "taskId": "daily-digest",
+      "file": "2027-01-01-daily-digest.json",
+      "title": {
+        "en": "First international consensus definition of paediatric asthma remission; Australia–New Zealand guideline on TB drug monitoring; bronchodilator response emerges over time in COPD",
+        "ar": "أول تعريف إجماعي دولي لهدأة الربو لدى الأطفال؛ إرشاد أسترالي-نيوزيلندي لمراقبة مستويات أدوية TB؛ واستجابة الموسّع القصبي تظهر مع الوقت في COPD"
+      },
+      "starCount": 2,
+      "itemCount": 10
+    },
+    {
       "id": "2026-12-31-daily-digest",
       "date": "2026-12-31",
       "taskId": "daily-digest",

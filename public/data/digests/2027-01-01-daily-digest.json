@@ -1,0 +1,100 @@
+{
+  "id": "2027-01-01-daily-digest",
+  "date": "2027-01-01",
+  "taskId": "daily-digest",
+  "generatedAt": "2027-01-01T03:45:00Z",
+  "title": {
+    "en": "First international consensus definition of paediatric asthma remission; Australia–New Zealand guideline on TB drug monitoring; bronchodilator response emerges over time in COPD",
+    "ar": "أول تعريف إجماعي دولي لهدأة الربو لدى الأطفال؛ إرشاد أسترالي-نيوزيلندي لمراقبة مستويات أدوية TB؛ واستجابة الموسّع القصبي تظهر مع الوقت في COPD"
+  },
+  "topPick": {
+    "en": "WAO-led eDelphi consensus gives the first international definition of paediatric asthma remission, combining clinical, functional and time criteria and accepting remission on maintenance treatment — a shared target for clinics and trials in children.",
+    "ar": "إجماع بطريقة eDelphi بقيادة WAO يقدّم أول تعريف دولي لهدأة الربو لدى الأطفال، يجمع بين المعايير السريرية والوظيفية والزمنية ويقبل الهدأة أثناء العلاج الوقائي، ليصبح هدفًا مشتركًا للعيادات والتجارب السريرية لدى الأطفال."
+  },
+  "sections": [
+    {
+      "category": "guidelines",
+      "sourceId": "guidelines",
+      "source": "Guidelines & statements",
+      "items": [
+        {
+          "star": true,
+          "headline": {
+            "en": "WAO/PeARL/EFA/GAAPP international consensus: definition of paediatric asthma remission (World Allergy Organ J)",
+            "ar": "إجماع دولي من WAO وPeARL وEFA وGAAPP: تعريف هدأة الربو لدى الأطفال (World Allergy Organ J)"
+          },
+          "summary": {
+            "en": "Two-round eDelphi (86 then 63 experts and patient representatives); all five final statements reached ≥82.5% agreement. The definition integrates clinical, lung-function and duration components, and a revised statement accepts on-treatment remission (82.5%). First paediatric counterpart to adult remission definitions; not yet validated prospectively. PMID 43260716.",
+            "ar": "دراسة eDelphi على جولتين (86 ثم 63 خبيرًا وممثلًا للمرضى)؛ بلغت العبارات الخمس النهائية كلها نسبة اتفاق ≥82.5%. يدمج التعريف مكوّنات سريرية ووظيفية رئوية وزمنية، وتقبل عبارة معدّلة الهدأة أثناء العلاج (82.5%). هو أول نظير للأطفال لتعريفات الهدأة لدى البالغين، ولم يُتحقّق منه استباقيًا بعد. PMID 43260716."
+          },
+          "url": "https://doi.org/10.1016/j.waojou.2026.101513"
+        },
+        {
+          "star": true,
+          "headline": {
+            "en": "Australia–New Zealand consensus guideline: therapeutic drug monitoring during tuberculosis treatment (Intern Med J; ASID, AdPha, ACTnet, ASA)",
+            "ar": "إرشاد إجماعي أسترالي-نيوزيلندي: المراقبة الدوائية العلاجية (TDM) أثناء علاج السل (Intern Med J؛ ASID وAdPha وACTnet وASA)"
+          },
+          "summary": {
+            "en": "National consensus guideline (informed by a 43-expert survey) on when TDM is indicated in drug-susceptible and drug-resistant TB, PK/PD targets and expected exposure ranges, TDM in TB meningitis, sampling strategies and how to estimate drug exposure. A practical reference for slow responders, malabsorption, diabetes, HIV or renal impairment. PMID 43259526.",
+            "ar": "إرشاد إجماعي وطني (استند إلى استطلاع شمل 43 خبيرًا) يحدّد متى تُستطبّ TDM في السل الحساس والمقاوم للأدوية، وأهداف PK/PD ومجالات التعرّض الدوائي المتوقعة، وTDM في التهاب السحايا السلّي، واستراتيجيات أخذ العينات وطريقة تقدير التعرّض الدوائي. مرجع عملي لبطيئي الاستجابة ولحالات سوء الامتصاص والسكري وHIV والقصور الكلوي. PMID 43259526."
+          },
+          "url": "https://doi.org/10.1111/imj.70688"
+        },
+        {
+          "star": false,
+          "headline": {
+            "en": "No other new major respiratory guideline in the last few days (GOLD, GINA, ERS, ATS, BTS, CHEST, NICE, WHO, AASM, Saudi Thoracic Society)",
+            "ar": "لا إرشادات تنفسية رئيسية جديدة أخرى في الأيام الأخيرة (GOLD وGINA وERS وATS وBTS وCHEST وNICE وWHO وAASM والجمعية السعودية لأمراض الصدر)"
+          },
+          "summary": {
+            "en": "PubMed (guideline/consensus/statement titles, entries 28 Dec–1 Jan) and web searches found nothing else new from the major bodies; items covered earlier this week are not repeated.",
+            "ar": "لم يُظهر البحث في PubMed (عناوين الإرشادات والإجماع والبيانات المُدخلة بين 28 ديسمبر و1 يناير) ولا البحث على الويب أي جديد آخر من الهيئات الكبرى؛ ولم تُكرَّر البنود التي غُطّيت في وقت سابق من هذا الأسبوع."
+          },
+          "url": "https://pubmed.ncbi.nlm.nih.gov/?term=guideline%5Bti%5D+AND+respiratory"
+        }
+      ]
+    },
+    {
+      "category": "papers",
+      "sourceId": "pubmed",
+      "source": "PubMed",
+      "items": [
+        {
+          "star": false,
+          "headline": {
+            "en": "OLIN COPD cohort (Thorax, n=420, 15-year follow-up): one in three patients develops a bronchodilator response over time — and those who do live longer",
+            "ar": "مجموعة OLIN لمرضى COPD (Thorax، n=420، متابعة 15 سنة): ثلث المرضى تظهر لديهم استجابة للموسّع القصبي مع الوقت، ويعيش هؤلاء مدة أطول"
+          },
+          "summary": {
+            "en": "Northern Sweden patients without baseline BDR were re-tested annually: 13% developed BDR by 2 years, 26% by 6 and 30% by 11 years. Incident BDR was linked to lower all-cause mortality (adjusted HR 0.69, 95% CI 0.51–0.95) but not to exacerbation risk. BDR is a changing trait, so a single negative test should not define a patient's phenotype. PMID 43258990.",
+            "ar": "أُعيد اختبار مرضى من شمال السويد لم تكن لديهم استجابة للموسّع القصبي (BDR) عند البداية سنويًا: ظهرت BDR لدى 13% خلال سنتين و26% خلال 6 سنوات و30% خلال 11 سنة. ارتبط ظهور BDR بانخفاض الوفيات لجميع الأسباب (HR المعدّل 0.69، فاصل ثقة 95%: 0.51–0.95) دون ارتباط بخطر النوبات. BDR صفة متغيرة، لذا لا ينبغي أن يحدّد اختبار سلبي واحد النمط الظاهري للمريض. PMID 43258990."
+          },
+          "url": "https://doi.org/10.1136/thorax-2026-225508"
+        },
+        {
+          "star": false,
+          "headline": {
+            "en": "FIBRONEER-IPF and FIBRONEER-ILD Japanese subgroups (Respir Investig, n=135 and 146): nerandomilast effects consistent with the global trials",
+            "ar": "المجموعات اليابانية الفرعية في FIBRONEER-IPF وFIBRONEER-ILD (Respir Investig، n=135 و146): تأثيرات nerandomilast متّسقة مع التجارب العالمية"
+          },
+          "summary": {
+            "en": "Prespecified exploratory analyses. IPF: 52-week FVC change −24 mL with 18 mg vs −126 mL with placebo (difference 102 mL, 95% CI 4.9–199); composite of acute exacerbation, respiratory hospitalisation or death 13.0% vs 24.3%; diarrhoea 46% vs 8%. PPF: FVC benefit 110 mL with 9 mg (95% CI 9.6–211), 57 mL with 18 mg (not significant). Small subgroups, but support use across Asian populations. PMIDs 43254692, 43251412.",
+            "ar": "تحليلات استكشافية محدّدة مسبقًا. في IPF: تغيّر FVC خلال 52 أسبوعًا −24 مل مع 18 ملغ مقابل −126 مل مع الدواء الوهمي (الفرق 102 مل، فاصل ثقة 95%: 4.9–199)؛ والنتيجة المركّبة (تفاقم حاد أو دخول المستشفى لسبب تنفسي أو الوفاة) 13.0% مقابل 24.3%؛ والإسهال 46% مقابل 8%. في PPF: فائدة FVC بلغت 110 مل مع 9 ملغ (فاصل ثقة 95%: 9.6–211) و57 مل مع 18 ملغ (غير دالة). المجموعات الفرعية صغيرة، لكنها تدعم الاستخدام لدى السكان الآسيويين. PMIDs 43254692 و43251412."
+          },
+          "url": "https://doi.org/10.1016/j.resinv.2026.101551"
+        }
+      ]
+    },
+    { "category": "websites", "sourceId": "ats", "source": "ATS — American Thoracic Society",
+      "items": [ { "star": false, "headline": { "en": "No new updates", "ar": "لا تحديثات جديدة" }, "summary": { "en": "The press-release page lists no new items; all listed releases were covered in earlier reports.", "ar": "لا تتضمّن صفحة البيانات الصحفية بنودًا جديدة؛ وقد غُطّيت جميع البيانات المدرجة في تقارير سابقة." }, "url": "https://site.thoracic.org/press-releases" } ] },
+    { "category": "websites", "sourceId": "bts", "source": "BTS — British Thoracic Society",
+      "items": [ { "star": false, "headline": { "en": "No new updates", "ar": "لا تحديثات جديدة" }, "summary": { "en": "No new news or guidance in the last 3 days.", "ar": "لا أخبار أو توصيات جديدة خلال الأيام الثلاثة الماضية." }, "url": "https://www.brit-thoracic.org.uk" } ] },
+    { "category": "websites", "sourceId": "ers", "source": "ERS — European Respiratory Society",
+      "items": [ { "star": false, "headline": { "en": "No new updates", "ar": "لا تحديثات جديدة" }, "summary": { "en": "No new news items in the last 3 days.", "ar": "لا أخبار جديدة خلال الأيام الثلاثة الماضية." }, "url": "https://www.ersnet.org" } ] },
+    { "category": "websites", "sourceId": "gina", "source": "GINA — Global Initiative for Asthma",
+      "items": [ { "star": false, "headline": { "en": "No new updates", "ar": "لا تحديثات جديدة" }, "summary": { "en": "No new news items in the last 3 days.", "ar": "لا أخبار جديدة خلال الأيام الثلاثة الماضية." }, "url": "https://ginasthma.org/category/news/" } ] },
+    { "category": "websites", "sourceId": "gold", "source": "GOLD — COPD",
+      "items": [ { "star": false, "headline": { "en": "No new updates", "ar": "لا تحديثات جديدة" }, "summary": { "en": "No new news items in the last 3 days.", "ar": "لا أخبار جديدة خلال الأيام الثلاثة الماضية." }, "url": "https://goldcopd.org" } ] }
+  ]
+}
