@@ -1,0 +1,249 @@
+{
+  "id": "2027-01-01-weekly",
+  "period": "weekly",
+  "date": "2027-01-01",
+  "range": "2026-12-25 → 2026-12-31",
+  "title": {
+    "en": "Weekly consultant briefing — 25–31 Dec 2026",
+    "ar": "الملخص الأسبوعي — 25–31 ديسمبر 2026"
+  },
+  "en": {
+    "concise": "## Executive summary\n- **Holiday week, no major guideline:** nothing new from GOLD, GINA, ERS, ATS, BTS, CHEST, NICE, WHO, AASM, ESICM, SCCM or the Saudi Thoracic Society. New documents came from ESCMID/ESOT (vaccination after solid-organ transplant), WAO/PeARL/EFA/GAAPP (paediatric asthma remission), ASID and partners (TB drug monitoring, Australia–NZ), SCAI (2026 SHOCK staging) and the Pulmonary Fibrosis Foundation (familial PF).\n- **COPD:** a meta-analysis of 3 RCTs found that high-dose **NAC** (≥1,200 mg/day) cut exacerbations by 24% (NNT ≈4.5/year). A second meta-analysis found that **dupilumab** gave the largest exacerbation reduction among type-2 biologics.\n- **Diagnosing COPD vs asthma:** bronchodilator reversibility drove relabelling of COPD as \"ACO\" and was followed by higher ICS doses and more pneumonia. In a 15-year cohort, 30% of patients developed a BDR over time. BDR is a changing trait, not a diagnosis.\n- **Pneumonia:** in older adults with CAP and sepsis, adding **clindamycin** to ceftriaxone was linked to higher mortality (OR 1.26, observational). A pathogen was found in only 26% of CAP admissions.\n- **ARDS:** a Chinese RCT of **sivelestat** improved oxygenation and reduced new intubation (10% vs 25%) in mild–moderate pulmonary ARDS. The endpoint was a surrogate and the trial stopped early.\n- **PE:** BNP and troponin are not interchangeable (PROTECT). Measure both to identify intermediate-high risk.\n- **Safety:** no new FDA or EMA respiratory safety communication was found in this window. Last week's MHRA theophylline (Uniphyllin) recall still applies.\n\n## Top practice-changing developments\n- **COPD with frequent exacerbations:** consider high-dose NAC as an add-on, especially with prior exacerbations and ICS use. When choosing a biologic for eosinophilic COPD, the data favour dupilumab.\n- **Do not relabel COPD as asthma on BDR alone.** Look for true asthma features before escalating ICS.\n- **CAP:** avoid routine anaerobic cover (clindamycin) in non-aspiration CAP.\n- **Normotensive PE:** order both troponin and BNP/NT-proBNP.\n- **Lung transplant clinic:** the ESCMID/ESOT guideline supports adjuvanted hepatitis B, influenza and RSV vaccines, and completing vaccination before or 6–12 months after transplant.\n\n## New and updated guidelines\n| Clinical area | Previous | Latest | What changed | Clinical importance |\n|---|---|---|---|---|\n| Vaccination of adult SOT recipients | ESCMID statement (CMI, Dec 2026) | ESCMID/ESOT guideline, Transpl Int | 43 GRADE recommendations on 24 vaccines | High (transplant) |\n| Paediatric asthma remission | Adult definitions only | WAO/PeARL/EFA/GAAPP consensus | First paediatric definition; accepts on-treatment remission | Moderate |\n| TB therapeutic drug monitoring | No regional guideline | Australia–NZ consensus guideline | Indications, PK targets, sampling | Moderate |\n| Cardiogenic shock staging | SCAI SHOCK 2022 | SCAI SHOCK 2026 | Hypoperfusion defines stage C; RV and mixed phenotypes | Moderate (ICU) |\n| Familial pulmonary fibrosis | Narrow family definition | PFF working-group document | Includes ILA in relatives; screening framework | Moderate |\n\n## Important RCTs\n- **Sivelestat in pulmonary ARDS** (n=146): better PaO2/FiO2 at day 8 and less intubation. *Practice change: not yet.*\n- **Physiotherapy for breathing pattern disorder** in difficult asthma (Thorax, n=30, feasibility): AQLQ +0.83. *Supports treating it as a treatable trait.*\n- **TEMPESTAS** (COPD + bronchiectasis, pilot): no change in bacterial load with triple therapy; both pneumonias on ICS.\n\n## Meta-analyses and systematic reviews\n- High-dose NAC in COPD: RR 0.76 for exacerbations.\n- Type-2 biologics in eosinophilic COPD: RR 0.82 overall; dupilumab 0.68, mepolizumab 0.82, benralizumab 0.92.\n- BPaL regimens for DR-TB: 77–100% success, costs down 36–80%.\n\n## Diagnostics and imaging\n- First multicentre normal values for **129Xe MRI** ventilation defect percent.\n- **SPACE-BE:** four recurring phenotypes of bronchiectasis exacerbation.\n\n## New drugs, devices and safety alerts\n- No new FDA/EMA respiratory safety communication found. Japanese subgroups of **FIBRONEER** matched the global nerandomilast results.\n\n## Topics to watch\n- Sivelestat needs a mortality-powered trial. RSV vaccine data do not cover the sickest inpatients. COMISA needs combined CBT-I and OSA pathways.\n\n## Sources\nSee the reference list below.\n",
+    "extended": "## Executive summary\nThis briefing covers **25–31 December 2026** (Riyadh time). It draws on this week's daily reports, with a PubMed check of the major journals (NEJM, Lancet, Lancet Respir Med, AJRCCM, ERJ, Thorax, CHEST, JAMA, BMJ, Intensive Care Med) and web checks of society and regulator sites. All PMIDs below were checked on PubMed.\n\n- **A quiet holiday week.** None of the core respiratory bodies (GOLD, GINA, ERS, ATS, BTS, CHEST, NICE, WHO, AASM, ESICM, SCCM, Saudi Thoracic Society) issued new guidance. The major journals published no new respiratory RCT in this window. AJRCCM carried only editorials and perspectives (on PET trial lessons, inspiratory effort, ventilator weaning and cryospray therapy for COPD).\n- **The week's main clinical messages** came from two COPD meta-analyses (NAC and type-2 biologics), two studies on bronchodilator reversibility, a large CAP cohort on clindamycin, a sivelestat RCT in ARDS and the PROTECT secondary analysis on PE biomarkers.\n- **Safety:** no new FDA or EMA respiratory safety communication was identified for these dates. The MHRA Class 1 recall of two UK Uniphyllin 200 mg batches (reported last week) remains relevant.\n- Items dated 25 December that were already covered in last week's briefing (PRoPERLy-II, oral morphine meta-analysis, SPHERe, ISTH thrombophilia panels, NHLBI sleep–PVD workshop, the retracted focused-echo PE meta-analysis) are not repeated.\n\n## Top practice-changing developments\n1. **High-dose NAC in COPD.** A meta-analysis of 3 RCTs (n=2,094) gives high-certainty evidence that NAC ≥1,200 mg/day reduces exacerbations (RR 0.76; NNT ≈4.5 per year). Benefit was greater in more severe disease, with more prior exacerbations, in fewer current smokers and with ICS use. It is cheap and well tolerated: a reasonable add-on for frequent exacerbators who remain symptomatic on inhaled therapy.\n2. **Choosing a biologic in eosinophilic COPD.** Across 7 RCTs, type-2 biologics cut moderate-to-severe exacerbations by 18%. The effect differed by drug (dupilumab RR 0.68, mepolizumab 0.82, benralizumab 0.92). This is indirect comparison only, but it supports dupilumab as the first choice where eligible.\n3. **Bronchodilator reversibility is not a diagnosis.** Relabelling COPD as asthma–COPD overlap was driven mainly by a positive BDR. It was followed by higher ICS doses and almost twice as many pneumonias, without fewer exacerbators. In the OLIN cohort, 30% of patients without a BDR developed one by 11 years. Base an asthma diagnosis on the clinical history, variability and type-2 markers.\n4. **No routine anaerobic cover in CAP.** In 156,945 older adults with CAP and sepsis, adding clindamycin to ceftriaxone was linked to higher in-hospital mortality (22.5% vs 18.7%; OR 1.26). The harm was clearest in non-aspiration pneumonia. The data are observational but agree with ATS/IDSA advice.\n5. **PE risk stratification.** In normotensive PE, troponin and BNP agreed only fairly (kappa 0.23) and each added independent prognostic value. Measure both before classifying a patient as intermediate-low risk.\n\n## New and updated guidelines\n| Clinical area | Previous | Latest | What changed | Clinical importance |\n|---|---|---|---|---|\n| Vaccination of adult solid-organ transplant recipients | ESCMID guidance published in CMI (Dec 2026) | ESCMID/ESOT guideline, Transpl Int (PMID 43249628) | 43 GRADE recommendations on 24 vaccines. Responses are reduced but often protective. Repeat doses (COVID-19, hepatitis B), adjuvanted vaccines (hepatitis B, influenza, RSV) and vaccinating after the first 6–12 months improve immunogenicity. Live vaccines generally contraindicated | High for lung transplant candidates and recipients |\n| Paediatric asthma remission | Adult remission definitions only | WAO/PeARL/EFA/GAAPP international consensus, World Allergy Organ J (PMID 43260716) | eDelphi, all five statements ≥82.5% agreement. Combines clinical, lung-function and duration criteria, and accepts on-treatment remission. Not yet validated prospectively | Moderate (transition clinics, biologic outcomes) |\n| TB therapeutic drug monitoring | No Australia–NZ guideline; local practice | Australia–NZ consensus guideline endorsed by ASID and partners, Intern Med J (PMID 43259526) | When to do TDM in drug-susceptible and drug-resistant TB, PK/PD targets, TB meningitis, sampling strategies | Moderate (slow responders, diabetes, HIV, malabsorption, renal impairment) |\n| Cardiogenic shock staging | SCAI SHOCK 2019/2022 | SCAI SHOCK 2026 expert consensus update (PMID 43245992) | Hypoperfusion, not hypotension, separates stage B from C. Stage D means failure of initial support. Device use alone does not define stage. RV-predominant and mixed phenotypes added | Moderate (ICU; high-risk PE with RV failure) |\n| Familial pulmonary fibrosis | Definition based on ≥2 relatives with ILD | Pulmonary Fibrosis Foundation working-group document, CHEST (PMID 43254300); narrative, not graded | Widens the definition to include interstitial lung abnormalities in relatives. Practical framework of family history, genetic counselling and testing, and ILA screening of relatives | Moderate (ILD clinics) |\n| Post-capillary PH in infants, children and young adults | Fragmented paediatric guidance | EPPVDN 2026 consensus statement, J Heart Lung Transplant (PMID 43245103) | Diagnosis and management of PH from left heart disease; emphasises diastolic LV dysfunction | Low–moderate (mainly paediatric) |\n| TB–HIV self-management (Ghana) | — | GRADE-ADOLOPMENT national guideline | One conditional recommendation for nurse-led self-management support | Low outside programme settings |\n\nNo new or updated guidance was found from GOLD, GINA, ERS, ATS, BTS, CHEST, NICE, WHO, AASM, ESICM, SCCM or the Saudi Thoracic Society in this window. The BTS/BIA/NICE joint TB guideline is still in development.\n\n## Important RCTs\n**Sivelestat in mild-to-moderate pulmonary ARDS.** Clin Exp Pharmacol Physiol, Dec 2026. Design: investigator-initiated, double-blind, placebo-controlled RCT at 19 centres in China (ChiCTR2300068314). Population: 146 patients with pulmonary-origin ARDS within 72 h of onset. Intervention: IV sivelestat 0.2 mg/kg/h for up to 7 days vs placebo. Primary outcome: relative change in PaO2/FiO2 to day 8. Result: 53% vs 30% (adjusted difference 0.24, 95% CI 0.04–0.44). New invasive ventilation 10.0% vs 25.4% (risk difference −15.4 points). Limitations: stopped early for efficacy, so the effect is probably overestimated; surrogate endpoint; no mortality result; single country; sivelestat is not widely available outside East Asia. *Does it change practice?* Not yet. It strengthens the case for a mortality-powered trial. PMID 43251762, DOI 10.1111/1440-1681.70179.\n\n**Targeted physiotherapy for breathing pattern disorder in difficult-to-treat asthma.** Thorax, Dec 2026. Design: single-blind feasibility RCT. Population: 30 adults with difficult-to-treat asthma and breathing pattern disorder. Intervention: 12 weeks of individualised physiotherapy vs usual care. Outcomes: uptake 86%, completion 100%. Versus control: AQLQ +0.83, Nijmegen −12.9, Dyspnoea-12 −12.5. Limitations: small, feasibility design, no exacerbation outcome. *Does it change practice?* It supports screening for breathing pattern disorder (Nijmegen questionnaire) in difficult asthma and referring to respiratory physiotherapy. PMID 43254601, DOI 10.1136/thorax-2026-226094.\n\n**TEMPESTAS: ICS-containing triple vs dual bronchodilator in severe COPD with bronchiectasis.** ERJ Open Res, Dec 2026. Design: open-label, multicentre pilot RCT. Only 23 of 80 planned patients enrolled; 16 were evaluable. Primary outcome: sputum bacterial load at 1 year. Result: no difference (−0.32 log CFU; p=0.42). SGRQ activity improved with triple therapy. Both pneumonia admissions occurred on triple therapy, in patients with high baseline *Streptococcus*/*Rothia*. Limitations: badly underpowered. *Does it change practice?* No, but check eosinophils and sputum microbiology before adding ICS in COPD–bronchiectasis overlap. PMID 43249943, DOI 10.1183/23120541.01039-2026.\n\n**TOP-ILD (52 weeks), single-arm phase 2.** ERJ Open Res. 34 treatment-naive patients with progressive pulmonary fibrosis received upfront nintedanib + tacrolimus + prednisolone. FVC +1.8%/year, survival 93.9%, acute exacerbation 3%, but treatment failure 53.7% (mostly DLCO decline). Uncontrolled. *Does it change practice?* No; an RCT is needed. PMID 43249978.\n\nNo NEJM, Lancet, JAMA or AJRCCM respiratory RCT was published in this window.\n\n## Meta-analyses and systematic reviews\n**High-dose N-acetylcysteine in COPD.** Respir Med, Dec 2026. Pairwise meta-analysis and meta-regression of 3 RCTs (n=2,094, mostly men, 52–104 weeks). Annualised exacerbation rate RR 0.76 (95% CI 0.62–0.92), NNT 4.48 per year. Risk of ≥1 exacerbation RR 0.92. Exacerbations 3.6 days shorter. Certainty high for the primary outcome. Limitations: only 3 trials; populations and durations vary. *Does it change practice?* Yes for selected patients: it supports targeted add-on use in frequent exacerbators. PMID 43254180, DOI 10.1016/j.rmed.2026.109389.\n\n**Type-2 biologics in eosinophilic COPD differ by mechanism.** Respir Med, Dec 2026. Systematic review, meta-analysis and network meta-analysis of 7 placebo-controlled RCTs (n=6,479; dupilumab, mepolizumab, benralizumab). Moderate-to-severe exacerbations RR 0.82 (0.73–0.92); severe exacerbations RR 0.77; SGRQ −1.7; no FEV1 or mortality benefit. By drug: dupilumab 0.68, mepolizumab 0.82, benralizumab 0.92 (p for difference 0.001). Adding RESOLUTE kept the main result (RR 0.83) but the severe-exacerbation effect lost significance. Limitations: indirect comparison; trial populations differ in eosinophil thresholds and chronic bronchitis features. *Does it change practice?* It supports choosing dupilumab first where it is indicated. PMID 43240654, DOI 10.1016/j.rmed.2026.109386.\n\n**BPaL-based regimens for drug-resistant TB.** BMJ Glob Health. Systematic review of 23 studies from 15 countries. Treatment success 77–100% vs 59–65% with older regimens. Adverse events were common but dose-related and manageable. Costs fell by 36–80%. Narrative synthesis without pooling. Supports short all-oral regimens, in line with WHO. PMID 43240966.\n\n**Smoking cessation in pulmonary TB.** Prev Med. Bayesian network meta-analysis of 11 trials (6,360 adults). Intensive counselling plus NRT ranked best (OR 19.5; 11.2 after removing a high-risk trial). Low to very low certainty. PMID 43254321.\n\n## Observational studies with clinical impact\n- **Clindamycin with ceftriaxone in CAP with sepsis** (CHEST, Japan, n=156,945, age ≥65, propensity-weighted): in-hospital mortality 22.5% vs 18.7% (OR 1.26, 1.18–1.35); fewer antibiotic-free days; no difference in *C. difficile*. OR 1.60 in non-aspiration pneumonia vs 1.08 (NS) in aspiration pneumonia. PMID 43240825.\n- **Pathogen detection in CAP** (Clin Infect Dis, 12 US hospitals, n=22,268, 2022–2025): a pathogen was found in 26% (41% of severe, 24% of non-severe CAP). Bacteria 28% vs 12%. Enterobacterales led in severe CAP (11%). SARS-CoV-2 remained common at every severity. PMID 43257637.\n- **BNP and troponin in normotensive PE** (PROTECT secondary analysis, CHEST, n=848): cTnI OR 1.98 and BNP OR 2.70 for a complicated 30-day course. Events 17.6% if both positive vs 4.1% if both negative. BNP AUROC 0.68 vs 0.60 for cTnI. PMID 43254298.\n- **Relabelling COPD as ACO** (ERJ Open Res, n=428): positive BDR cited in >80% of relabelling letters (64% vs 24%); ICS doses rose and pneumonias rose from 8 to 15. PMID 43225723.\n- **Natural history of BDR in COPD** (OLIN, Thorax, n=420, 15 years): incident BDR 13% at 2 years, 26% at 6, 30% at 11. Linked to lower mortality (aHR 0.69) but not exacerbations. PMID 43258990.\n- **RSV vaccine trial exclusions** (ERJ Open Res, Ontario, n=2,496): 35% of adults admitted with RSV would have been trial-ineligible. Their in-hospital mortality was higher (9.7% vs 5.6%; aHR 1.76). PMID 43225732.\n- **Inhaled treprostinil in severe PH-ILD** (French registry, J Heart Lung Transplant, n=119): median PVR fall 0.56 WU, no change in 6MWD or FVC. Weaker than INCREASE in more advanced patients. PMID 43240728.\n- **Oral steroid burden in asthma** (New Zealand, n=625,450): 4.7% of difficult-to-treat patients received ≥500 mg OCS in 12 months, yet biologic use was about 1%. PMID 43249975.\n- **COMISA** (Ann Am Thorac Soc, 152,487 patients): insomnia symptoms and OSA interact for depression, pain, sleepiness and hypoxaemia. Supports combined CBT-I and OSA pathways. PMID 43245066.\n- **COPD–OSA overlap by sex** (Ann Am Thorac Soc, n=869): men had higher AHI and more hyperinflation and cardiovascular disease; women more asthma, anxiety and depression. PMID 43253238.\n- **Smoking and IPF** (Korea, n=1,830): ever-smoking linked to more acute exacerbations (never-smokers aHR 0.69), not faster FVC decline. PMID 43243782.\n- **Nerandomilast, Japanese FIBRONEER subgroups** (Respir Investig): IPF FVC difference 102 mL with 18 mg; PPF 110 mL with 9 mg. Diarrhoea 46% vs 8%. Consistent with global results. PMIDs 43254692, 43251412.\n- **Childhood opportunity and asthma** (New York, n=57,100 children): high opportunity linked to 27 fewer ED visits per 1,000 children. PMID 43242746.\n- **Lung-function growth** (LEAD, Austria, n=2,814, age 6–30): growth failure linked to low lean mass, smoking start and prior pneumonia; catch-up is possible. PMID 43252854.\n\n## Diagnostics and imaging\n- **Hyperpolarised 129Xe MRI reference values** (Ann Am Thorac Soc, 327 healthy people aged 5–81, 11 sites): ventilation defect percent rises with age and is higher in men; method-specific reference equations. A step toward clinical use. PMID 43245076.\n- **SPACE-BE** (ERJ Open Res, n=200): bronchiectasis exacerbations cluster into haemoptysis-predominant, systemic-inflammatory, dyspnoea-obstructive and dyspnoea-suppurative phenotypes; the last had 69% respiratory failure and 15% in-hospital mortality. Phenotypes recur in the same patient. PMID 43225776.\n- **Plasma proteomics and CT airway remodelling** (Thorax; SPIROMICS, MESA Lung, COPDGene): lower SHBG and renin linked to airway wall thickening. Research only. PMID 43228581.\n\n## New drugs, devices and safety alerts\n- No new FDA or EMA safety communication on respiratory drugs or devices was identified for 25–31 December.\n- **Reminder:** MHRA Class 1 recall of two UK batches of Uniphyllin 200 mg (theophylline) from 18 December. Ask patients who obtain medicines from the UK.\n- AJRCCM editorial on **cryospray therapy** for chronic bronchitis in COPD (Hopkinson, 29 Dec); the related trial report was not found on PubMed in this window.\n\n## Topics to watch\n- A mortality-powered trial of **sivelestat** in ARDS outside East Asia.\n- **RSV vaccines** in the immunocompromised and multimorbid adults who were excluded from the phase 3 trials.\n- Whether **NAC** will appear in the next GOLD update as a targeted option.\n- **COMISA** care pathways that combine CBT-I and PAP.\n- Prospective validation of the **paediatric asthma remission** definition.\n\n## Sources\nAll items are listed in the reference list below, with PMIDs and DOIs checked on PubMed.\n"
+  },
+  "ar": {
+    "concise": "## الملخص التنفيذي\n- **أسبوع عطلات بلا إرشادات رئيسية:** لا جديد من GOLD وGINA وERS وATS وBTS وCHEST وNICE وWHO وAASM وESICM وSCCM والجمعية السعودية لأمراض الصدر. صدرت وثائق جديدة عن ESCMID/ESOT (التطعيم بعد زراعة الأعضاء الصلبة)، وWAO/PeARL/EFA/GAAPP (هدأة الربو لدى الأطفال)، وASID وشركائها (المراقبة الدوائية في السل، أستراليا ونيوزيلندا)، وSCAI (تصنيف SHOCK لعام 2026)، وPulmonary Fibrosis Foundation (التليف الرئوي العائلي).\n- **COPD:** وجد تحليل تجميعي لثلاث تجارب عشوائية أن **NAC** بجرعة عالية (≥1,200 ملغ/يوم) خفّض نوبات التفاقم بنسبة 24% (العدد اللازم للعلاج نحو 4.5 سنويًا). ووجد تحليل ثانٍ أن **dupilumab** حقق أكبر خفض للنوبات بين البيولوجيات الموجهة لالتهاب النمط الثاني.\n- **التمييز بين COPD والربو:** كانت الاستجابة للموسِّع القصبي (BDR) الدافع الرئيسي لإعادة تصنيف COPD على أنه تداخل ربو–COPD، وتلا ذلك ارتفاع جرعات ICS وزيادة حالات الالتهاب الرئوي. وفي دراسة أترابية امتدت 15 عامًا ظهرت BDR لدى 30% من المرضى مع الوقت. فالاستجابة سمة متغيرة وليست تشخيصًا.\n- **الالتهاب الرئوي:** لدى كبار السن المصابين بـ CAP والإنتان، ارتبطت إضافة **clindamycin** إلى ceftriaxone بارتفاع الوفيات (OR 1.26، دراسة رصدية). ولم يُعثر على عامل ممرض إلا في 26% من حالات التنويم بسبب CAP.\n- **ARDS:** حسّنت تجربة صينية عشوائية لـ **sivelestat** الأكسجة وقلّلت الحاجة الجديدة إلى التنبيب (10% مقابل 25%) في ARDS الرئوي الخفيف إلى المتوسط، لكن نقطة النهاية بديلة وأُوقفت التجربة مبكرًا.\n- **PE:** لا يغني BNP عن التروبونين ولا العكس (PROTECT)؛ يُقاس الاثنان معًا لتحديد الخطورة المتوسطة–المرتفعة.\n- **السلامة:** لم يُرصد بلاغ سلامة تنفسي جديد من FDA أو EMA في هذه الفترة. ويظل سحب MHRA لتشغيلتين من theophylline (Uniphyllin) المعلن الأسبوع الماضي ساريًا.\n\n## أبرز التطورات المغيّرة للممارسة\n- **COPD مع نوبات متكررة:** يُنظر في إضافة NAC بجرعة عالية، خاصة مع نوبات سابقة واستخدام ICS. وعند اختيار علاج بيولوجي في COPD اليوزيني ترجّح البيانات dupilumab.\n- **لا يُعاد تصنيف COPD ربوًا بناءً على BDR وحدها.** ابحث عن سمات الربو الحقيقية قبل رفع جرعة ICS.\n- **CAP:** تجنّب التغطية الروتينية للّاهوائيات (clindamycin) في الالتهاب الرئوي غير الاستنشاقي.\n- **PE مع ضغط طبيعي:** اطلب التروبونين وBNP/NT-proBNP معًا.\n- **عيادة زراعة الرئة:** تدعم إرشادات ESCMID/ESOT اللقاحات المعزَّزة بمادة مساعدة لالتهاب الكبد B والإنفلونزا وRSV، واستكمال التطعيم قبل الزراعة أو بعد 6–12 شهرًا منها.\n\n## الإرشادات الجديدة والمحدَّثة\n| المجال السريري | السابق | الأحدث | ما الذي تغيّر | الأهمية السريرية |\n|---|---|---|---|---|\n| تطعيم البالغين من متلقي الأعضاء الصلبة | توجيه ESCMID في CMI (ديسمبر 2026) | إرشادات ESCMID/ESOT في Transpl Int | 43 توصية وفق GRADE تشمل 24 لقاحًا | مرتفعة (الزراعة) |\n| هدأة الربو لدى الأطفال | تعريفات للبالغين فقط | إجماع WAO/PeARL/EFA/GAAPP | أول تعريف للأطفال؛ يقبل الهدأة أثناء العلاج | متوسطة |\n| المراقبة الدوائية العلاجية في السل | لا إرشادات إقليمية | إرشادات إجماع أستراليا ونيوزيلندا | دواعي الاستخدام وأهداف الحرائك الدوائية وطرق أخذ العينات | متوسطة |\n| تصنيف الصدمة القلبية | SCAI SHOCK 2022 | SCAI SHOCK 2026 | نقص التروية يحدد المرحلة C؛ إضافة النمط البطيني الأيمن والمختلط | متوسطة (العناية المركزة) |\n| التليف الرئوي العائلي | تعريف عائلي ضيق | وثيقة فريق عمل PFF | يشمل شذوذات الرئة الخلالية (ILA) لدى الأقارب؛ إطار للتحري | متوسطة |\n\n## أهم التجارب العشوائية\n- **sivelestat في ARDS الرئوي** (n=146): تحسن PaO2/FiO2 في اليوم الثامن وتنبيب أقل. *تغيير الممارسة: ليس بعد.*\n- **العلاج الطبيعي لاضطراب نمط التنفس** في الربو صعب العلاج (Thorax، n=30، دراسة جدوى): AQLQ +0.83. *يدعم علاجه بوصفه سمة قابلة للعلاج.*\n- **TEMPESTAS** (COPD مع توسع القصبات، تجربة تمهيدية): لا تغيّر في الحمل البكتيري مع العلاج الثلاثي؛ وكلتا حالتي الالتهاب الرئوي حدثتا مع ICS.\n\n## التحليلات التجميعية والمراجعات المنهجية\n- NAC بجرعة عالية في COPD: RR 0.76 لنوبات التفاقم.\n- بيولوجيات النمط الثاني في COPD اليوزيني: RR 0.82 إجمالًا؛ dupilumab 0.68، وmepolizumab 0.82، وbenralizumab 0.92.\n- أنظمة BPaL للسل المقاوم: نجاح 77–100%، وانخفاض التكاليف 36–80%.\n\n## التشخيص والتصوير\n- أول قيم مرجعية طبيعية متعددة المراكز لنسبة عيوب التهوية في **129Xe MRI**.\n- **SPACE-BE:** أربعة أنماط متكررة لنوبات تفاقم توسع القصبات.\n\n## الأدوية والأجهزة الجديدة وتنبيهات السلامة\n- لم يُرصد بلاغ سلامة تنفسي جديد من FDA أو EMA. وجاءت نتائج المجموعات اليابانية الفرعية من **FIBRONEER** متسقة مع النتائج العالمية لـ nerandomilast.\n\n## مواضيع للمتابعة\n- يحتاج sivelestat إلى تجربة مصممة لقياس الوفيات. لا تشمل بيانات لقاحات RSV أشد المرضى المنوَّمين خطورة. يحتاج COMISA إلى مسارات تجمع CBT-I وعلاج OSA.\n\n## المصادر\nانظر قائمة المراجع أدناه.\n",
+    "extended": "## الملخص التنفيذي\nيغطي هذا الملخص الفترة **25–31 ديسمبر 2026** (بتوقيت الرياض). ويستند إلى تقارير هذا الأسبوع اليومية، مع مراجعة في PubMed لأبرز المجلات (NEJM وLancet وLancet Respir Med وAJRCCM وERJ وThorax وCHEST وJAMA وBMJ وIntensive Care Med) وتفقد مواقع الجمعيات والجهات التنظيمية. جرى التحقق من جميع أرقام PMID الواردة هنا في PubMed.\n\n- **أسبوع عطلات هادئ.** لم تصدر أي من الهيئات التنفسية الرئيسية (GOLD وGINA وERS وATS وBTS وCHEST وNICE وWHO وAASM وESICM وSCCM والجمعية السعودية لأمراض الصدر) إرشادات جديدة. ولم تنشر المجلات الكبرى أي تجربة عشوائية تنفسية جديدة في هذه الفترة؛ واقتصر ما نشرته AJRCCM على افتتاحيات ومقالات رأي (حول دروس تجربة PET، وتقييم الجهد الشهيقي، وفطام التنفس الاصطناعي، والعلاج بالرذاذ البارد cryospray في COPD).\n- **جاءت الرسائل السريرية الرئيسية** من تحليلين تجميعيين في COPD (NAC وبيولوجيات النمط الثاني)، ودراستين حول الاستجابة للموسّع القصبي، ودراسة أترابية كبيرة عن clindamycin في CAP، وتجربة عشوائية لـ sivelestat في ARDS، والتحليل الثانوي لـ PROTECT حول المؤشرات الحيوية في PE.\n- **السلامة:** لم يُرصد بلاغ سلامة تنفسي جديد من FDA أو EMA لهذه التواريخ. ويبقى سحب MHRA من الفئة الأولى لتشغيلتين بريطانيتين من Uniphyllin 200 ملغ (المذكور الأسبوع الماضي) ذا صلة.\n- لم تُكرَّر هنا البنود المؤرخة في 25 ديسمبر التي غطاها ملخص الأسبوع الماضي (PRoPERLy-II، والتحليل التجميعي للمورفين الفموي، وSPHERe، ولوحات فحص أهبة التخثر من ISTH، وورشة NHLBI حول النوم والأمراض الوعائية الرئوية، والتحليل التجميعي المسحوب لتخطيط صدى القلب المركّز في PE).\n\n## أبرز التطورات المغيّرة للممارسة\n1. **NAC بجرعة عالية في COPD.** يقدم تحليل تجميعي لثلاث تجارب عشوائية (n=2,094) دليلًا عالي اليقين على أن NAC ≥1,200 ملغ/يوم يقلل نوبات التفاقم (RR 0.76؛ العدد اللازم للعلاج نحو 4.5 سنويًا). وكانت الفائدة أكبر مع شدة المرض الأعلى، وكثرة النوبات السابقة، وقلة المدخنين الحاليين، واستخدام ICS. وهو رخيص وجيد التحمل، ما يجعله إضافة معقولة لكثيري النوبات الذين تستمر أعراضهم رغم العلاج الاستنشاقي.\n2. **اختيار العلاج البيولوجي في COPD اليوزيني.** عبر سبع تجارب عشوائية خفّضت بيولوجيات النمط الثاني النوبات المتوسطة إلى الشديدة بنسبة 18%. واختلف الأثر بحسب الدواء (dupilumab RR 0.68، وmepolizumab 0.82، وbenralizumab 0.92). وهي مقارنة غير مباشرة، لكنها تدعم dupilumab خيارًا أول لمن تنطبق عليهم شروطه.\n3. **الاستجابة للموسّع القصبي ليست تشخيصًا.** كانت BDR الإيجابية الدافع الرئيسي لإعادة تصنيف COPD تداخلًا بين الربو وCOPD، وتلا ذلك ارتفاع جرعات ICS وتضاعف حالات الالتهاب الرئوي تقريبًا دون انخفاض في كثيري النوبات. وفي دراسة OLIN ظهرت BDR لدى 30% من المرضى الذين لم تكن لديهم بحلول 11 عامًا. يُبنى تشخيص الربو على القصة السريرية والتغيّرية ومؤشرات النمط الثاني.\n4. **لا تغطية روتينية للّاهوائيات في CAP.** في 156,945 من كبار السن المصابين بـ CAP والإنتان، ارتبطت إضافة clindamycin إلى ceftriaxone بارتفاع الوفيات داخل المستشفى (22.5% مقابل 18.7%؛ OR 1.26)، وكان الضرر أوضح في الالتهاب الرئوي غير الاستنشاقي. البيانات رصدية لكنها تتفق مع توصيات ATS/IDSA.\n5. **تقدير خطورة PE.** في PE مع ضغط طبيعي كان التوافق بين التروبونين وBNP ضعيفًا إلى مقبول (kappa 0.23)، وأضاف كلٌّ منهما قيمة إنذارية مستقلة. يُقاس الاثنان قبل تصنيف المريض منخفض–متوسط الخطورة.\n\n## الإرشادات الجديدة والمحدَّثة\n| المجال السريري | السابق | الأحدث | ما الذي تغيّر | الأهمية السريرية |\n|---|---|---|---|---|\n| تطعيم البالغين من متلقي الأعضاء الصلبة | توجيه ESCMID في CMI (ديسمبر 2026) | إرشادات ESCMID/ESOT في Transpl Int (PMID 43249628) | 43 توصية وفق GRADE تشمل 24 لقاحًا. الاستجابة المناعية أضعف لكنها واقية غالبًا. تتحسن بالجرعات المتكررة (COVID-19 والتهاب الكبد B) واللقاحات المعززة بمادة مساعدة (التهاب الكبد B والإنفلونزا وRSV) والتطعيم بعد أول 6–12 شهرًا. اللقاحات الحية ممنوعة عمومًا | مرتفعة لمرشحي زراعة الرئة ومتلقيها |\n| هدأة الربو لدى الأطفال | تعريفات للبالغين فقط | إجماع دولي من WAO/PeARL/EFA/GAAPP في World Allergy Organ J (PMID 43260716) | منهجية eDelphi، وكل البيانات الخمسة بموافقة ≥82.5%. يجمع المعايير السريرية ووظائف الرئة والمدة، ويقبل الهدأة أثناء العلاج. لم يُتحقق منه استباقيًا بعد | متوسطة (عيادات الانتقال، ونتائج البيولوجيات) |\n| المراقبة الدوائية العلاجية في السل | لا إرشادات لأستراليا ونيوزيلندا؛ ممارسة محلية | إرشادات إجماع بمصادقة ASID وشركائها في Intern Med J (PMID 43259526) | متى تُجرى المراقبة في السل الحساس والمقاوم، وأهداف الحرائك والديناميكا الدوائية، والتهاب السحايا السلي، وطرق أخذ العينات | متوسطة (بطء الاستجابة، السكري، HIV، سوء الامتصاص، القصور الكلوي) |\n| تصنيف الصدمة القلبية | SCAI SHOCK 2019/2022 | تحديث إجماع SCAI SHOCK 2026 (PMID 43245992) | نقص التروية وليس انخفاض الضغط هو ما يميز المرحلة B عن C. المرحلة D تعني فشل الدعم الأولي. استخدام الأجهزة وحده لا يحدد المرحلة. إضافة النمطين البطيني الأيمن والمختلط | متوسطة (العناية المركزة؛ PE عالي الخطورة مع فشل البطين الأيمن) |\n| التليف الرئوي العائلي | تعريف يعتمد على قريبين أو أكثر مصابين بـ ILD | وثيقة فريق عمل Pulmonary Fibrosis Foundation في CHEST (PMID 43254300)؛ سردية غير مُدرَّجة | توسيع التعريف ليشمل شذوذات الرئة الخلالية لدى الأقارب، وإطار عملي يشمل التاريخ العائلي والإرشاد والفحص الجيني وتحري ILA لدى الأقارب | متوسطة (عيادات ILD) |\n| ارتفاع الضغط الرئوي بعد الشعيري لدى الرضع والأطفال والشباب | توجيهات متفرقة | بيان إجماع EPPVDN 2026 في J Heart Lung Transplant (PMID 43245103) | تشخيص وعلاج ارتفاع الضغط الرئوي الناتج عن أمراض القلب الأيسر، مع التركيز على خلل الوظيفة الانبساطية | منخفضة–متوسطة (أطفال أساسًا) |\n| الإدارة الذاتية للسل المصاحب لـ HIV (غانا) | — | إرشادات وطنية بطريقة GRADE-ADOLOPMENT | توصية مشروطة واحدة بدعم الإدارة الذاتية بقيادة التمريض | منخفضة خارج البرامج الوطنية |\n\nلم تُرصد إرشادات جديدة أو محدَّثة من GOLD وGINA وERS وATS وBTS وCHEST وNICE وWHO وAASM وESICM وSCCM والجمعية السعودية لأمراض الصدر في هذه الفترة. ولا تزال إرشادات السل المشتركة بين BTS وBIA وNICE قيد الإعداد.\n\n## أهم التجارب العشوائية\n**sivelestat في ARDS الرئوي الخفيف إلى المتوسط.** Clin Exp Pharmacol Physiol، ديسمبر 2026. التصميم: تجربة عشوائية مزدوجة التعمية مقارنة بالدواء الوهمي بمبادرة الباحثين في 19 مركزًا في الصين (ChiCTR2300068314). المرضى: 146 مريضًا بـ ARDS رئوي المنشأ خلال 72 ساعة من البدء. التدخل: sivelestat وريديًا 0.2 ملغ/كغ/ساعة حتى 7 أيام مقابل دواء وهمي. النتيجة الأولية: التغير النسبي في PaO2/FiO2 حتى اليوم الثامن. النتيجة: 53% مقابل 30% (الفرق المعدل 0.24، 95% CI 0.04–0.44). الحاجة الجديدة للتنفس الاصطناعي الغازي 10.0% مقابل 25.4% (فرق الخطر −15.4 نقطة). القيود: أوقفت مبكرًا للفعالية، فالأثر غالبًا مبالغ فيه؛ نقطة نهاية بديلة؛ لا نتائج للوفيات؛ بلد واحد؛ والدواء غير متاح على نطاق واسع خارج شرق آسيا. *هل تغيّر الممارسة؟* ليس بعد، لكنها تعزز الحاجة إلى تجربة مصممة لقياس الوفيات. PMID 43251762، DOI 10.1111/1440-1681.70179.\n\n**علاج طبيعي موجَّه لاضطراب نمط التنفس في الربو صعب العلاج.** Thorax، ديسمبر 2026. التصميم: تجربة جدوى عشوائية أحادية التعمية. المرضى: 30 بالغًا. التدخل: 12 أسبوعًا من العلاج الطبيعي الفردي مقابل الرعاية المعتادة. النتائج: القبول 86%، والإكمال 100%. مقارنة بالضابط: AQLQ +0.83، وNijmegen −12.9، وDyspnoea-12 −12.5. القيود: صغيرة، تصميم جدوى، بلا نتائج للنوبات. *هل تغيّر الممارسة؟* تدعم تحري اضطراب نمط التنفس (استبيان Nijmegen) في الربو صعب العلاج والإحالة إلى العلاج الطبيعي التنفسي. PMID 43254601، DOI 10.1136/thorax-2026-226094.\n\n**TEMPESTAS: العلاج الثلاثي المحتوي على ICS مقابل موسّعين قصبيين في COPD الشديد مع توسع القصبات.** ERJ Open Res، ديسمبر 2026. تجربة تمهيدية مفتوحة متعددة المراكز؛ سُجّل 23 من 80 مريضًا مخططًا، وقُيّم 16. النتيجة الأولية: الحمل البكتيري في القشع بعد عام. النتيجة: لا فرق (−0.32 log CFU؛ p=0.42). تحسن مجال النشاط في SGRQ مع العلاج الثلاثي. وحدثت حالتا تنويم بالتهاب رئوي كلتاهما مع العلاج الثلاثي لدى مرضى لديهم *Streptococcus*/*Rothia* مرتفعة في البداية. القيود: قوة إحصائية ضعيفة جدًا. *هل تغيّر الممارسة؟* لا، لكن يُستحسن فحص اليوزينيات وميكروبيولوجيا القشع قبل إضافة ICS في تداخل COPD وتوسع القصبات. PMID 43249943، DOI 10.1183/23120541.01039-2026.\n\n**TOP-ILD (52 أسبوعًا)، مرحلة ثانية بذراع واحدة.** ERJ Open Res. تلقى 34 مريضًا بالتليف الرئوي المترقي لم يسبق علاجهم nintedanib وtacrolimus وprednisolone منذ البداية. FVC +1.8% سنويًا، والبقاء 93.9%، والتفاقم الحاد 3%، لكن فشل العلاج بلغ 53.7% (غالبًا بانخفاض DLCO). دون مجموعة ضابطة. *هل تغيّر الممارسة؟* لا؛ تلزم تجربة عشوائية. PMID 43249978.\n\nلم تُنشر تجربة عشوائية تنفسية في NEJM أو Lancet أو JAMA أو AJRCCM في هذه الفترة.\n\n## التحليلات التجميعية والمراجعات المنهجية\n**NAC بجرعة عالية في COPD.** Respir Med، ديسمبر 2026. تحليل تجميعي ثنائي وانحدار تجميعي لثلاث تجارب عشوائية (n=2,094، أغلبهم رجال، 52–104 أسابيع). معدل النوبات السنوي RR 0.76 (95% CI 0.62–0.92)، والعدد اللازم للعلاج 4.48 سنويًا. خطر نوبة واحدة على الأقل RR 0.92. وقصرت مدة النوبات 3.6 أيام. اليقين مرتفع للنتيجة الأولية. القيود: ثلاث تجارب فقط، مع اختلاف الفئات والمدد. *هل يغيّر الممارسة؟* نعم لمرضى مختارين: يدعم الاستخدام الموجَّه إضافةً لدى كثيري النوبات. PMID 43254180، DOI 10.1016/j.rmed.2026.109389.\n\n**بيولوجيات النمط الثاني في COPD اليوزيني تختلف بحسب آلية العمل.** Respir Med، ديسمبر 2026. مراجعة منهجية وتحليل تجميعي وشبكي لسبع تجارب مقارنة بالدواء الوهمي (n=6,479؛ dupilumab وmepolizumab وbenralizumab). النوبات المتوسطة إلى الشديدة RR 0.82 (0.73–0.92)؛ والشديدة RR 0.77؛ وSGRQ −1.7؛ دون فائدة في FEV1 أو الوفيات. بحسب الدواء: dupilumab 0.68، وmepolizumab 0.82، وbenralizumab 0.92 (p للفرق 0.001). وبإضافة RESOLUTE بقيت النتيجة الرئيسية (RR 0.83) لكن أثر النوبات الشديدة فقد دلالته. القيود: مقارنة غير مباشرة؛ واختلاف الفئات في عتبات اليوزينيات وسمات التهاب القصبات المزمن. *هل يغيّر الممارسة؟* يدعم اختيار dupilumab أولًا عند وجود دواعيه. PMID 43240654، DOI 10.1016/j.rmed.2026.109386.\n\n**أنظمة BPaL للسل المقاوم للأدوية.** BMJ Glob Health. مراجعة منهجية لـ 23 دراسة من 15 دولة. نجاح العلاج 77–100% مقابل 59–65% مع الأنظمة الأقدم. الآثار الجانبية شائعة لكنها مرتبطة بالجرعة ويمكن التعامل معها. وانخفضت التكاليف 36–80%. تجميع سردي دون تحليل كمي. تدعم الأنظمة الفموية القصيرة بما يتفق مع WHO. PMID 43240966.\n\n**الإقلاع عن التدخين لدى مرضى السل الرئوي.** Prev Med. تحليل شبكي بايزي لـ 11 تجربة (6,360 بالغًا). تصدّر الإرشاد المكثف مع NRT الترتيب (OR 19.5؛ و11.2 بعد استبعاد تجربة عالية الخطورة للتحيز). اليقين منخفض إلى منخفض جدًا. PMID 43254321.\n\n## دراسات رصدية ذات أثر سريري\n- **clindamycin مع ceftriaxone في CAP مع الإنتان** (CHEST، اليابان، n=156,945، العمر ≥65، ترجيح بالميل): الوفيات داخل المستشفى 22.5% مقابل 18.7% (OR 1.26، 1.18–1.35)؛ أيام أقل بلا مضادات حيوية؛ لا فرق في *C. difficile*. OR 1.60 في الالتهاب غير الاستنشاقي مقابل 1.08 (غير دال) في الاستنشاقي. PMID 43240825.\n- **اكتشاف العامل الممرض في CAP** (Clin Infect Dis، 12 مستشفى أمريكيًا، n=22,268، 2022–2025): عُثر على عامل ممرض في 26% (41% في الحالات الشديدة و24% في غير الشديدة). البكتيريا 28% مقابل 12%. تصدرت Enterobacterales الحالات الشديدة (11%)، وظل SARS-CoV-2 شائعًا في كل درجات الشدة. PMID 43257637.\n- **BNP والتروبونين في PE مع ضغط طبيعي** (تحليل ثانوي لـ PROTECT، CHEST، n=848): cTnI OR 1.98 وBNP OR 2.70 لمسار معقد خلال 30 يومًا. الأحداث 17.6% إذا كان الاثنان إيجابيين مقابل 4.1% إذا كانا سلبيين. AUROC لـ BNP 0.68 مقابل 0.60 لـ cTnI. PMID 43254298.\n- **إعادة تصنيف COPD إلى ACO** (ERJ Open Res، n=428): ذُكرت BDR الإيجابية في أكثر من 80% من رسائل إعادة التصنيف (64% مقابل 24%)؛ وارتفعت جرعات ICS وارتفعت حالات الالتهاب الرئوي من 8 إلى 15. PMID 43225723.\n- **التاريخ الطبيعي لـ BDR في COPD** (OLIN، Thorax، n=420، 15 عامًا): ظهور BDR لدى 13% بعد عامين، و26% بعد 6، و30% بعد 11. ارتبط بانخفاض الوفيات (aHR 0.69) لا بالنوبات. PMID 43258990.\n- **المستبعدون من تجارب لقاح RSV** (ERJ Open Res، أونتاريو، n=2,496): 35% من البالغين المنوَّمين بـ RSV كانوا سيُستبعدون من التجارب، ووفياتهم داخل المستشفى أعلى (9.7% مقابل 5.6%؛ aHR 1.76). PMID 43225732.\n- **treprostinil المستنشق في PH-ILD الشديد** (سجل فرنسي، J Heart Lung Transplant، n=119): انخفاض وسيط في PVR بمقدار 0.56 WU دون تغير في 6MWD أو FVC؛ أضعف من INCREASE لدى مرضى أكثر تقدمًا. PMID 43240728.\n- **عبء الكورتيكوستيرويدات الفموية في الربو** (نيوزيلندا، n=625,450): تلقى 4.7% من مرضى الربو صعب العلاج ≥500 ملغ من OCS خلال 12 شهرًا، بينما لم يتجاوز استخدام البيولوجيات 1% تقريبًا. PMID 43249975.\n- **COMISA** (Ann Am Thorac Soc، 152,487 مريضًا): تتفاعل أعراض الأرق مع OSA في الاكتئاب والألم والنعاس ونقص الأكسجة، ما يدعم مسارات تجمع CBT-I وعلاج OSA. PMID 43245066.\n- **تداخل COPD وOSA بحسب الجنس** (Ann Am Thorac Soc، n=869): لدى الرجال AHI أعلى وفرط انتفاخ وأمراض قلبية وعائية أكثر؛ ولدى النساء ربو وقلق واكتئاب أكثر. PMID 43253238.\n- **التدخين وIPF** (كوريا، n=1,830): ارتبط التدخين السابق بمزيد من التفاقمات الحادة (aHR 0.69 لغير المدخنين)، لا بتسارع انخفاض FVC. PMID 43243782.\n- **nerandomilast في المجموعات اليابانية من FIBRONEER** (Respir Investig): فرق FVC في IPF 102 مل مع 18 ملغ؛ وفي PPF 110 مل مع 9 ملغ. الإسهال 46% مقابل 8%. متسقة مع النتائج العالمية. PMIDs 43254692، 43251412.\n- **فرص الطفولة والربو** (نيويورك، n=57,100 طفل): ارتبطت الفرص المرتفعة بـ 27 زيارة طوارئ أقل لكل 1,000 طفل. PMID 43242746.\n- **نمو وظائف الرئة** (LEAD، النمسا، n=2,814، العمر 6–30): ارتبط قصور النمو بانخفاض الكتلة العضلية وبدء التدخين والتهاب رئوي سابق؛ والتعويض ممكن. PMID 43252854.\n\n## التشخيص والتصوير\n- **قيم مرجعية لـ 129Xe MRI المستقطب** (Ann Am Thorac Soc، 327 شخصًا سليمًا بعمر 5–81 في 11 موقعًا): ترتفع نسبة عيوب التهوية مع العمر وهي أعلى لدى الرجال؛ معادلات مرجعية خاصة بكل طريقة. خطوة نحو الاستخدام السريري. PMID 43245076.\n- **SPACE-BE** (ERJ Open Res، n=200): تتجمع نوبات توسع القصبات في أنماط: غلبة نفث الدم، والالتهاب الجهازي، والزلة الانسدادية، والزلة مع التقيح؛ وللأخير فشل تنفسي 69% ووفيات داخل المستشفى 15%. وتتكرر الأنماط لدى المريض نفسه. PMID 43225776.\n- **البروتيوميات البلازمية وإعادة تشكيل المسالك الهوائية على CT** (Thorax؛ SPIROMICS وMESA Lung وCOPDGene): ارتبط انخفاض SHBG والرينين بسماكة جدار المسالك. للبحث فقط. PMID 43228581.\n\n## الأدوية والأجهزة الجديدة وتنبيهات السلامة\n- لم يُرصد بلاغ سلامة جديد من FDA أو EMA بشأن الأدوية أو الأجهزة التنفسية في 25–31 ديسمبر.\n- **تذكير:** سحب MHRA من الفئة الأولى لتشغيلتين بريطانيتين من Uniphyllin 200 ملغ (theophylline) منذ 18 ديسمبر. اسأل المرضى الذين يحصلون على أدويتهم من المملكة المتحدة.\n- افتتاحية في AJRCCM عن **العلاج بالرذاذ البارد (cryospray)** لالتهاب القصبات المزمن في COPD (Hopkinson، 29 ديسمبر)؛ ولم يُعثر في PubMed على تقرير التجربة المرتبطة بها في هذه الفترة.\n\n## مواضيع للمتابعة\n- تجربة مصممة لقياس الوفيات لـ **sivelestat** في ARDS خارج شرق آسيا.\n- **لقاحات RSV** لدى البالغين من ضعيفي المناعة ومتعددي الأمراض الذين استُبعدوا من تجارب المرحلة الثالثة.\n- هل سيظهر **NAC** في تحديث GOLD القادم خيارًا موجَّهًا.\n- مسارات رعاية **COMISA** التي تجمع CBT-I وPAP.\n- التحقق الاستباقي من تعريف **هدأة الربو لدى الأطفال**.\n\n## المصادر\nجميع البنود مدرجة في قائمة المراجع أدناه، مع أرقام PMID وDOI المتحقق منها في PubMed.\n"
+  },
+  "refs": [
+    {
+      "label": "High-dose N-acetylcysteine in COPD: meta-analysis. Respir Med 2026",
+      "pmid": "43254180",
+      "doi": "10.1016/j.rmed.2026.109389",
+      "url": "https://doi.org/10.1016/j.rmed.2026.109389"
+    },
+    {
+      "label": "Type-2 biologics in eosinophilic COPD differ by mechanism: systematic review and NMA. Respir Med 2026",
+      "pmid": "43240654",
+      "doi": "10.1016/j.rmed.2026.109386",
+      "url": "https://doi.org/10.1016/j.rmed.2026.109386"
+    },
+    {
+      "label": "Sivelestat in mild-to-moderate pulmonary ARDS: RCT. Clin Exp Pharmacol Physiol 2026",
+      "pmid": "43251762",
+      "doi": "10.1111/1440-1681.70179",
+      "url": "https://doi.org/10.1111/1440-1681.70179"
+    },
+    {
+      "label": "Physiotherapy for breathing pattern disorder in difficult-to-treat asthma: RCT. Thorax 2026",
+      "pmid": "43254601",
+      "doi": "10.1136/thorax-2026-226094",
+      "url": "https://doi.org/10.1136/thorax-2026-226094"
+    },
+    {
+      "label": "TEMPESTAS: ICS in severe COPD with bronchiectasis, pilot RCT. ERJ Open Res 2026",
+      "pmid": "43249943",
+      "doi": "10.1183/23120541.01039-2026",
+      "url": "https://doi.org/10.1183/23120541.01039-2026"
+    },
+    {
+      "label": "TOP-ILD: upfront combination therapy in progressive pulmonary fibrosis. ERJ Open Res 2026",
+      "pmid": "43249978",
+      "doi": "10.1183/23120541.01088-2026",
+      "url": "https://doi.org/10.1183/23120541.01088-2026"
+    },
+    {
+      "label": "BPaL-based regimens for drug-resistant TB: systematic review. BMJ Glob Health 2026",
+      "pmid": "43240966",
+      "doi": "10.1136/bmjgh-2025-023049",
+      "url": "https://doi.org/10.1136/bmjgh-2025-023049"
+    },
+    {
+      "label": "Smoking cessation in pulmonary TB: Bayesian network meta-analysis. Prev Med 2026",
+      "pmid": "43254321",
+      "doi": "10.1016/j.ypmed.2026.108760",
+      "url": "https://doi.org/10.1016/j.ypmed.2026.108760"
+    },
+    {
+      "label": "ESCMID/ESOT guidelines on vaccination of adult SOT recipients. Transpl Int 2026",
+      "pmid": "43249628",
+      "doi": "10.3389/ti.2026.17959",
+      "url": "https://doi.org/10.3389/ti.2026.17959"
+    },
+    {
+      "label": "WAO/PeARL/EFA/GAAPP consensus: definition of paediatric asthma remission. World Allergy Organ J 2026",
+      "pmid": "43260716",
+      "doi": "10.1016/j.waojou.2026.101513",
+      "url": "https://doi.org/10.1016/j.waojou.2026.101513"
+    },
+    {
+      "label": "Australia–New Zealand guideline: TDM during TB treatment. Intern Med J 2026",
+      "pmid": "43259526",
+      "doi": "10.1111/imj.70688",
+      "url": "https://doi.org/10.1111/imj.70688"
+    },
+    {
+      "label": "2026 SCAI SHOCK classification expert consensus update. J Soc Cardiovasc Angiogr Interv 2026",
+      "pmid": "43245992",
+      "doi": "10.1016/j.jscai.2026.105736",
+      "url": "https://doi.org/10.1016/j.jscai.2026.105736"
+    },
+    {
+      "label": "PFF working group: updates in familial pulmonary fibrosis. Chest 2026",
+      "pmid": "43254300",
+      "doi": "10.1016/j.chest.2026.12.033",
+      "url": "https://doi.org/10.1016/j.chest.2026.12.033"
+    },
+    {
+      "label": "EPPVDN 2026: post-capillary PH in infants, children and young adults. J Heart Lung Transplant 2026",
+      "pmid": "43245103",
+      "doi": "10.1016/j.healun.2026.01.014",
+      "url": "https://doi.org/10.1016/j.healun.2026.01.014"
+    },
+    {
+      "label": "Ghana GRADE-ADOLOPMENT guideline: self-management support in TB–HIV. Clin Public Health Guidel 2026",
+      "doi": "10.1002/gin2.70102",
+      "url": "https://doi.org/10.1002/gin2.70102"
+    },
+    {
+      "label": "Clindamycin with ceftriaxone in older adults with CAP and sepsis. Chest 2026",
+      "pmid": "43240825",
+      "doi": "10.1016/j.chest.2026.12.021",
+      "url": "https://doi.org/10.1016/j.chest.2026.12.021"
+    },
+    {
+      "label": "Pathogen detection in severe and non-severe CAP. Clin Infect Dis 2026",
+      "pmid": "43257637",
+      "doi": "10.1093/cid/ciag797",
+      "url": "https://doi.org/10.1093/cid/ciag797"
+    },
+    {
+      "label": "PROTECT: BNP and troponin in non-hypotensive PE. Chest 2026",
+      "pmid": "43254298",
+      "doi": "10.1016/j.chest.2026.12.025",
+      "url": "https://doi.org/10.1016/j.chest.2026.12.025"
+    },
+    {
+      "label": "Incident asthma diagnosis in COPD and bronchodilator reversibility. ERJ Open Res 2026",
+      "pmid": "43225723",
+      "doi": "10.1183/23120541.00958-2026",
+      "url": "https://doi.org/10.1183/23120541.00958-2026"
+    },
+    {
+      "label": "OLIN: natural history of bronchodilator response in COPD. Thorax 2026",
+      "pmid": "43258990",
+      "doi": "10.1136/thorax-2026-225508",
+      "url": "https://doi.org/10.1136/thorax-2026-225508"
+    },
+    {
+      "label": "RSV inpatients excluded from vaccine trials, Ontario. ERJ Open Res 2026",
+      "pmid": "43225732",
+      "doi": "10.1183/23120541.00627-2026",
+      "url": "https://doi.org/10.1183/23120541.00627-2026"
+    },
+    {
+      "label": "Inhaled treprostinil in PH-ILD: French real-world data. J Heart Lung Transplant 2026",
+      "pmid": "43240728",
+      "doi": "10.1016/j.healun.2026.12.011",
+      "url": "https://doi.org/10.1016/j.healun.2026.12.011"
+    },
+    {
+      "label": "OCS burden and biologic use in difficult asthma, New Zealand. ERJ Open Res 2026",
+      "pmid": "43249975",
+      "doi": "10.1183/23120541.00830-2026",
+      "url": "https://doi.org/10.1183/23120541.00830-2026"
+    },
+    {
+      "label": "Insomnia symptoms and OSA interactions (COMISA). Ann Am Thorac Soc 2026",
+      "pmid": "43245066",
+      "doi": "10.1093/annalsats/aaoag392",
+      "url": "https://doi.org/10.1093/annalsats/aaoag392"
+    },
+    {
+      "label": "Sex differences in COPD–OSA overlap. Ann Am Thorac Soc 2026",
+      "pmid": "43253238",
+      "doi": "10.1093/annalsats/aaoag378",
+      "url": "https://doi.org/10.1093/annalsats/aaoag378"
+    },
+    {
+      "label": "Smoking, acute exacerbation and mortality in IPF, Korea. Respirology 2026",
+      "pmid": "43243782",
+      "doi": "10.1002/resp.70360",
+      "url": "https://doi.org/10.1002/resp.70360"
+    },
+    {
+      "label": "Nerandomilast in Japanese patients with IPF (FIBRONEER-IPF subgroup). Respir Investig 2026",
+      "pmid": "43254692",
+      "doi": "10.1016/j.resinv.2026.101551",
+      "url": "https://doi.org/10.1016/j.resinv.2026.101551"
+    },
+    {
+      "label": "Nerandomilast in Japanese patients with PPF (FIBRONEER-ILD subset). Respir Investig 2026",
+      "pmid": "43251412",
+      "doi": "10.1016/j.resinv.2026.101552",
+      "url": "https://doi.org/10.1016/j.resinv.2026.101552"
+    },
+    {
+      "label": "Neighbourhood opportunity and paediatric asthma acute care, New York. Ann Am Thorac Soc 2026",
+      "pmid": "43242746",
+      "doi": "10.1093/annalsats/aaoag393",
+      "url": "https://doi.org/10.1093/annalsats/aaoag393"
+    },
+    {
+      "label": "LEAD cohort: lung-function growth failure and catch-up. Respirology 2026",
+      "pmid": "43252854",
+      "doi": "10.1002/resp.70359",
+      "url": "https://doi.org/10.1002/resp.70359"
+    },
+    {
+      "label": "Normal reference values for hyperpolarised 129Xe ventilation MRI. Ann Am Thorac Soc 2026",
+      "pmid": "43245076",
+      "doi": "10.1093/annalsats/aaoag394",
+      "url": "https://doi.org/10.1093/annalsats/aaoag394"
+    },
+    {
+      "label": "SPACE-BE: symptom phenotypes in bronchiectasis exacerbations. ERJ Open Res 2026",
+      "pmid": "43225776",
+      "doi": "10.1183/23120541.01042-2026",
+      "url": "https://doi.org/10.1183/23120541.01042-2026"
+    },
+    {
+      "label": "Plasma proteomics of CT airway measures (SPIROMICS, MESA Lung, COPDGene). Thorax 2026",
+      "pmid": "43228581",
+      "doi": "10.1136/thorax-2026-225407",
+      "url": "https://doi.org/10.1136/thorax-2026-225407"
+    },
+    {
+      "label": "Editorial: Clearing the chest – cryospray therapy for COPD. Am J Respir Crit Care Med 2026",
+      "pmid": "43252590",
+      "doi": "10.1093/ajrccm/aamag683",
+      "url": "https://doi.org/10.1093/ajrccm/aamag683"
+    },
+    {
+      "label": "Editorial: Lessons from the PET trial. Am J Respir Crit Care Med 2026",
+      "pmid": "43242771",
+      "doi": "10.1093/ajrccm/aamag700",
+      "url": "https://doi.org/10.1093/ajrccm/aamag700"
+    },
+    {
+      "label": "Editorial: Reshaping clinical assessment of inspiratory effort. Am J Respir Crit Care Med 2026",
+      "pmid": "43251580",
+      "doi": "10.1093/ajrccm/aamag693",
+      "url": "https://doi.org/10.1093/ajrccm/aamag693"
+    },
+    {
+      "label": "Pivotal psychology and physiology to accelerate ventilator weaning. Am J Respir Crit Care Med 2026",
+      "pmid": "43257553",
+      "doi": "10.1093/ajrccm/aamag692",
+      "url": "https://doi.org/10.1093/ajrccm/aamag692"
+    },
+    {
+      "label": "MHRA: Uniphyllin 200 mg batches recalled (Class 1), 18 Dec 2026 (reminder)",
+      "url": "https://www.gov.uk/government/news/two-batches-of-asthma-medicine-uniphyllin-200-mg-recalled-as-a-precaution"
+    },
+    {
+      "label": "FDA: medical device recalls and early alerts (checked, no new respiratory item 25–31 Dec)",
+      "url": "https://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts"
+    }
+  ]
+}
