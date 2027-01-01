@@ -1,0 +1,528 @@
+{
+  "id": "2027-01-01-monthly",
+  "period": "monthly",
+  "date": "2027-01-01",
+  "range": "2026-12-01 → 2026-12-31",
+  "title": {
+    "en": "Monthly consultant report — December 2026",
+    "ar": "التقرير الشهري للاستشاري — ديسمبر 2026"
+  },
+  "en": {
+    "concise": "## Executive summary\nDecember 2026 was a month of **negative or neutral trials that remove habitual treatments**, plus GOLD and GINA follow-through documents.\n- **PE:** PEITHO-3 (Lancet) — routine reduced-dose alteplase did not improve outcome in intermediate-risk PE and caused more severe bleeding.\n- **Influenza in ICU:** REMAP-CAP (Lancet) — oseltamivir gave no benefit in critically ill patients, with a possible signal of harm; STAR found no gain from adding arbidol.\n- **ARDS:** EIT-guided PEEP did not lower mortality (PET); an IPD analysis questions \"higher PEEP if P/F <200\"; SpO2/FiO2 over-classifies ARDS severity (PRoPERLy-II).\n- **Airway intubation:** ketamine caused more peri-intubation collapse than etomidate.\n- **COPD:** GOLD Science Committee algorithm for **GOLD-1** disease; Cochrane NMA on ICS/LABA vs LABA/LAMA; mepolizumab pooled analysis; high-dose NAC meta-analysis.\n- **Asthma:** GINA 2026 executive summary; first consensus definition of **paediatric remission**.\n- **Bronchoscopy:** RELIANT-2 gives RCT support for robotic bronchoscopy + CBCT for peripheral nodules.\n- **Safety:** MHRA Class 1 recall of two UK **Uniphyllin 200 mg** batches; FDA's most serious recall class for some **Luna G3 APAP** devices.\n\n## Top practice-changing developments\n1. **Intermediate-risk PE:** anticoagulate and monitor; keep reperfusion for decompensation — no routine reduced-dose lysis (PEITHO-3).\n2. **Critically ill influenza:** oseltamivir is no longer an automatic default on organ support; decide case by case (REMAP-CAP).\n3. **Emergency intubation in shock:** prefer etomidate where available.\n4. **ARDS:** titrate PEEP to physiology, not to P/F alone; confirm severity with ABG when SpO2 >97%.\n5. **Mild COPD (GOLD-1):** LAMA if low symptoms; standard pathway if symptomatic or exacerbating; yearly spirometry.\n6. **Peripheral nodules:** robotic bronchoscopy with CBCT, where available, now has head-to-head RCT evidence.\n7. **Theophylline patients:** check for UK Uniphyllin batches 10029464/10029465.\n\n## New and updated guidelines\n| Clinical area | Previous | Latest | What changed | Clinical importance |\n|---|---|---|---|---|\n| Mild COPD (GOLD-1) | GOLD 2026: same ABE pathway at all grades | GOLD Science Committee report (Dec) | GOLD-1 algorithm; LAMA for low symptoms; annual spirometry | High |\n| Asthma | GINA 2025 | GINA 2026 executive summary | Wider AIR options; severe-asthma, biologic and acute-asthma updates | High |\n| Post-COVID ILD | No international consensus | ERS Statement (Dec) | Definition, CT terms, MDD, drugs, follow-up | High |\n| Anticoagulant bleeding / urgent surgery | — | CHEST guideline (22 Dec) | PCC over FFP for VKA; DOAC reversal; restart plan | High |\n| PH with lung disease | Group 3 framing | JRS 2025 guideline (online Dec) | Lung disease across all PH groups; 13 questions | Moderate–high |\n| Paediatric airway clearance | No ERS guideline | ERS guideline (Dec) | ACT in CSLD/bronchiectasis; not in pneumonia | Moderate |\n| Bronchiectasis / home NIV (Germany) | None / 2017 | DGP guidelines (Dec) | New national guidance | Moderate |\n| Trauma ECMO | — | ELSO/AAST 2026 | GRADE consensus | Moderate |\n| Paediatric asthma remission | No definition | WAO/PeARL/EFA/GAAPP consensus | Clinical + lung function + duration; on-treatment remission | Moderate |\n\n## Important RCTs\n- **PEITHO-3** (n=798): 4% vs 5% primary outcome; severe bleeding 6 vs 0.\n- **REMAP-CAP oseltamivir** (n=442): adjusted OR for death ~2.1; open-label.\n- **PET** (n=676): 28-day mortality 30.4% vs 30.0%.\n- **RELIANT-2** (n=440): diagnostic yield 76.1% vs 59.5%.\n- **Cryobiopsy + forceps** (n=330): yield 73.2% vs 56.1%, more bleeding.\n- **AD109** (pooled phase 3, n=1,299): AHI −4.0/h vs placebo; 25% stopped for AEs.\n- **PSV vs T-piece SBT** (post hoc, n=1,610): early extubation 66.0% vs 59.7%.\n- **Sivelestat** (n=146, China): better oxygenation, fewer intubations; stopped early, surrogate endpoint.\n\n## Meta-analyses and systematic reviews\n- Cochrane COPD NMA: similar exacerbations ICS/LABA vs LABA/LAMA; mortality–pneumonia trade-off.\n- Gut decontamination in ventilated patients: mortality RR 0.92.\n- Steroids in CAP: benefit confined to severe CAP.\n- High-dose NAC in COPD: exacerbations RR 0.76.\n- Catheter-directed thrombolysis in intermediate-risk PE: no proven survival benefit.\n- Oral morphine for COPD breathlessness: no meaningful benefit.\n\n## Diagnostics and imaging\n- SpO2/FiO2 systematically shifts patients to more severe ARDS classes.\n- Bedside judgement of inspiratory effort is poor; P0.1 performs better.\n- BNP and troponin add independent prognostic value in normotensive PE.\n- Bronchodilator response in COPD changes over time (OLIN).\n\n## New drugs, devices and safety alerts\n- MHRA Class 1 recall: Uniphyllin 200 mg (UK batches 10029464, 10029465).\n- FDA: Luna G3 APAP firmware fault — continue therapy until replaced.\n- EMA CHMP (Dec): positive opinions for taletrectinib (ROS1+ NSCLC) and an mRNA influenza vaccine.\n- EU extension of clesrovimab (Enflonsia) to second-season RSV protection (16 Dec; industry source).\n- Retraction: meta-analysis of focused echocardiography for PE (Eur J Emerg Med).\n\n## Topics to watch\n- Antiviral policy for severe influenza this season; PEITHO-3 long-term data; SpO2/FiO2 use under the global ARDS definition; GOLD 2027 and GINA 2026 implementation; ERS Congress 2027 abstract deadline 4 Feb 2027.\n\n## Sources\nKey sources: PEITHO-3 (PMID 43186684), REMAP-CAP oseltamivir (PMID 43198583), PET (PMID 43167983), GOLD-1 report (PMID 43154164), GINA 2026 summary (PMID 43162116), ERS post-COVID ILD (PMID 43166925), RELIANT-2 (PMID 43223651), Cochrane COPD NMA (PMID 43203273), MHRA Uniphyllin recall. Full list in the extended version.",
+    "extended": "## Executive summary\nDecember 2026 was dominated by **well-designed trials that took treatments away rather than adding them**. PEITHO-3 removed routine reduced-dose thrombolysis from intermediate-risk PE, REMAP-CAP questioned oseltamivir in critically ill influenza, and PET found no mortality benefit from EIT-guided PEEP in ARDS. An individual-patient analysis also weakened the habit of \"higher PEEP if P/F <200\". On the guideline side, GOLD published a dedicated algorithm for **GOLD-1 (mild) COPD**, GINA issued its **2026 executive summary**, ERS delivered a **post-COVID ILD statement** and a **paediatric airway-clearance guideline**, JRS published its guideline on **PH with lung disease**, and CHEST issued a guideline on **bleeding on anticoagulants**. Interventional pulmonology gained the first head-to-head RCT support for **robotic bronchoscopy with cone-beam CT** (RELIANT-2). Safety news centred on an MHRA **Class 1 recall of Uniphyllin 200 mg** batches and FDA's most serious recall class for some **Luna G3 APAP** devices.\n\nWeeks 1–4 were reported in the weekly briefings; this report consolidates them and adds the last week of the month (25–31 Dec), which was quiet for the major societies.\n\n## Top practice-changing developments\n1. **Intermediate-risk PE — no routine reduced-dose alteplase (PEITHO-3).** Anticoagulate, monitor closely (BNP *and* troponin add separate prognostic value), and keep systemic or catheter reperfusion for haemodynamic decompensation. A CHEST meta-analysis does not support routine catheter-directed thrombolysis either.\n2. **Critically ill influenza — oseltamivir is not an automatic default (REMAP-CAP).** The result applies to patients on organ support; it does not apply to ward patients or outpatients. UK bodies (ICS vs UKHSA) currently differ; decide case by case and follow local policy until guidance is revised. Adding arbidol (STAR) did not help.\n3. **Emergency intubation in shock — prefer etomidate.** Ketamine caused more peri-intubation cardiovascular collapse (24.1% vs 17.5%) and a lower dose did not remove the excess.\n4. **ARDS — physiology over thresholds.** No routine EIT-guided PEEP; do not raise PEEP solely because P/F <200; use SpO2/FiO2 as a screening tool only, titrate SpO2 ≤97% before using it, and confirm severity with ABG.\n5. **Mild COPD is not benign (GOLD-1 report).** Smoking cessation and vaccines for all; LAMA for low-symptom patients; standard GOLD pathway if symptomatic or exacerbating; repeat spirometry yearly.\n6. **COPD triple therapy — eosinophils guide ICS.** Keep full ICS when eosinophils ≥300/µL; consider anti-IL-5 (mepolizumab) in frequent eosinophilic exacerbators; high-dose NAC (≥1,200 mg/day) is a reasonable add-on in selected frequent exacerbators.\n7. **Peripheral nodules — bronchoscopy-first where robotic/CBCT platforms exist.** RELIANT-2 and a December meta-analysis show similar or better yield than CT-guided biopsy with far fewer pneumothoraces.\n8. **Theophylline — check the batch.** UK Uniphyllin 200 mg batches 10029464 and 10029465 release too fast; continue the drug, arrange urgent replacement and watch for toxicity. Relevant for patients who obtained UK supply.\n\n## New and updated guidelines\n| Clinical area | Previous | Latest | What changed | Clinical importance |\n|---|---|---|---|---|\n| Mild COPD (GOLD-1) | GOLD 2026: same ABE pathway at all grades | GOLD Science Committee report, Lancet Respir Med (Dec 2026) | Dedicated GOLD-1 algorithm; LAMA when symptoms are low; annual spirometry | High |\n| Asthma | GINA 2025 | GINA 2026 executive summary (Respirology, Dec) | Wider anti-inflammatory reliever options; revised severe-asthma, biologic and acute-asthma guidance | High |\n| Post-COVID ILD | No international consensus | ERS Statement (ERJ, Dec) | Ten questions: definition, CT terminology, MDD, drug therapy, follow-up | High |\n| Bleeding / urgent surgery on oral anticoagulants | No CHEST guideline | CHEST guideline (22 Dec) | 7 conditional recs: 4F-PCC over FFP for VKA; DOAC-specific reversal; structured restart | High (VTE/PE practice) |\n| Acute PE (US) | ESC 2019 risk classes | AHA/ACC 2026 A–E categories (practical summary, early Dec) | Finer severity tiers; PERT for C/D; early follow-up | High |\n| PH with lung disease | \"Group 3\" framing | JRS 2025 guideline (online 19 Dec) | Lung disease considered across all PH groups; 13 clinical questions | Moderate–high |\n| Paediatric airway clearance (non-CF) | No ERS guideline | ERS guideline (Dec) | Offer ACT in CSLD and bronchiectasis; exercise does not replace it; not for healthy children with pneumonia | Moderate |\n| Adult bronchiectasis (Germany) | No German guideline | DGP guideline (Dec) | Aetiology work-up, airway clearance, long-term therapy, exacerbations | Moderate |\n| Long-term home NIV (Germany) | 2017 edition | Updated national guideline (Dec) | New treatment pathways; revised end-of-life section | Moderate |\n| Ventilated patient assessment | — | AARC guideline (Dec) | Dyspnoea, dyssynchrony, waveforms, alarms | Moderate |\n| Trauma ECMO | — | ELSO/AAST 2026 guideline | GRADE consensus on indications and conduct | Moderate |\n| Leg movements on PSG | 2016 standards | 2026 international standards | Scoring separated from classification; PLMI with and without respiratory events | Moderate (sleep labs) |\n| Adult CAP / chronic cough (China) | CTS 2016 / cough 2021 | CTS 2026 / cough 2026 | Molecular diagnostics, new empiric regimens; cough reflex sensitivity | Moderate |\n| Vaccination in SOT recipients | Earlier ESCMID guidance | ESCMID/ESOT guideline (Dec) | 43 recs on 24 vaccines; adjuvanted and repeat doses; timing after transplant | Moderate (lung transplant) |\n| Cardiogenic/RV shock staging | SCAI 2022 | SCAI SHOCK 2026 update | Hypoperfusion separates B from C; RV-predominant and mixed shock | Moderate (high-risk PE) |\n| Paediatric asthma remission | No definition | WAO/PeARL/EFA/GAAPP eDelphi consensus | Clinical, lung-function and duration components; on-treatment remission accepted | Moderate |\n| TB therapeutic drug monitoring | No ANZ guideline | ASID/ACTnet consensus (Intern Med J) | Indications, PK/PD targets, sampling strategies | Moderate |\n| HNS for OSA (UK) | No service standard | UK expert consensus (early Dec) | Patient selection, service set-up, follow-up | Low–moderate |\n\n## Important RCTs\n\n**PEITHO-3 — reduced-dose alteplase in intermediate-high-risk PE.** *Lancet*, Dec 2026. Multinational double-blind RCT, n=798 normotensive PE with RV dysfunction and positive troponin. Reduced-dose alteplase + heparin vs placebo + heparin. Primary composite (death, haemodynamic decompensation or recurrent PE at 30 days): 4% vs 5% (OR 0.69, 95% CI 0.34–1.38). Severe bleeding 6 vs 0, including 2 intracranial. Limitations: low event rate; possible benefit under 75 years is exploratory. *Does it change practice?* **Yes** — no routine lysis; reserve reperfusion for decompensation. PMID 43186684.\n\n**REMAP-CAP — oseltamivir in critically ill influenza.** *Lancet*, Dec 2026. Adaptive platform RCT, open-label, n=442 ICU patients with influenza on organ support. Oseltamivir (5 or 10 days) vs no oseltamivir. 90-day mortality 19–20% vs 14%; adjusted OR for death 2.13 (5 days) and 2.17 (10 days). Limitations: open-label, few deaths, wide uncertainty; later presentation than outpatient trials. *Does it change practice?* **Partly** — removes automatic use on organ support; does not apply to ward or outpatient care. PMID 43198583.\n\n**PET — EIT-guided PEEP in ARDS.** *AJRCCM*, Dec 2026. RCT, n=676 moderate–severe ARDS. EIT-guided PEEP vs PEEP/FiO2 table. 28-day mortality 30.4% vs 30.0%. *Does it change practice?* **Yes, negatively** — no case for routine EIT-guided PEEP. PMID 43167983.\n\n**Ketamine vs etomidate for emergency intubation (RSI trial secondary analysis).** *AJRCCM*, Dec 2026. Peri-intubation cardiovascular collapse 24.1% vs 17.5%; lower ketamine doses did not remove the excess. Limitations: secondary analysis. *Does it change practice?* **Yes** — prefer etomidate in shock where available. PMID 43167986.\n\n**RELIANT-2 — robotic bronchoscopy + CBCT vs EM navigation + tomosynthesis.** *ERJ*, Dec 2026. RCT, n=440 peripheral pulmonary lesions. Diagnostic yield 76.1% vs 59.5% (aOR 2.13); pneumothorax 1 vs 7. Limitations: platform availability, operator expertise, industry-linked technology. *Does it change practice?* **Yes, where equipment exists.** PMID 43223651.\n\n**Cryobiopsy + forceps during ultrathin bronchoscopy.** *ERJ*, Dec 2026. RCT, n=330. Yield 73.2% vs 56.1%; grade 2 bleeding 42% vs 6%. *Does it change practice?* Consider in selected lesions with bleeding-control readiness. PMID 43205940.\n\n**PSV vs T-piece SBT in high-risk patients.** *CHEST*, Dec 2026. Post hoc analysis of an RCT, n=1,610. Early successful extubation 66.0% vs 59.7%; reintubation 15.3% vs 14.1%. *Does it change practice?* A 30-min PSV SBT is a reasonable default. PMID 43154276.\n\n**Post-extubation HFNC/CPAP vs oxygen in trauma ICU.** *CHEST*, Dec 2026. RCT, n=453 lower-risk patients. Reintubation 6.7% (oxygen), 6.5% (CPAP), 9.9% (HFNC). *Does it change practice?* No routine HFNC/CPAP in low-risk trauma extubation. PMID 43139269.\n\n**AD109 (aroxybutynin + atomoxetine) for OSA.** *AJRCCM*, Dec 2026. Pooled phase 3 RCTs, n=1,299. AHI −4.0 events/h vs placebo; ~25% stopped for adverse events. *Does it change practice?* Not yet — modest effect, tolerability concerns; regulatory path pending. PMID 43207291.\n\n**Mepolizumab in COPD — pooled METREX/METREO/MATINEE.** *Lancet Respir Med*, Dec 2026. Exacerbation reductions of 19–28% across eosinophil thresholds. *Does it change practice?* Supports anti-IL-5 in frequent eosinophilic exacerbators on triple therapy. PMID 43227953.\n\n**Other December trials:** STAR — arbidol + oseltamivir in severe influenza, no benefit (n=200; PMID 43211831). MUCACT — nebulised 7% saline, no CAT benefit, exacerbations HR 0.63, underpowered (n=206 of 860; PMID 43189819). PRACTICE — BPA + riociguat lowered PVR more than riociguat alone in CTEPH, with more haemoptysis/lung injury (PMID 43150079). Sivelestat in mild–moderate pulmonary ARDS — relative P/F gain 53% vs 30%, new invasive ventilation 10.0% vs 25.4%; stopped early, surrogate endpoint (n=146; PMID 43251762). SCD-CARRE (NEJM) — monthly red-cell exchange in sickle cell disease with PH or CKD, rate ratio 0.66 for emergency visits or death (PMID 43183201). ALIKE — lung transplant immunosuppression, renal endpoint negative (PMID 43223650). SPHERe — remote PH rehabilitation, no walk-distance gain (PMID 43225722). TEMPESTAS pilot — triple vs dual therapy in COPD–bronchiectasis, no sputum bacterial-load difference, underpowered (PMID 43249943). Breathing-pattern-disorder physiotherapy in difficult asthma — feasibility RCT, AQLQ +0.83 (n=30; PMID 43254601).\n\n**Thoracic oncology (for MDT awareness):** ARTEMIS-008 — B7-H3 ADC in relapsed SCLC, OS 18.5 vs 10.3 months, ILD 12% (PMID 43112883); REVOL858R — negative vs upfront osimertinib (PMID 43126165); SYNSTAR01 — EGFR ADC after TKI failure, PFS HR 0.36 (PMID 43139048); SOHO-01 — sevabertinib in HER2-mutant NSCLC (NEJM; PMID 43198042). Pulmonologists should expect more drug-induced ILD referrals with ADCs.\n\n## Meta-analyses and systematic reviews\n- **Cochrane NMA, ICS/LABA vs LABA/LAMA in COPD (89 RCTs):** similar exacerbation rates; in high-risk patients mortality RR 1.35 with LABA/LAMA vs pneumonia RR 1.61 with ICS/LABA. PMID 43203273.\n- **Selective digestive decontamination (39 RCTs):** hospital mortality RR 0.92, VAP RR 0.44; benefit driven by regimens with IV antibiotics. PMID 43199739.\n- **Lower vs higher blood-pressure targets (38 RCTs):** mortality 10.6% vs 11.6% (OR 0.88). PMID 43166676.\n- **Corticosteroids in CAP (13 RCTs):** mortality RR 0.65 overall, benefit confined to severe CAP (RR 0.73); more hyperglycaemia. PMID 43154674.\n- **Catheter-directed thrombolysis in intermediate-risk PE:** fewer decompensations, no proven survival benefit. PMID 43228260.\n- **High-dose NAC in COPD (3 RCTs, n=2,094):** exacerbation RR 0.76 (0.62–0.92); larger benefit in frequent exacerbators on ICS. PMID 43254180.\n- **Type-2 biologics in eosinophilic COPD (7 RCTs, n=6,479):** exacerbations RR 0.82; dupilumab 0.68, mepolizumab 0.82, benralizumab 0.92. DOI 10.1016/j.rmed.2026.109386.\n- **Oral morphine for chronic breathlessness in COPD (8 RCTs):** MD −0.18 on 0–10 scale; no meaningful benefit. PMID 43225245.\n- **RSV vaccines in adults ≥60:** protection persists into a second season (~56%). PMID 43205423.\n- **Asthma biologics and remission:** OR 1.99, but 15–20% remit on placebo (PMID 43198971). Biologic withdrawal: 38% exacerbated within 12 months (PMID 43147152). Maintenance oral steroids: small, uncertain benefit and clear harm (PMID 43211879).\n- **PM2.5 and fibrotic ILD:** more incident disease, exacerbations and mortality. PMID 43220757.\n- **Robotic/navigational bronchoscopy vs CT-guided biopsy:** yield 87% vs 84%, pneumothorax ~3.5% vs ~26% (observational). PMID 43120858.\n- **ADC-related ILD:** 6% overall, ~11% with trastuzumab deruxtecan. PMID 43139330.\n- **BPaL-based DR-TB regimens (23 studies):** success 77–100%, costs down 36–80% (narrative synthesis). DOI 10.1136/bmjgh-2025-023049.\n\n## Diagnostics and imaging\n- **SpO2/FiO2 in ARDS:** PRoPERLy-II (n=2,578, Thorax) and an AJRCCM study show systematic shift toward more severe classes; use as screening, confirm with ABG. PMIDs 43234597, 43207332.\n- **Inspiratory effort:** clinicians' bedside judgement was correct in only 60% and 36% of patients; P0.1 performed better. PMID 43168452.\n- **Oximetry bias in darker skin** may cause missed hypopneas on PSG. PMID 43207326.\n- **PE prognosis (PROTECT, n=848):** BNP and troponin agree poorly (kappa 0.23); events 17.6% if both positive vs 4.1% if both negative. PMID 43254298.\n- **Mild COPD detection:** pre-bronchodilator simplified spirometry AUROC 0.95–0.98. PMID 43132438.\n- **Incidental nodules (VA):** Brock was the only well-calibrated model; one in four cancers arose outside the index nodule. PMID 43143174.\n- **Bronchodilator response is dynamic (OLIN, 15 years):** 30% developed BDR by 11 years; incident BDR linked to lower mortality (HR 0.69). PMID 43258990.\n- **CAP microbiology (n=22,268):** pathogen found in only 26%; Enterobacterales led in severe CAP. PMID 43257637. Adding clindamycin to ceftriaxone in older adults with non-aspiration CAP was linked to higher mortality (observational; DOI 10.1016/j.chest.2026.12.021).\n\n## New drugs, devices and safety alerts\n- **MHRA Class 1 recall (18 Dec): Uniphyllin 200 mg** (theophylline), UK batches 10029464 and 10029465 — too-rapid release; five reports, two fatal, causality not shown.\n- **FDA: Luna G3 APAP (LG3600)** firmware fault that can shut the device down — most serious recall class; patients should continue therapy until the device is corrected or replaced.\n- **EMA CHMP (7–10 Dec):** positive opinions for taletrectinib (ROS1+ NSCLC) and an mRNA influenza vaccine.\n- **Clesrovimab (Enflonsia):** European Commission extension (16 Dec) to children up to 24 months who remain vulnerable in their second RSV season (reported via an industry year-in-review; manufacturer release not independently read).\n- **Budesonide/glycopyrronium/formoterol (Breztri):** approved in China for asthma maintenance (≥12 years) in December (industry source).\n- **FDA novel approvals:** no new respiratory drug approval identified in December on the FDA list.\n- **Drug-induced ILD:** trastuzumab deruxtecan ILD 11.7% in a French cohort of 600 (9% of cases fatal); B7-H3 ADC ILD 12% (ARTEMIS-008).\n- **Retraction:** meta-analysis of focused transthoracic echocardiography for diagnosing PE (Eur J Emerg Med) — do not use its accuracy figures. PMID 43233421.\n\n## Topics to watch\n- Revised UK and international antiviral guidance for critically ill influenza after REMAP-CAP.\n- PEITHO-3 six-month and two-year outcomes, and the age interaction.\n- How the global ARDS definition will handle SpO2/FiO2 misclassification.\n- Nerandomilast: Japanese FIBRONEER subgroups consistent with global results (IPF FVC difference 102 mL); watch regional approvals.\n- Phase 3 COPD programmes: AIRWARD (verducatib) and ENHANCE-3 (ensifentrine).\n- COMISA as a distinct phenotype requiring combined CBT-I and OSA care.\n- ERS Congress 2027 (Milan) abstract deadline: **4 Feb 2027**.\n\n## Trends of the month\nDecember's clearest trend is **de-implementation**: large, rigorous trials (PEITHO-3, REMAP-CAP, PET) and meta-analyses (catheter-directed lysis, oral morphine) argued against reflex use of thrombolysis, antivirals on organ support, device-guided PEEP and opioids for breathlessness. A second trend is **precision over thresholds** — eosinophil-guided ICS and biologics in COPD, physiology-guided PEEP rather than P/F cut-offs, and caution with SpO2/FiO2 surrogates and oximetry bias. Third, **mild and early disease** received attention (GOLD-1 algorithm, dynamic bronchodilator response, paediatric remission definition). Finally, **interventional pulmonology** matured from observational to randomised evidence (RELIANT-2, cryobiopsy RCT), while **oncology ADCs** created a growing drug-induced ILD workload for respiratory physicians. The Saudi Thoracic Society, NICE, BTS, ATS and AASM issued no new major respiratory guidance in December.\n\n## Sources\n- [GOLD Science Committee — COPD with mild airflow obstruction (GOLD-1). Lancet Respir Med 2026](https://pubmed.ncbi.nlm.nih.gov/43154164/) — PMID 43154164 · DOI 10.1016/S2213-2600(26)00319-X\n- [GINA 2026: executive summary and key changes. Respirology 2026](https://pubmed.ncbi.nlm.nih.gov/43162116/) — PMID 43162116 · DOI 10.1002/resp.70343\n- [ERS Statement on post-COVID ILD. Eur Respir J 2026](https://pubmed.ncbi.nlm.nih.gov/43166925/) — PMID 43166925 · DOI 10.1183/13993003.00172-2026\n- [ERS guideline: airway clearance in children (CSLD, bronchiectasis, pneumonia). Eur Respir J 2026](https://pubmed.ncbi.nlm.nih.gov/43205944/) — PMID 43205944 · DOI 10.1183/13993003.01724-2026\n- [JRS 2025 guideline: PH with lung disease. Respir Investig 2026](https://pubmed.ncbi.nlm.nih.gov/43216298/) — PMID 43216298 · DOI 10.1016/j.resinv.2026.101538\n- [CHEST guideline: serious bleeding and urgent surgery on oral anticoagulants. CHEST 2026](https://pubmed.ncbi.nlm.nih.gov/43228259/) — PMID 43228259 · DOI 10.1016/j.chest.2026.11.048\n- [2026 international standards for leg-movement scoring on PSG. Sleep Med 2026](https://pubmed.ncbi.nlm.nih.gov/43216454/) — PMID 43216454 · DOI 10.1016/j.sleep.2026.109429\n- [German guideline on adult bronchiectasis. Respiration 2026](https://pubmed.ncbi.nlm.nih.gov/43194622/) — PMID 43194622 · DOI 10.1159/000551643\n- [German guideline on long-term NIV. Respiration 2026](https://pubmed.ncbi.nlm.nih.gov/43194623/) — PMID 43194623 · DOI 10.1159/000546843\n- [AARC guideline on patient-ventilator assessment. Respir Care 2026](https://pubmed.ncbi.nlm.nih.gov/43202389/) — PMID 43202389 · DOI 10.1177/19433654261502533\n- [ELSO/AAST guideline on ECMO in trauma. J Trauma Acute Care Surg 2026](https://pubmed.ncbi.nlm.nih.gov/43191224/) — PMID 43191224 · DOI 10.1097/TA.0000000000005245\n- [Chinese Thoracic Society 2026 adult CAP guideline](https://pubmed.ncbi.nlm.nih.gov/43144860/) — PMID 43144860 · DOI 10.3760/cma.j.cn112147-20260930-00594\n- [Chinese national cough guideline 2026](https://pubmed.ncbi.nlm.nih.gov/43144861/) — PMID 43144861 · DOI 10.3760/cma.j.cn112147-20260820-00492\n- [Delphi: procedural success for catheter-directed therapy in PE. Cardiovasc Intervent Radiol 2026](https://pubmed.ncbi.nlm.nih.gov/43155209/) — PMID 43155209 · DOI 10.1007/s00270-026-04718-7\n- [2026 guideline updates for acute pulmonary embolism (AHA/ACC summary). Am J Emerg Med 2026](https://pubmed.ncbi.nlm.nih.gov/43125917/) — PMID 43125917 · DOI 10.1016/j.ajem.2026.11.033\n- [UK expert consensus — hypoglossal nerve stimulation for OSA. J Laryngol Otol 2026](https://pubmed.ncbi.nlm.nih.gov/43107791/) — PMID 43107791 · DOI 10.1017/S0022215126106239\n- [ESCMID/ESOT guideline: vaccination of adult solid organ transplant recipients. Transpl Int 2026](https://pubmed.ncbi.nlm.nih.gov/43249628/) — PMID 43249628 · DOI 10.3389/ti.2026.17959\n- [SCAI SHOCK classification 2026 expert consensus update. J Soc Cardiovasc Angiogr Interv 2026](https://pubmed.ncbi.nlm.nih.gov/43245992/) — PMID 43245992 · DOI 10.1016/j.jscai.2026.105736\n- [WAO/PeARL/EFA/GAAPP consensus: definition of paediatric asthma remission. World Allergy Organ J 2026](https://pubmed.ncbi.nlm.nih.gov/43260716/) — PMID 43260716 · DOI 10.1016/j.waojou.2026.101513\n- [Australia–New Zealand consensus guideline: TB therapeutic drug monitoring. Intern Med J 2026](https://pubmed.ncbi.nlm.nih.gov/43259526/) — PMID 43259526 · DOI 10.1111/imj.70688\n- [ISTH SSC: multigene panels for inherited thrombophilia in VTE. J Thromb Haemost 2026](https://pubmed.ncbi.nlm.nih.gov/43234159/) — PMID 43234159 · DOI 10.1016/j.jtha.2026.12.005\n- [Pulmonary Fibrosis Foundation working group: updates in familial pulmonary fibrosis. CHEST 2026](https://pubmed.ncbi.nlm.nih.gov/43254300/) — PMID 43254300 · DOI 10.1016/j.chest.2026.12.033\n- [Summit report: corticosteroids in septic shock, CAP and ARDS. AJRCCM 2026](https://pubmed.ncbi.nlm.nih.gov/43209816/) — PMID 43209816 · DOI 10.1093/ajrccm/aamag680\n- [PEITHO-3: reduced-dose alteplase in intermediate-risk PE. Lancet 2026](https://pubmed.ncbi.nlm.nih.gov/43186684/) — PMID 43186684 · DOI 10.1016/S0140-6736(26)02412-8\n- [REMAP-CAP: oseltamivir in critically ill influenza. Lancet 2026](https://pubmed.ncbi.nlm.nih.gov/43198583/) — PMID 43198583 · DOI 10.1016/S0140-6736(26)02249-X\n- [PET: EIT-guided PEEP in ARDS. Am J Respir Crit Care Med 2026](https://pubmed.ncbi.nlm.nih.gov/43167983/) — PMID 43167983 · DOI 10.1093/ajrccm/aamag668\n- [Ketamine vs etomidate for emergency intubation (RSI secondary analysis). Am J Respir Crit Care Med 2026](https://pubmed.ncbi.nlm.nih.gov/43167986/) — PMID 43167986 · DOI 10.1093/ajrccm/aamag666\n- [Heterogeneity of treatment effect of high PEEP in ARDS (IPD, 6 RCTs). Am J Respir Crit Care Med 2026](https://pubmed.ncbi.nlm.nih.gov/43161986/) — PMID 43161986 · DOI 10.1093/ajrccm/aamag664\n- [PSV vs T-piece SBT in high-risk patients. CHEST 2026](https://pubmed.ncbi.nlm.nih.gov/43154276/) — PMID 43154276 · DOI 10.1016/j.chest.2026.11.041\n- [Post-extubation HFNC/CPAP vs oxygen in trauma ICU — RCT. CHEST 2026](https://pubmed.ncbi.nlm.nih.gov/43139269/) — PMID 43139269 · DOI 10.1016/j.chest.2026.11.036\n- [RELIANT-2: robotic vs electromagnetic bronchoscopy RCT. Eur Respir J 2026](https://pubmed.ncbi.nlm.nih.gov/43223651/) — PMID 43223651 · DOI 10.1183/13993003.00565-2026\n- [Cryobiopsy + forceps during ultrathin bronchoscopy RCT. Eur Respir J 2026](https://pubmed.ncbi.nlm.nih.gov/43205940/) — PMID 43205940 · DOI 10.1183/13993003.00801-2026\n- [Mepolizumab in COPD: pooled METREX/METREO/MATINEE. Lancet Respir Med 2026](https://pubmed.ncbi.nlm.nih.gov/43227953/) — PMID 43227953 · DOI 10.1016/S2213-2600(26)00348-6\n- [STAR: arbidol plus oseltamivir in severe influenza. Clin Microbiol Infect 2026](https://pubmed.ncbi.nlm.nih.gov/43211831/) — PMID 43211831 · DOI 10.1016/j.cmi.2026.11.043\n- [AD109 for OSA: pooled phase 3 RCTs. AJRCCM 2026](https://pubmed.ncbi.nlm.nih.gov/43207291/) — PMID 43207291 · DOI 10.1093/ajrccm/aamag651\n- [MUCACT: nebulised 7% saline vs carbocisteine in COPD. ERJ Open Res 2026](https://pubmed.ncbi.nlm.nih.gov/43189819/) — PMID 43189819 · DOI 10.1183/23120541.00753-2026\n- [SCD-CARRE: red-cell exchange in high-risk sickle cell disease. N Engl J Med 2026](https://pubmed.ncbi.nlm.nih.gov/43183201/) — PMID 43183201 · DOI 10.1056/NEJMoa2606549\n- [PRACTICE: BPA + riociguat vs riociguat in inoperable CTEPH. Respir Res 2026](https://pubmed.ncbi.nlm.nih.gov/43150079/) — PMID 43150079 · DOI 10.1186/s12931-026-03842-9\n- [Sivelestat in mild-to-moderate pulmonary ARDS — RCT. Clin Exp Pharmacol Physiol 2026](https://pubmed.ncbi.nlm.nih.gov/43251762/) — PMID 43251762 · DOI 10.1111/1440-1681.70179\n- [ALIKE: everolimus/low-dose tacrolimus after lung transplant. Eur Respir J 2026](https://pubmed.ncbi.nlm.nih.gov/43223650/) — PMID 43223650 · DOI 10.1183/13993003.00766-2026\n- [SPHERe: remote rehabilitation in PH RCT. ERJ Open Res 2026](https://pubmed.ncbi.nlm.nih.gov/43225722/) — PMID 43225722 · DOI 10.1183/23120541.00384-2026\n- [TEMPESTAS pilot RCT: triple vs dual bronchodilator in COPD–bronchiectasis. ERJ Open Res 2026](https://pubmed.ncbi.nlm.nih.gov/43249943/) — PMID 43249943 · DOI 10.1183/23120541.01039-2026\n- [Breathing pattern disorder physiotherapy in difficult asthma — feasibility RCT. Thorax 2026](https://pubmed.ncbi.nlm.nih.gov/43254601/) — PMID 43254601 · DOI 10.1136/thorax-2026-226094\n- [Budesonide dose reduction in BGF triple therapy RCT. Pak J Pharm Sci 2026](https://pubmed.ncbi.nlm.nih.gov/43219935/) — PMID 43219935 · DOI 10.36721/PJPS/2026.40.16412.1\n- [REVOL858R — erlotinib+ramucirumab then osimertinib vs upfront osimertinib. Lancet Respir Med 2026](https://pubmed.ncbi.nlm.nih.gov/43126165/) — PMID 43126165 · DOI 10.1016/S2213-2600(26)00321-8\n- [ARTEMIS-008 — risvutatug rezetecan vs topotecan, relapsed SCLC. Lancet 2026](https://pubmed.ncbi.nlm.nih.gov/43112883/) — PMID 43112883 · DOI 10.1016/S0140-6736(26)02194-X\n- [SYNSTAR01: SYS6010 vs chemotherapy after EGFR-TKI failure. Lancet 2026](https://pubmed.ncbi.nlm.nih.gov/43139048/) — PMID 43139048 · DOI 10.1016/S0140-6736(26)02337-8\n- [SOHO-01: sevabertinib in HER2-mutant NSCLC. N Engl J Med 2026](https://pubmed.ncbi.nlm.nih.gov/43198042/) — PMID 43198042 · DOI 10.1056/NEJMoa2612603\n- [ICS/LABA vs LABA/LAMA in COPD: network meta-analysis. Cochrane Database Syst Rev 2026](https://pubmed.ncbi.nlm.nih.gov/43203273/) — PMID 43203273 · DOI 10.1002/14651858.CD015997.pub2\n- [Gut decontamination in ventilated patients: meta-analysis. Can J Anaesth 2026](https://pubmed.ncbi.nlm.nih.gov/43199739/) — PMID 43199739 · DOI 10.1007/s12630-026-03245-w\n- [Lower vs higher blood-pressure targets: meta-analysis. Anaesth Crit Care Pain Med 2026](https://pubmed.ncbi.nlm.nih.gov/43166676/) — PMID 43166676 · DOI 10.1016/j.accpm.2026.102018\n- [Corticosteroids in CAP — meta-analysis of 13 RCTs. Zhonghua Wei Zhong Bing Ji Jiu Yi Xue 2026](https://pubmed.ncbi.nlm.nih.gov/43154674/) — PMID 43154674 · DOI 10.3760/cma.j.cn121430-20260331-00149\n- [Catheter-directed thrombolysis in intermediate-risk PE: meta-analysis. CHEST 2026](https://pubmed.ncbi.nlm.nih.gov/43228260/) — PMID 43228260 · DOI 10.1016/j.chest.2026.12.016\n- [High-dose N-acetylcysteine in COPD — meta-analysis of 3 RCTs. Respir Med 2026](https://pubmed.ncbi.nlm.nih.gov/43254180/) — PMID 43254180 · DOI 10.1016/j.rmed.2026.109389\n- [Type-2 biologics in eosinophilic COPD — meta-analysis of 7 RCTs. Respir Med 2026](https://doi.org/10.1016/j.rmed.2026.109386) — DOI 10.1016/j.rmed.2026.109386\n- [Oral morphine for chronic breathlessness in COPD: meta-analysis. Front Pharmacol 2026](https://pubmed.ncbi.nlm.nih.gov/43225245/) — PMID 43225245 · DOI 10.3389/fphar.2026.1975474\n- [RSV immunisation meta-analysis. Lancet Respir Med 2026](https://pubmed.ncbi.nlm.nih.gov/43205423/) — PMID 43205423 · DOI 10.1016/S2213-2600(26)00356-5\n- [Biologics and asthma remission: meta-analysis. Eur Respir Rev 2026](https://pubmed.ncbi.nlm.nih.gov/43198971/) — PMID 43198971 · DOI 10.1183/16000617.0221-2026\n- [Relapse after biologic withdrawal in severe asthma — meta-analysis. J Asthma 2026](https://pubmed.ncbi.nlm.nih.gov/43147152/) — PMID 43147152 · DOI 10.1080/02770903.2026.2776534\n- [Maintenance systemic steroids in asthma: meta-analysis. Ann Allergy Asthma Immunol 2026](https://pubmed.ncbi.nlm.nih.gov/43211879/) — PMID 43211879 · DOI 10.1016/j.anai.2026.12.011\n- [PM2.5 and fibrotic ILD: meta-analysis. Ann Am Thorac Soc 2026](https://pubmed.ncbi.nlm.nih.gov/43220757/) — PMID 43220757 · DOI 10.1093/annalsats/aaoag390\n- [Robotic/navigational bronchoscopy vs CT-guided biopsy — SR/MA. J Bronchology Interv Pulmonol 2026](https://pubmed.ncbi.nlm.nih.gov/43120858/) — PMID 43120858 · DOI 10.1097/LBR.0000000000001100\n- [ADC-related ILD — meta-analysis. Crit Rev Oncol Hematol 2026](https://pubmed.ncbi.nlm.nih.gov/43139330/) — PMID 43139330 · DOI 10.1016/j.critrevonc.2026.105743\n- [BPaL-based regimens for DR-TB — systematic review. BMJ Glob Health 2026](https://doi.org/10.1136/bmjgh-2025-023049) — DOI 10.1136/bmjgh-2025-023049\n- [PRoPERLy-II: SpO2/FiO2 vs PaO2/FiO2 in ventilated patients. Thorax 2026](https://pubmed.ncbi.nlm.nih.gov/43234597/) — PMID 43234597 · DOI 10.1136/thorax-2026-225533\n- [SpO2:FiO2 misclassification under the global ARDS definition. AJRCCM 2026](https://pubmed.ncbi.nlm.nih.gov/43207332/) — PMID 43207332 · DOI 10.1093/ajrccm/aamag652\n- [Clinical assessment of inspiratory effort. Am J Respir Crit Care Med 2026](https://pubmed.ncbi.nlm.nih.gov/43168452/) — PMID 43168452 · DOI 10.1093/ajrccm/aamag667\n- [Skin pigmentation, oximetry bias and hypopnea scoring. AJRCCM 2026](https://pubmed.ncbi.nlm.nih.gov/43207326/) — PMID 43207326 · DOI 10.1093/ajrccm/aamag682\n- [PROTECT: BNP and troponin in normotensive PE. CHEST 2026](https://pubmed.ncbi.nlm.nih.gov/43254298/) — PMID 43254298 · DOI 10.1016/j.chest.2026.12.025\n- [Pre-BD simplified spirometry for mild COPD. Eur Respir J 2026](https://pubmed.ncbi.nlm.nih.gov/43132438/) — PMID 43132438 · DOI 10.1183/13993003.01935-2026\n- [Incidental nodules in VA systems: Brock vs Gould. CHEST 2026](https://pubmed.ncbi.nlm.nih.gov/43143174/) — PMID 43143174 · DOI 10.1016/j.chest.2026.11.038\n- [OLIN COPD cohort: incident bronchodilator response and survival. Thorax 2026](https://pubmed.ncbi.nlm.nih.gov/43258990/) — PMID 43258990 · DOI 10.1136/thorax-2026-225508\n- [Ceftriaxone + clindamycin in older adults with CAP and sepsis — cohort. CHEST 2026](https://doi.org/10.1016/j.chest.2026.12.021) — DOI 10.1016/j.chest.2026.12.021\n- [Pathogen detection in adults hospitalised with CAP (12 US hospitals). Clin Infect Dis 2026](https://pubmed.ncbi.nlm.nih.gov/43257637/) — PMID 43257637 · DOI 10.1093/cid/ciag797\n- [TB-PRACTECAL baseline and acquired resistance. Lancet Microbe 2026](https://pubmed.ncbi.nlm.nih.gov/43160239/) — PMID 43160239 · DOI 10.1016/j.lanmic.2026.101590\n- [Azithromycin vs roflumilast in uncontrolled COPD (Medicare). Chronic Obstr Pulm Dis 2026](https://pubmed.ncbi.nlm.nih.gov/43138560/) — PMID 43138560 · DOI 10.15326/jcopdf.2026.0843\n- [COMISA as a distinct phenotype (240 US sleep centres). Ann Am Thorac Soc 2026](https://pubmed.ncbi.nlm.nih.gov/43245066/) — PMID 43245066 · DOI 10.1093/annalsats/aaoag392\n- [FIBRONEER-IPF/ILD Japanese subgroups: nerandomilast. Respir Investig 2026](https://doi.org/10.1016/j.resinv.2026.101551) — DOI 10.1016/j.resinv.2026.101551\n- [Trastuzumab deruxtecan ILD, French cohort. Eur Respir J 2026](https://pubmed.ncbi.nlm.nih.gov/43205971/) — PMID 43205971 · DOI 10.1183/13993003.00288-2026\n- [MHRA: Uniphyllin 200 mg batches recalled (Class 1), 18 Dec 2026](https://www.gov.uk/government/news/two-batches-of-asthma-medicine-uniphyllin-200-mg-recalled-as-a-precaution)\n- [FDA: Luna G3 APAP device correction (most serious recall class)](https://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/positive-airway-pressure-device-correction-bmc-medical-and-react-health-update-firmware-luna-g3-apap)\n- [EMA: CHMP highlights, 7-10 Dec 2026](https://www.ema.europa.eu/en/news/meeting-highlights-committee-medicinal-products-human-use-chmp-7-10-december-2026)\n- [FDA: novel drug approvals 2026](https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2026)\n- [LucidQuest: Respiratory therapeutics 2026 yearly review (industry summary; source for Enflonsia EU extension and Breztri China asthma approval)](https://www.lqventures.com/respiratory-2026-review/)\n- [Intensive Care Society (UK): oseltamivir statement, 27 Nov 2026](https://ics.ac.uk/resource/the-society-s-statement-on-oseltamivir-use-in-critically-ill-patients.html)\n- [UKHSA: influenza antiviral guidance, updated 23 Oct 2026](https://www.gov.uk/government/publications/influenza-treatment-and-prophylaxis-using-anti-viral-agents/guidance-on-use-of-antiviral-agents-for-the-treatment-and-prophylaxis-of-seasonal-influenza)\n- [RETRACTED: focused TTE for acute PE meta-analysis (retraction notice). Eur J Emerg Med 2026](https://pubmed.ncbi.nlm.nih.gov/43233421/) — PMID 43233421 · DOI 10.1097/MEJ.0000000000001394\n- [ERS: key dates for 2027 (ERS Congress abstract deadline)](https://www.ersnet.org/news-and-features/news/a-new-year-message-from-the-ers-president-plus-key-dates-and-deadlines-for-2027/)"
+  },
+  "ar": {
+    "concise": "## الملخص التنفيذي\nكان ديسمبر 2026 شهر **تجارب سلبية أو محايدة تُسقط علاجات معتادة**، مع وثائق متابعة من GOLD وGINA.\n- **الانصمام الرئوي:** تجربة PEITHO-3 (Lancet) — لم تُحسّن جرعة alteplase المخفّضة الروتينية النتائج في PE متوسط الخطورة، وزادت النزف الشديد.\n- **الإنفلونزا في العناية المركزة:** REMAP-CAP (Lancet) — لم يُفد oseltamivir المرضى الحرجين، مع إشارة محتملة إلى ضرر؛ ولم تُفد إضافة arbidol في تجربة STAR.\n- **ARDS:** لم يخفّض ضبط PEEP الموجّه بـ EIT الوفيات (PET)؛ وتحليل بيانات فردية يشكّك في قاعدة \"PEEP أعلى إذا P/F <200\"؛ ونسبة SpO2/FiO2 تبالغ في تصنيف الشدة (PRoPERLy-II).\n- **التنبيب الإسعافي:** سبّب ketamine انهياراً قلبياً وعائياً حول التنبيب أكثر من etomidate.\n- **COPD:** خوارزمية GOLD لمرض **GOLD-1**؛ تحليل Cochrane الشبكي ICS/LABA مقابل LABA/LAMA؛ تحليل مجمّع لـ mepolizumab؛ تحليل تجميعي لـ NAC بجرعة عالية.\n- **الربو:** الملخص التنفيذي لـ GINA 2026؛ أول تعريف إجماعي **لهدوء الربو لدى الأطفال**.\n- **تنظير القصبات:** تدعم RELIANT-2 التنظير الروبوتي مع CBCT للعقيدات الطرفية.\n- **السلامة:** سحب MHRA من الفئة الأولى لتشغيلتين بريطانيتين من **Uniphyllin 200 mg**؛ وأعلى فئة سحب من FDA لبعض أجهزة **Luna G3 APAP**.\n\n## أبرز المستجدات المغيّرة للممارسة\n1. **PE متوسط الخطورة:** منع التخثر والمراقبة، وحصر إعادة التروية لحالات التدهور — لا حلّ خثري روتيني بجرعة مخفّضة (PEITHO-3).\n2. **الإنفلونزا الحرجة:** لم يعد oseltamivir خياراً تلقائياً لدى مرضى دعم الأعضاء؛ يُقرَّر لكل حالة (REMAP-CAP).\n3. **التنبيب الإسعافي في الصدمة:** يُفضَّل etomidate حيث يتوفر.\n4. **ARDS:** ضبط PEEP وفق الفيزيولوجيا لا وفق P/F وحده؛ وتأكيد الشدة بغازات الدم عند SpO2 >97%.\n5. **COPD الخفيف (GOLD-1):** LAMA عند قلة الأعراض؛ المسار المعتاد عند الأعراض أو التفاقمات؛ قياس التنفس سنوياً.\n6. **العقيدات الطرفية:** التنظير الروبوتي مع CBCT، حيث يتوفر، مدعوم الآن بتجربة عشوائية مباشرة.\n7. **مرضى theophylline:** التحقق من تشغيلتي Uniphyllin البريطانيتين 10029464 و10029465.\n\n## الإرشادات الجديدة والمحدّثة\n| المجال السريري | السابق | الأحدث | ما الذي تغيّر | الأهمية السريرية |\n|---|---|---|---|---|\n| COPD الخفيف (GOLD-1) | GOLD 2026: مسار ABE نفسه لكل الدرجات | تقرير اللجنة العلمية لـ GOLD (ديسمبر) | خوارزمية GOLD-1؛ LAMA لقليلي الأعراض؛ قياس سنوي | عالية |\n| الربو | GINA 2025 | الملخص التنفيذي لـ GINA 2026 | خيارات أوسع لـ AIR؛ تحديث الربو الشديد والعلاجات الحيوية والنوبات الحادة | عالية |\n| ILD بعد COVID | لا إجماع دولي | بيان ERS (ديسمبر) | التعريف، مصطلحات CT، MDD، الأدوية، المتابعة | عالية |\n| النزف/الجراحة العاجلة مع مضادات التخثر | — | إرشاد CHEST (22 ديسمبر) | PCC بدل FFP مع VKA؛ عكس DOAC؛ خطة الاستئناف | عالية |\n| PH المصاحب لأمراض الرئة | إطار \"المجموعة 3\" | إرشاد JRS 2025 (نُشر إلكترونياً في ديسمبر) | أمراض الرئة عبر جميع مجموعات PH؛ 13 سؤالاً | متوسطة–عالية |\n| تنظيف المجاري الهوائية لدى الأطفال | لا إرشاد من ERS | إرشاد ERS (ديسمبر) | ACT في CSLD وتوسّع القصبات؛ لا في الالتهاب الرئوي | متوسطة |\n| توسّع القصبات / NIV المنزلي (ألمانيا) | لا يوجد / 2017 | إرشادات DGP (ديسمبر) | إرشادات وطنية جديدة | متوسطة |\n| ECMO في الإصابات | — | ELSO/AAST 2026 | إجماع وفق GRADE | متوسطة |\n| هدوء الربو لدى الأطفال | لا تعريف | إجماع WAO/PeARL/EFA/GAAPP | مكوّنات سريرية ووظيفية وزمنية؛ قبول الهدوء أثناء العلاج | متوسطة |\n\n## أهم التجارب العشوائية\n- **PEITHO-3** (n=798): النتيجة الأولية 4% مقابل 5%؛ نزف شديد 6 مقابل 0.\n- **REMAP-CAP oseltamivir** (n=442): نسبة أرجحية معدّلة للوفاة نحو 2.1؛ تجربة مفتوحة.\n- **PET** (n=676): وفيات 28 يوماً 30.4% مقابل 30.0%.\n- **RELIANT-2** (n=440): المردود التشخيصي 76.1% مقابل 59.5%.\n- **الخزعة بالتبريد + الملقط** (n=330): المردود 73.2% مقابل 56.1% مع نزف أكثر.\n- **AD109** (تحليل مجمّع للمرحلة 3، n=1,299): AHI −4.0/ساعة مقابل الدواء الوهمي؛ 25% أوقفوه بسبب الآثار الجانبية.\n- **PSV مقابل T-piece في SBT** (تحليل لاحق، n=1,610): نزع أنبوب مبكر ناجح 66.0% مقابل 59.7%.\n- **Sivelestat** (n=146، الصين): تحسّن الأكسجة وتنبيب أقل؛ أوقفت مبكراً ونقطة نهاية بديلة.\n\n## التحليلات التجميعية والمراجعات المنهجية\n- تحليل Cochrane الشبكي في COPD: تفاقمات متقاربة بين ICS/LABA وLABA/LAMA؛ مفاضلة بين الوفيات والالتهاب الرئوي.\n- تطهير الجهاز الهضمي لدى مرضى التهوية: الوفيات RR 0.92.\n- الستيرويدات في CAP: الفائدة مقتصرة على CAP الشديد.\n- NAC بجرعة عالية في COPD: التفاقمات RR 0.76.\n- الحل الخثري الموجّه بالقثطار في PE متوسط الخطورة: لا فائدة مثبتة على البقاء.\n- morphine الفموي لضيق النفس في COPD: لا فائدة ذات معنى.\n\n## التشخيص والتصوير\n- نسبة SpO2/FiO2 تنقل المرضى بانتظام إلى فئات ARDS أشد.\n- التقدير السريري للجهد الشهيقي ضعيف؛ P0.1 أفضل.\n- BNP والتروبونين يضيفان قيمة إنذارية مستقلة في PE سويّ الضغط.\n- استجابة موسّع القصبات في COPD تتغير مع الزمن (OLIN).\n\n## الأدوية والأجهزة الجديدة وتنبيهات السلامة\n- سحب MHRA من الفئة الأولى: Uniphyllin 200 mg (التشغيلتان البريطانيتان 10029464 و10029465).\n- FDA: خلل برمجي في Luna G3 APAP — يستمر العلاج حتى الاستبدال.\n- EMA CHMP (ديسمبر): آراء إيجابية لـ taletrectinib (NSCLC إيجابي ROS1) ولقاح إنفلونزا mRNA.\n- توسيع أوروبي لـ clesrovimab (Enflonsia) للحماية من RSV في الموسم الثاني (16 ديسمبر؛ مصدر صناعي).\n- سحب ورقة: تحليل تجميعي لتخطيط صدى القلب المركّز في تشخيص PE (Eur J Emerg Med).\n\n## موضوعات للمتابعة\n- سياسة مضادات الفيروسات للإنفلونزا الشديدة هذا الموسم؛ بيانات PEITHO-3 طويلة الأمد؛ استخدام SpO2/FiO2 في التعريف العالمي لـ ARDS؛ تطبيق GOLD 2027 وGINA 2026؛ آخر موعد لملخصات مؤتمر ERS 2027 في 4 فبراير 2027.\n\n## المصادر\nأهم المصادر: PEITHO-3 (PMID 43186684)، وREMAP-CAP oseltamivir (PMID 43198583)، وPET (PMID 43167983)، وتقرير GOLD-1 (PMID 43154164)، وملخص GINA 2026 (PMID 43162116)، وبيان ERS حول ILD بعد COVID (PMID 43166925)، وRELIANT-2 (PMID 43223651)، وتحليل Cochrane الشبكي في COPD (PMID 43203273)، وسحب MHRA لـ Uniphyllin. القائمة الكاملة في النسخة الموسّعة.",
+    "extended": "## الملخص التنفيذي\nهيمنت على ديسمبر 2026 **تجارب محكمة التصميم أسقطت علاجات بدلاً من إضافتها**. فقد أزالت PEITHO-3 الحل الخثري الروتيني بجرعة مخفّضة من PE متوسط الخطورة، وشكّكت REMAP-CAP في oseltamivir لدى مرضى الإنفلونزا الحرجين، ولم تجد PET فائدة على الوفيات من ضبط PEEP الموجّه بـ EIT في ARDS. كما أضعف تحليل لبيانات المرضى الفردية عادة \"رفع PEEP إذا P/F <200\". وعلى صعيد الإرشادات، نشرت GOLD خوارزمية خاصة بمرض **GOLD-1 (COPD الخفيف)**، وأصدرت GINA **ملخصها التنفيذي لعام 2026**، وقدّمت ERS **بياناً حول ILD بعد COVID** و**إرشاداً لتنظيف المجاري الهوائية لدى الأطفال**، ونشرت JRS إرشادها حول **PH المصاحب لأمراض الرئة**، وأصدرت CHEST إرشاداً حول **النزف لدى مرضى مضادات التخثر**. وحصل طب الرئة التداخلي على أول دعم من تجربة عشوائية مباشرة **للتنظير الروبوتي مع CBCT** (RELIANT-2). وتركزت أخبار السلامة على **سحب MHRA من الفئة الأولى لتشغيلات Uniphyllin 200 mg** وعلى أعلى فئة سحب من FDA لبعض أجهزة **Luna G3 APAP**.\n\nغُطّيت الأسابيع 1–4 في الملخصات الأسبوعية؛ ويجمعها هذا التقرير ويضيف الأسبوع الأخير من الشهر (25–31 ديسمبر)، وكان هادئاً على مستوى الجمعيات الكبرى.\n\n## أبرز المستجدات المغيّرة للممارسة\n1. **PE متوسط الخطورة — لا alteplase روتيني بجرعة مخفّضة (PEITHO-3).** منع التخثر والمراقبة الدقيقة (BNP *و*التروبونين يضيفان قيمة إنذارية منفصلة)، وحصر إعادة التروية الجهازية أو بالقثطار لحالات التدهور الديناميكي. ولا يدعم تحليل تجميعي في CHEST الحل الخثري الموجّه بالقثطار روتينياً.\n2. **الإنفلونزا الحرجة — oseltamivir ليس خياراً تلقائياً (REMAP-CAP).** تنطبق النتيجة على مرضى دعم الأعضاء، لا على مرضى الأجنحة أو العيادات الخارجية. تختلف الهيئات البريطانية (ICS وUKHSA) حالياً؛ يُقرَّر لكل حالة وتُتّبع السياسة المحلية حتى مراجعة الإرشادات. ولم تُفد إضافة arbidol (STAR).\n3. **التنبيب الإسعافي في الصدمة — يُفضَّل etomidate.** سبّب ketamine انهياراً قلبياً وعائياً أكثر حول التنبيب (24.1% مقابل 17.5%)، ولم يُزل خفض الجرعة هذا الفارق.\n4. **ARDS — الفيزيولوجيا قبل العتبات.** لا ضبط روتينياً لـ PEEP بـ EIT؛ لا رفع لـ PEEP لمجرد P/F <200؛ تُستخدم SpO2/FiO2 أداة فرز فقط بعد ضبط SpO2 ≤97%، وتُؤكَّد الشدة بغازات الدم الشرياني.\n5. **COPD الخفيف ليس حميداً (تقرير GOLD-1).** الإقلاع عن التدخين واللقاحات للجميع؛ LAMA لقليلي الأعراض؛ مسار GOLD المعتاد عند الأعراض أو التفاقمات؛ تكرار قياس التنفس سنوياً.\n6. **العلاج الثلاثي في COPD — الحمضات توجّه ICS.** الإبقاء على جرعة ICS الكاملة عند الحمضات ≥300/ميكرولتر؛ النظر في anti-IL-5 (mepolizumab) لكثيري التفاقمات الحمضية؛ وNAC بجرعة عالية (≥1,200 ملغ/يوم) إضافة معقولة لمرضى مختارين.\n7. **العقيدات الطرفية — التنظير أولاً حيث تتوفر منصات روبوتية/CBCT.** أظهرت RELIANT-2 وتحليل تجميعي في ديسمبر مردوداً مماثلاً أو أفضل من الخزعة الموجّهة بـ CT مع استرواح صدر أقل بكثير.\n8. **Theophylline — التحقق من التشغيلة.** تطلق تشغيلتا Uniphyllin 200 mg البريطانيتان 10029464 و10029465 الدواء بسرعة زائدة؛ يستمر الدواء مع ترتيب استبدال عاجل ومراقبة السمية. يخصّ المرضى الذين حصلوا على إمداد بريطاني.\n\n## الإرشادات الجديدة والمحدّثة\n| المجال السريري | السابق | الأحدث | ما الذي تغيّر | الأهمية السريرية |\n|---|---|---|---|---|\n| COPD الخفيف (GOLD-1) | GOLD 2026: مسار ABE نفسه لكل الدرجات | تقرير اللجنة العلمية لـ GOLD، Lancet Respir Med (ديسمبر 2026) | خوارزمية مخصصة لـ GOLD-1؛ LAMA عند قلة الأعراض؛ قياس سنوي | عالية |\n| الربو | GINA 2025 | الملخص التنفيذي لـ GINA 2026 (Respirology، ديسمبر) | خيارات أوسع للمسكّن المضاد للالتهاب؛ مراجعة إرشادات الربو الشديد والعلاجات الحيوية والنوبات الحادة | عالية |\n| ILD بعد COVID | لا إجماع دولي | بيان ERS (ERJ، ديسمبر) | عشرة أسئلة: التعريف، مصطلحات CT، MDD، العلاج الدوائي، المتابعة | عالية |\n| النزف أو الجراحة العاجلة مع مضادات التخثر الفموية | لا إرشاد من CHEST | إرشاد CHEST (22 ديسمبر) | 7 توصيات مشروطة: 4F-PCC بدل FFP مع VKA؛ عكس خاص بكل DOAC؛ استئناف منظّم | عالية (ممارسة VTE/PE) |\n| PE الحاد (الولايات المتحدة) | فئات خطورة ESC 2019 | فئات AHA/ACC 2026 A–E (ملخص عملي، أوائل ديسمبر) | مستويات شدة أدق؛ PERT للفئتين C/D؛ متابعة مبكرة | عالية |\n| PH المصاحب لأمراض الرئة | إطار \"المجموعة 3\" | إرشاد JRS 2025 (إلكترونياً 19 ديسمبر) | أمراض الرئة عبر جميع مجموعات PH؛ 13 سؤالاً سريرياً | متوسطة–عالية |\n| تنظيف المجاري الهوائية لدى الأطفال (غير CF) | لا إرشاد من ERS | إرشاد ERS (ديسمبر) | ACT في CSLD وتوسّع القصبات؛ الرياضة لا تغني عنها؛ لا للأطفال الأصحاء المصابين بالتهاب رئوي | متوسطة |\n| توسّع القصبات لدى البالغين (ألمانيا) | لا إرشاد ألماني | إرشاد DGP (ديسمبر) | تقصّي السبب، تنظيف المجاري، العلاج طويل الأمد، التفاقمات | متوسطة |\n| NIV المنزلي طويل الأمد (ألمانيا) | إصدار 2017 | إرشاد وطني محدّث (ديسمبر) | مسارات علاجية جديدة؛ قسم منقّح لنهاية الحياة | متوسطة |\n| تقييم مريض التهوية الآلية | — | إرشاد AARC (ديسمبر) | ضيق النفس، عدم التزامن، المنحنيات، الإنذارات | متوسطة |\n| ECMO في الإصابات | — | إرشاد ELSO/AAST 2026 | إجماع وفق GRADE حول الدواعي والتطبيق | متوسطة |\n| حركات الساقين في تخطيط النوم | معايير 2016 | المعايير الدولية 2026 | فصل التسجيل عن التصنيف؛ PLMI مع الأحداث التنفسية وبدونها | متوسطة (مختبرات النوم) |\n| CAP لدى البالغين / السعال المزمن (الصين) | CTS 2016 / السعال 2021 | CTS 2026 / السعال 2026 | تشخيص جزيئي وأنظمة تجريبية جديدة؛ حساسية منعكس السعال | متوسطة |\n| التطعيم لدى متلقي زراعة الأعضاء الصلبة | إرشادات ESCMID سابقة | إرشاد ESCMID/ESOT (ديسمبر) | 43 توصية حول 24 لقاحاً؛ اللقاحات المعزّزة والجرعات المتكررة؛ التوقيت بعد الزراعة | متوسطة (زراعة الرئة) |\n| تصنيف الصدمة القلبية/البطين الأيمن | SCAI 2022 | تحديث SCAI SHOCK 2026 | نقص التروية يفصل B عن C؛ الصدمة بغلبة البطين الأيمن والمختلطة | متوسطة (PE عالي الخطورة) |\n| هدوء الربو لدى الأطفال | لا تعريف | إجماع eDelphi من WAO/PeARL/EFA/GAAPP | مكوّنات سريرية ووظيفية وزمنية؛ قبول الهدوء أثناء العلاج | متوسطة |\n| مراقبة مستويات أدوية TB | لا إرشاد أسترالي–نيوزيلندي | إجماع ASID/ACTnet (Intern Med J) | الدواعي، أهداف PK/PD، استراتيجيات أخذ العينات | متوسطة |\n| تحفيز العصب تحت اللسان في OSA (بريطانيا) | لا معيار للخدمة | إجماع خبراء بريطاني (أوائل ديسمبر) | اختيار المرضى، إعداد الخدمة، المتابعة | منخفضة–متوسطة |\n\n## أهم التجارب العشوائية\n\n**PEITHO-3 — alteplase بجرعة مخفّضة في PE متوسط–عالي الخطورة.** *Lancet*، ديسمبر 2026. تجربة عشوائية مزدوجة التعمية متعددة الجنسيات، n=798 مريض PE سويّ الضغط مع خلل البطين الأيمن وتروبونين إيجابي. alteplase بجرعة مخفّضة + heparin مقابل دواء وهمي + heparin. النتيجة المركّبة الأولية (الوفاة أو التدهور الديناميكي أو نكس PE خلال 30 يوماً): 4% مقابل 5% (OR 0.69، 95% CI 0.34–1.38). نزف شديد 6 مقابل 0، منها حالتان داخل القحف. القيود: معدل أحداث منخفض؛ الفائدة المحتملة دون 75 عاماً استكشافية. *هل تغيّر الممارسة؟* **نعم** — لا حلّ خثري روتيني؛ إعادة التروية لحالات التدهور. PMID 43186684.\n\n**REMAP-CAP — oseltamivir في الإنفلونزا الحرجة.** *Lancet*، ديسمبر 2026. منصة تجارب تكيّفية مفتوحة، n=442 مريضاً في العناية المركزة على دعم الأعضاء. oseltamivir (5 أو 10 أيام) مقابل عدم إعطائه. وفيات 90 يوماً 19–20% مقابل 14%؛ نسبة أرجحية معدّلة للوفاة 2.13 (5 أيام) و2.17 (10 أيام). القيود: تجربة مفتوحة، عدد وفيات قليل، عدم يقين واسع. *هل تغيّر الممارسة؟* **جزئياً** — تُلغي الاستخدام التلقائي لدى مرضى دعم الأعضاء؛ لا تنطبق على الأجنحة أو العيادات. PMID 43198583.\n\n**PET — PEEP الموجّه بـ EIT في ARDS.** *AJRCCM*، ديسمبر 2026. تجربة عشوائية، n=676 ARDS متوسط–شديد. PEEP موجّه بـ EIT مقابل جدول PEEP/FiO2. وفيات 28 يوماً 30.4% مقابل 30.0%. *هل تغيّر الممارسة؟* **نعم، سلباً** — لا مبرر للاستخدام الروتيني. PMID 43167983.\n\n**ketamine مقابل etomidate في التنبيب الإسعافي (تحليل ثانوي لتجربة RSI).** *AJRCCM*، ديسمبر 2026. الانهيار القلبي الوعائي حول التنبيب 24.1% مقابل 17.5%؛ ولم يُزل خفض جرعة ketamine الفارق. القيود: تحليل ثانوي. *هل تغيّر الممارسة؟* **نعم** — يُفضَّل etomidate في الصدمة حيث يتوفر. PMID 43167986.\n\n**RELIANT-2 — التنظير الروبوتي + CBCT مقابل الملاحة الكهرومغناطيسية + التصوير الطبقي.** *ERJ*، ديسمبر 2026. تجربة عشوائية، n=440 آفة رئوية طرفية. المردود التشخيصي 76.1% مقابل 59.5% (aOR 2.13)؛ استرواح الصدر 1 مقابل 7. القيود: توفر المنصة وخبرة المشغّل. *هل تغيّر الممارسة؟* **نعم، حيث تتوفر الأجهزة.** PMID 43223651.\n\n**الخزعة بالتبريد + الملقط أثناء التنظير فائق الرقة.** *ERJ*، ديسمبر 2026. تجربة عشوائية، n=330. المردود 73.2% مقابل 56.1%؛ نزف من الدرجة 2 بنسبة 42% مقابل 6%. *هل تغيّر الممارسة؟* خيار لآفات مختارة مع جاهزية للسيطرة على النزف. PMID 43205940.\n\n**PSV مقابل T-piece في اختبار التنفس التلقائي لدى المرضى عاليي الخطورة.** *CHEST*، ديسمبر 2026. تحليل لاحق لتجربة عشوائية، n=1,610. نزع أنبوب مبكر ناجح 66.0% مقابل 59.7%؛ إعادة التنبيب 15.3% مقابل 14.1%. *هل تغيّر الممارسة؟* اختبار PSV لمدة 30 دقيقة خيار افتراضي معقول. PMID 43154276.\n\n**HFNC/CPAP بعد نزع الأنبوب مقابل الأكسجين في عناية الإصابات.** *CHEST*، ديسمبر 2026. تجربة عشوائية، n=453 مريضاً منخفضي الخطورة. إعادة التنبيب 6.7% (أكسجين) و6.5% (CPAP) و9.9% (HFNC). *هل تغيّر الممارسة؟* لا استخدام روتينياً لـ HFNC/CPAP لدى منخفضي الخطورة. PMID 43139269.\n\n**AD109 (aroxybutynin + atomoxetine) في OSA.** *AJRCCM*، ديسمبر 2026. تحليل مجمّع لتجارب المرحلة 3، n=1,299. AHI −4.0 حدث/ساعة مقابل الدواء الوهمي؛ نحو 25% أوقفوه بسبب الآثار الجانبية. *هل تغيّر الممارسة؟* ليس بعد — أثر متواضع ومخاوف تحمّل. PMID 43207291.\n\n**mepolizumab في COPD — تحليل مجمّع لـ METREX/METREO/MATINEE.** *Lancet Respir Med*، ديسمبر 2026. خفض التفاقمات بنسبة 19–28% عبر عتبات الحمضات. *هل تغيّر الممارسة؟* يدعم anti-IL-5 لكثيري التفاقمات الحمضية على العلاج الثلاثي. PMID 43227953.\n\n**تجارب أخرى في ديسمبر:** STAR — إضافة arbidol إلى oseltamivir دون فائدة (n=200؛ PMID 43211831). MUCACT — المحلول الملحي 7% بالإرذاذ دون فائدة على CAT، HR للتفاقمات 0.63، قوة إحصائية غير كافية (PMID 43189819). PRACTICE — BPA + riociguat خفّض PVR أكثر في CTEPH مع نفث دم/أذية رئوية أكثر (PMID 43150079). Sivelestat في ARDS الرئوي الخفيف–المتوسط — تحسّن نسبي في P/F 53% مقابل 30%، تهوية غازية جديدة 10.0% مقابل 25.4%؛ أوقفت مبكراً ونقطة نهاية بديلة (n=146؛ PMID 43251762). SCD-CARRE (NEJM) — تبديل كريات الدم الحمراء شهرياً في فقر الدم المنجلي مع PH أو CKD، نسبة معدل 0.66 لزيارات الطوارئ أو الوفاة (PMID 43183201). ALIKE — كبت المناعة بعد زراعة الرئة، النقطة الكلوية سلبية (PMID 43223650). SPHERe — تأهيل PH عن بُعد دون تحسّن في مسافة المشي (PMID 43225722). TEMPESTAS التجريبية — العلاج الثلاثي مقابل الثنائي في تداخل COPD وتوسّع القصبات دون فرق في الحمل الجرثومي (PMID 43249943). العلاج الطبيعي لاضطراب نمط التنفس في الربو صعب العلاج — تجربة جدوى، AQLQ +0.83 (n=30؛ PMID 43254601).\n\n**أورام الصدر (للاطلاع في الفريق متعدد التخصصات):** ARTEMIS-008 — ADC موجّه لـ B7-H3 في SCLC الناكس، بقاء 18.5 مقابل 10.3 شهراً، ILD بنسبة 12% (PMID 43112883)؛ REVOL858R — سلبية مقابل osimertinib أولاً (PMID 43126165)؛ SYNSTAR01 — ADC موجّه لـ EGFR بعد فشل TKI، HR للبقاء دون تقدّم 0.36 (PMID 43139048)؛ SOHO-01 — sevabertinib في NSCLC بطفرة HER2 (NEJM؛ PMID 43198042). يُتوقع ازدياد إحالات ILD الدوائي مع ADCs.\n\n## التحليلات التجميعية والمراجعات المنهجية\n- **تحليل Cochrane الشبكي، ICS/LABA مقابل LABA/LAMA في COPD (89 تجربة):** معدلات تفاقم متقاربة؛ لدى عاليي الخطورة RR للوفيات 1.35 مع LABA/LAMA مقابل RR للالتهاب الرئوي 1.61 مع ICS/LABA. PMID 43203273.\n- **تطهير الجهاز الهضمي الانتقائي (39 تجربة):** وفيات المستشفى RR 0.92، VAP RR 0.44؛ الفائدة مدفوعة بالأنظمة التي تشمل مضادات حيوية وريدية. PMID 43199739.\n- **أهداف ضغط دم أدنى مقابل أعلى (38 تجربة):** الوفيات 10.6% مقابل 11.6% (OR 0.88). PMID 43166676.\n- **الستيرويدات في CAP (13 تجربة):** RR للوفيات 0.65 إجمالاً، والفائدة مقتصرة على CAP الشديد (RR 0.73)؛ فرط سكر الدم أكثر. PMID 43154674.\n- **الحل الخثري الموجّه بالقثطار في PE متوسط الخطورة:** تدهور أقل، ولا فائدة مثبتة على البقاء. PMID 43228260.\n- **NAC بجرعة عالية في COPD (3 تجارب، n=2,094):** RR للتفاقمات 0.76 (0.62–0.92)؛ فائدة أكبر لدى كثيري التفاقمات على ICS. PMID 43254180.\n- **العلاجات الحيوية من النمط 2 في COPD الحمضي (7 تجارب، n=6,479):** التفاقمات RR 0.82؛ dupilumab 0.68، mepolizumab 0.82، benralizumab 0.92. DOI 10.1016/j.rmed.2026.109386.\n- **morphine الفموي لضيق النفس المزمن في COPD (8 تجارب):** فرق متوسط −0.18 على مقياس 0–10؛ لا فائدة ذات معنى. PMID 43225245.\n- **لقاحات RSV لدى من هم ≥60 عاماً:** تستمر الحماية في الموسم الثاني (~56%). PMID 43205423.\n- **العلاجات الحيوية والهدوء في الربو:** OR 1.99، لكن 15–20% يدخلون الهدوء على الدواء الوهمي (PMID 43198971). إيقاف العلاج الحيوي: 38% تفاقموا خلال 12 شهراً (PMID 43147152). الستيرويدات الفموية المستمرة: فائدة صغيرة غير مؤكدة وضرر واضح (PMID 43211879).\n- **PM2.5 وILD التليّفي:** حدوث أكثر وتفاقمات أكثر ووفيات أعلى. PMID 43220757.\n- **التنظير الروبوتي/الملاحي مقابل الخزعة الموجّهة بـ CT:** المردود 87% مقابل 84%، استرواح الصدر ~3.5% مقابل ~26% (بيانات رصدية). PMID 43120858.\n- **ILD المرتبط بـ ADC:** 6% إجمالاً، ونحو 11% مع trastuzumab deruxtecan. PMID 43139330.\n- **أنظمة BPaL في TB المقاوم (23 دراسة):** نجاح 77–100% وخفض التكاليف 36–80% (تركيب سردي). DOI 10.1136/bmjgh-2025-023049.\n\n## التشخيص والتصوير\n- **SpO2/FiO2 في ARDS:** أظهرت PRoPERLy-II (n=2,578، Thorax) ودراسة في AJRCCM انزياحاً منتظماً نحو فئات أشد؛ تُستخدم للفرز وتُؤكَّد بغازات الدم. PMIDs 43234597، 43207332.\n- **الجهد الشهيقي:** كان التقدير السريري صحيحاً لدى 60% و36% فقط من المرضى؛ وكان أداء P0.1 أفضل. PMID 43168452.\n- **انحياز مقياس التأكسج لدى ذوي البشرة الداكنة** قد يؤدي إلى إغفال نقص التنفس في تخطيط النوم. PMID 43207326.\n- **إنذار PE (PROTECT، n=848):** توافق ضعيف بين BNP والتروبونين (kappa 0.23)؛ الأحداث 17.6% إذا كان كلاهما إيجابياً مقابل 4.1% إذا كان كلاهما سلبياً. PMID 43254298.\n- **كشف COPD الخفيف:** قياس تنفس مبسّط قبل موسّع القصبات بـ AUROC 0.95–0.98. PMID 43132438.\n- **العقيدات العرضية (VA):** كان نموذج Brock الوحيد جيد المعايرة؛ وربع السرطانات نشأ خارج العقيدة الأصلية. PMID 43143174.\n- **استجابة موسّع القصبات متغيّرة (OLIN، 15 عاماً):** 30% طوّروا استجابة خلال 11 عاماً؛ وارتبطت بوفيات أقل (HR 0.69). PMID 43258990.\n- **ميكروبيولوجيا CAP (n=22,268):** كُشف العامل الممرض لدى 26% فقط؛ وتصدّرت Enterobacterales في CAP الشديد. PMID 43257637. وارتبطت إضافة clindamycin إلى ceftriaxone لدى كبار السن المصابين بـ CAP غير الاستنشاقي بوفيات أعلى (دراسة رصدية؛ DOI 10.1016/j.chest.2026.12.021).\n\n## الأدوية والأجهزة الجديدة وتنبيهات السلامة\n- **سحب MHRA من الفئة الأولى (18 ديسمبر): Uniphyllin 200 mg** (theophylline)، التشغيلتان البريطانيتان 10029464 و10029465 — إطلاق سريع زائد؛ خمسة بلاغات منها وفاتان، دون إثبات علاقة سببية.\n- **FDA: جهاز Luna G3 APAP (LG3600)** — خلل برمجي قد يطفئ الجهاز؛ أعلى فئة سحب؛ يستمر المرضى في العلاج حتى تصحيح الجهاز أو استبداله.\n- **EMA CHMP (7–10 ديسمبر):** آراء إيجابية لـ taletrectinib (NSCLC إيجابي ROS1) ولقاح إنفلونزا mRNA.\n- **Clesrovimab (Enflonsia):** توسيع المفوضية الأوروبية (16 ديسمبر) ليشمل الأطفال حتى 24 شهراً الذين يبقون معرّضين في موسم RSV الثاني (ورد في مراجعة سنوية صناعية؛ لم يُقرأ بيان الشركة مباشرة).\n- **Budesonide/glycopyrronium/formoterol (Breztri):** موافقة في الصين لعلاج الربو الصيانيّ (≥12 عاماً) في ديسمبر (مصدر صناعي).\n- **موافقات FDA الجديدة:** لم يُعثر على موافقة دواء تنفسي جديد في ديسمبر على قائمة FDA.\n- **ILD الدوائي:** trastuzumab deruxtecan — ILD لدى 11.7% من 600 مريض في مجموعة فرنسية (9% منها قاتلة)؛ وILD بنسبة 12% مع ADC موجّه لـ B7-H3 (ARTEMIS-008).\n- **سحب ورقة:** تحليل تجميعي لتخطيط صدى القلب المركّز عبر الصدر في تشخيص PE (Eur J Emerg Med) — لا تُستخدم أرقام دقته. PMID 43233421.\n\n## موضوعات للمتابعة\n- مراجعة الإرشادات البريطانية والدولية لمضادات الفيروسات في الإنفلونزا الحرجة بعد REMAP-CAP.\n- نتائج PEITHO-3 بعد ستة أشهر وعامين، والتفاعل مع العمر.\n- كيف سيتعامل التعريف العالمي لـ ARDS مع سوء تصنيف SpO2/FiO2.\n- Nerandomilast: نتائج المجموعات اليابانية من FIBRONEER متسقة مع النتائج العالمية (فرق FVC في IPF بمقدار 102 مل)؛ متابعة الموافقات الإقليمية.\n- برامج المرحلة 3 في COPD: AIRWARD (verducatib) وENHANCE-3 (ensifentrine).\n- COMISA نمطاً ظاهرياً مستقلاً يتطلب رعاية مشتركة بـ CBT-I وعلاج OSA.\n- آخر موعد لتقديم ملخصات مؤتمر ERS 2027 (ميلانو): **4 فبراير 2027**.\n\n## اتجاهات الشهر\nأوضح اتجاه في ديسمبر هو **التخلي عن الممارسات غير المجدية**: فقد جادلت تجارب كبيرة ومحكمة (PEITHO-3 وREMAP-CAP وPET) وتحليلات تجميعية (الحل الخثري بالقثطار وmorphine الفموي) ضد الاستخدام التلقائي للحل الخثري، ومضادات الفيروسات لدى مرضى دعم الأعضاء، وضبط PEEP الموجّه بالأجهزة، والأفيونات لضيق النفس. والاتجاه الثاني هو **الدقة بدل العتبات** — توجيه ICS والعلاجات الحيوية بالحمضات في COPD، وضبط PEEP وفق الفيزيولوجيا لا وفق حدود P/F، والحذر من بدائل SpO2/FiO2 ومن انحياز مقياس التأكسج. والثالث هو الاهتمام **بالمرض الخفيف والمبكر** (خوارزمية GOLD-1، وتغيّر استجابة موسّع القصبات، وتعريف الهدوء لدى الأطفال). وأخيراً انتقل **طب الرئة التداخلي** من الأدلة الرصدية إلى العشوائية (RELIANT-2 وتجربة الخزعة بالتبريد)، بينما خلقت **ADCs في الأورام** عبئاً متزايداً من ILD الدوائي على أطباء الصدر. ولم تُصدر الجمعية السعودية لأمراض الصدر ولا NICE ولا BTS ولا ATS ولا AASM إرشادات تنفسية رئيسية جديدة في ديسمبر.\n\n## المصادر\n- [GOLD Science Committee — COPD with mild airflow obstruction (GOLD-1). Lancet Respir Med 2026](https://pubmed.ncbi.nlm.nih.gov/43154164/) — PMID 43154164 · DOI 10.1016/S2213-2600(26)00319-X\n- [GINA 2026: executive summary and key changes. Respirology 2026](https://pubmed.ncbi.nlm.nih.gov/43162116/) — PMID 43162116 · DOI 10.1002/resp.70343\n- [ERS Statement on post-COVID ILD. Eur Respir J 2026](https://pubmed.ncbi.nlm.nih.gov/43166925/) — PMID 43166925 · DOI 10.1183/13993003.00172-2026\n- [ERS guideline: airway clearance in children (CSLD, bronchiectasis, pneumonia). Eur Respir J 2026](https://pubmed.ncbi.nlm.nih.gov/43205944/) — PMID 43205944 · DOI 10.1183/13993003.01724-2026\n- [JRS 2025 guideline: PH with lung disease. Respir Investig 2026](https://pubmed.ncbi.nlm.nih.gov/43216298/) — PMID 43216298 · DOI 10.1016/j.resinv.2026.101538\n- [CHEST guideline: serious bleeding and urgent surgery on oral anticoagulants. CHEST 2026](https://pubmed.ncbi.nlm.nih.gov/43228259/) — PMID 43228259 · DOI 10.1016/j.chest.2026.11.048\n- [2026 international standards for leg-movement scoring on PSG. Sleep Med 2026](https://pubmed.ncbi.nlm.nih.gov/43216454/) — PMID 43216454 · DOI 10.1016/j.sleep.2026.109429\n- [German guideline on adult bronchiectasis. Respiration 2026](https://pubmed.ncbi.nlm.nih.gov/43194622/) — PMID 43194622 · DOI 10.1159/000551643\n- [German guideline on long-term NIV. Respiration 2026](https://pubmed.ncbi.nlm.nih.gov/43194623/) — PMID 43194623 · DOI 10.1159/000546843\n- [AARC guideline on patient-ventilator assessment. Respir Care 2026](https://pubmed.ncbi.nlm.nih.gov/43202389/) — PMID 43202389 · DOI 10.1177/19433654261502533\n- [ELSO/AAST guideline on ECMO in trauma. J Trauma Acute Care Surg 2026](https://pubmed.ncbi.nlm.nih.gov/43191224/) — PMID 43191224 · DOI 10.1097/TA.0000000000005245\n- [Chinese Thoracic Society 2026 adult CAP guideline](https://pubmed.ncbi.nlm.nih.gov/43144860/) — PMID 43144860 · DOI 10.3760/cma.j.cn112147-20260930-00594\n- [Chinese national cough guideline 2026](https://pubmed.ncbi.nlm.nih.gov/43144861/) — PMID 43144861 · DOI 10.3760/cma.j.cn112147-20260820-00492\n- [Delphi: procedural success for catheter-directed therapy in PE. Cardiovasc Intervent Radiol 2026](https://pubmed.ncbi.nlm.nih.gov/43155209/) — PMID 43155209 · DOI 10.1007/s00270-026-04718-7\n- [2026 guideline updates for acute pulmonary embolism (AHA/ACC summary). Am J Emerg Med 2026](https://pubmed.ncbi.nlm.nih.gov/43125917/) — PMID 43125917 · DOI 10.1016/j.ajem.2026.11.033\n- [UK expert consensus — hypoglossal nerve stimulation for OSA. J Laryngol Otol 2026](https://pubmed.ncbi.nlm.nih.gov/43107791/) — PMID 43107791 · DOI 10.1017/S0022215126106239\n- [ESCMID/ESOT guideline: vaccination of adult solid organ transplant recipients. Transpl Int 2026](https://pubmed.ncbi.nlm.nih.gov/43249628/) — PMID 43249628 · DOI 10.3389/ti.2026.17959\n- [SCAI SHOCK classification 2026 expert consensus update. J Soc Cardiovasc Angiogr Interv 2026](https://pubmed.ncbi.nlm.nih.gov/43245992/) — PMID 43245992 · DOI 10.1016/j.jscai.2026.105736\n- [WAO/PeARL/EFA/GAAPP consensus: definition of paediatric asthma remission. World Allergy Organ J 2026](https://pubmed.ncbi.nlm.nih.gov/43260716/) — PMID 43260716 · DOI 10.1016/j.waojou.2026.101513\n- [Australia–New Zealand consensus guideline: TB therapeutic drug monitoring. Intern Med J 2026](https://pubmed.ncbi.nlm.nih.gov/43259526/) — PMID 43259526 · DOI 10.1111/imj.70688\n- [ISTH SSC: multigene panels for inherited thrombophilia in VTE. J Thromb Haemost 2026](https://pubmed.ncbi.nlm.nih.gov/43234159/) — PMID 43234159 · DOI 10.1016/j.jtha.2026.12.005\n- [Pulmonary Fibrosis Foundation working group: updates in familial pulmonary fibrosis. CHEST 2026](https://pubmed.ncbi.nlm.nih.gov/43254300/) — PMID 43254300 · DOI 10.1016/j.chest.2026.12.033\n- [Summit report: corticosteroids in septic shock, CAP and ARDS. AJRCCM 2026](https://pubmed.ncbi.nlm.nih.gov/43209816/) — PMID 43209816 · DOI 10.1093/ajrccm/aamag680\n- [PEITHO-3: reduced-dose alteplase in intermediate-risk PE. Lancet 2026](https://pubmed.ncbi.nlm.nih.gov/43186684/) — PMID 43186684 · DOI 10.1016/S0140-6736(26)02412-8\n- [REMAP-CAP: oseltamivir in critically ill influenza. Lancet 2026](https://pubmed.ncbi.nlm.nih.gov/43198583/) — PMID 43198583 · DOI 10.1016/S0140-6736(26)02249-X\n- [PET: EIT-guided PEEP in ARDS. Am J Respir Crit Care Med 2026](https://pubmed.ncbi.nlm.nih.gov/43167983/) — PMID 43167983 · DOI 10.1093/ajrccm/aamag668\n- [Ketamine vs etomidate for emergency intubation (RSI secondary analysis). Am J Respir Crit Care Med 2026](https://pubmed.ncbi.nlm.nih.gov/43167986/) — PMID 43167986 · DOI 10.1093/ajrccm/aamag666\n- [Heterogeneity of treatment effect of high PEEP in ARDS (IPD, 6 RCTs). Am J Respir Crit Care Med 2026](https://pubmed.ncbi.nlm.nih.gov/43161986/) — PMID 43161986 · DOI 10.1093/ajrccm/aamag664\n- [PSV vs T-piece SBT in high-risk patients. CHEST 2026](https://pubmed.ncbi.nlm.nih.gov/43154276/) — PMID 43154276 · DOI 10.1016/j.chest.2026.11.041\n- [Post-extubation HFNC/CPAP vs oxygen in trauma ICU — RCT. CHEST 2026](https://pubmed.ncbi.nlm.nih.gov/43139269/) — PMID 43139269 · DOI 10.1016/j.chest.2026.11.036\n- [RELIANT-2: robotic vs electromagnetic bronchoscopy RCT. Eur Respir J 2026](https://pubmed.ncbi.nlm.nih.gov/43223651/) — PMID 43223651 · DOI 10.1183/13993003.00565-2026\n- [Cryobiopsy + forceps during ultrathin bronchoscopy RCT. Eur Respir J 2026](https://pubmed.ncbi.nlm.nih.gov/43205940/) — PMID 43205940 · DOI 10.1183/13993003.00801-2026\n- [Mepolizumab in COPD: pooled METREX/METREO/MATINEE. Lancet Respir Med 2026](https://pubmed.ncbi.nlm.nih.gov/43227953/) — PMID 43227953 · DOI 10.1016/S2213-2600(26)00348-6\n- [STAR: arbidol plus oseltamivir in severe influenza. Clin Microbiol Infect 2026](https://pubmed.ncbi.nlm.nih.gov/43211831/) — PMID 43211831 · DOI 10.1016/j.cmi.2026.11.043\n- [AD109 for OSA: pooled phase 3 RCTs. AJRCCM 2026](https://pubmed.ncbi.nlm.nih.gov/43207291/) — PMID 43207291 · DOI 10.1093/ajrccm/aamag651\n- [MUCACT: nebulised 7% saline vs carbocisteine in COPD. ERJ Open Res 2026](https://pubmed.ncbi.nlm.nih.gov/43189819/) — PMID 43189819 · DOI 10.1183/23120541.00753-2026\n- [SCD-CARRE: red-cell exchange in high-risk sickle cell disease. N Engl J Med 2026](https://pubmed.ncbi.nlm.nih.gov/43183201/) — PMID 43183201 · DOI 10.1056/NEJMoa2606549\n- [PRACTICE: BPA + riociguat vs riociguat in inoperable CTEPH. Respir Res 2026](https://pubmed.ncbi.nlm.nih.gov/43150079/) — PMID 43150079 · DOI 10.1186/s12931-026-03842-9\n- [Sivelestat in mild-to-moderate pulmonary ARDS — RCT. Clin Exp Pharmacol Physiol 2026](https://pubmed.ncbi.nlm.nih.gov/43251762/) — PMID 43251762 · DOI 10.1111/1440-1681.70179\n- [ALIKE: everolimus/low-dose tacrolimus after lung transplant. Eur Respir J 2026](https://pubmed.ncbi.nlm.nih.gov/43223650/) — PMID 43223650 · DOI 10.1183/13993003.00766-2026\n- [SPHERe: remote rehabilitation in PH RCT. ERJ Open Res 2026](https://pubmed.ncbi.nlm.nih.gov/43225722/) — PMID 43225722 · DOI 10.1183/23120541.00384-2026\n- [TEMPESTAS pilot RCT: triple vs dual bronchodilator in COPD–bronchiectasis. ERJ Open Res 2026](https://pubmed.ncbi.nlm.nih.gov/43249943/) — PMID 43249943 · DOI 10.1183/23120541.01039-2026\n- [Breathing pattern disorder physiotherapy in difficult asthma — feasibility RCT. Thorax 2026](https://pubmed.ncbi.nlm.nih.gov/43254601/) — PMID 43254601 · DOI 10.1136/thorax-2026-226094\n- [Budesonide dose reduction in BGF triple therapy RCT. Pak J Pharm Sci 2026](https://pubmed.ncbi.nlm.nih.gov/43219935/) — PMID 43219935 · DOI 10.36721/PJPS/2026.40.16412.1\n- [REVOL858R — erlotinib+ramucirumab then osimertinib vs upfront osimertinib. Lancet Respir Med 2026](https://pubmed.ncbi.nlm.nih.gov/43126165/) — PMID 43126165 · DOI 10.1016/S2213-2600(26)00321-8\n- [ARTEMIS-008 — risvutatug rezetecan vs topotecan, relapsed SCLC. Lancet 2026](https://pubmed.ncbi.nlm.nih.gov/43112883/) — PMID 43112883 · DOI 10.1016/S0140-6736(26)02194-X\n- [SYNSTAR01: SYS6010 vs chemotherapy after EGFR-TKI failure. Lancet 2026](https://pubmed.ncbi.nlm.nih.gov/43139048/) — PMID 43139048 · DOI 10.1016/S0140-6736(26)02337-8\n- [SOHO-01: sevabertinib in HER2-mutant NSCLC. N Engl J Med 2026](https://pubmed.ncbi.nlm.nih.gov/43198042/) — PMID 43198042 · DOI 10.1056/NEJMoa2612603\n- [ICS/LABA vs LABA/LAMA in COPD: network meta-analysis. Cochrane Database Syst Rev 2026](https://pubmed.ncbi.nlm.nih.gov/43203273/) — PMID 43203273 · DOI 10.1002/14651858.CD015997.pub2\n- [Gut decontamination in ventilated patients: meta-analysis. Can J Anaesth 2026](https://pubmed.ncbi.nlm.nih.gov/43199739/) — PMID 43199739 · DOI 10.1007/s12630-026-03245-w\n- [Lower vs higher blood-pressure targets: meta-analysis. Anaesth Crit Care Pain Med 2026](https://pubmed.ncbi.nlm.nih.gov/43166676/) — PMID 43166676 · DOI 10.1016/j.accpm.2026.102018\n- [Corticosteroids in CAP — meta-analysis of 13 RCTs. Zhonghua Wei Zhong Bing Ji Jiu Yi Xue 2026](https://pubmed.ncbi.nlm.nih.gov/43154674/) — PMID 43154674 · DOI 10.3760/cma.j.cn121430-20260331-00149\n- [Catheter-directed thrombolysis in intermediate-risk PE: meta-analysis. CHEST 2026](https://pubmed.ncbi.nlm.nih.gov/43228260/) — PMID 43228260 · DOI 10.1016/j.chest.2026.12.016\n- [High-dose N-acetylcysteine in COPD — meta-analysis of 3 RCTs. Respir Med 2026](https://pubmed.ncbi.nlm.nih.gov/43254180/) — PMID 43254180 · DOI 10.1016/j.rmed.2026.109389\n- [Type-2 biologics in eosinophilic COPD — meta-analysis of 7 RCTs. Respir Med 2026](https://doi.org/10.1016/j.rmed.2026.109386) — DOI 10.1016/j.rmed.2026.109386\n- [Oral morphine for chronic breathlessness in COPD: meta-analysis. Front Pharmacol 2026](https://pubmed.ncbi.nlm.nih.gov/43225245/) — PMID 43225245 · DOI 10.3389/fphar.2026.1975474\n- [RSV immunisation meta-analysis. Lancet Respir Med 2026](https://pubmed.ncbi.nlm.nih.gov/43205423/) — PMID 43205423 · DOI 10.1016/S2213-2600(26)00356-5\n- [Biologics and asthma remission: meta-analysis. Eur Respir Rev 2026](https://pubmed.ncbi.nlm.nih.gov/43198971/) — PMID 43198971 · DOI 10.1183/16000617.0221-2026\n- [Relapse after biologic withdrawal in severe asthma — meta-analysis. J Asthma 2026](https://pubmed.ncbi.nlm.nih.gov/43147152/) — PMID 43147152 · DOI 10.1080/02770903.2026.2776534\n- [Maintenance systemic steroids in asthma: meta-analysis. Ann Allergy Asthma Immunol 2026](https://pubmed.ncbi.nlm.nih.gov/43211879/) — PMID 43211879 · DOI 10.1016/j.anai.2026.12.011\n- [PM2.5 and fibrotic ILD: meta-analysis. Ann Am Thorac Soc 2026](https://pubmed.ncbi.nlm.nih.gov/43220757/) — PMID 43220757 · DOI 10.1093/annalsats/aaoag390\n- [Robotic/navigational bronchoscopy vs CT-guided biopsy — SR/MA. J Bronchology Interv Pulmonol 2026](https://pubmed.ncbi.nlm.nih.gov/43120858/) — PMID 43120858 · DOI 10.1097/LBR.0000000000001100\n- [ADC-related ILD — meta-analysis. Crit Rev Oncol Hematol 2026](https://pubmed.ncbi.nlm.nih.gov/43139330/) — PMID 43139330 · DOI 10.1016/j.critrevonc.2026.105743\n- [BPaL-based regimens for DR-TB — systematic review. BMJ Glob Health 2026](https://doi.org/10.1136/bmjgh-2025-023049) — DOI 10.1136/bmjgh-2025-023049\n- [PRoPERLy-II: SpO2/FiO2 vs PaO2/FiO2 in ventilated patients. Thorax 2026](https://pubmed.ncbi.nlm.nih.gov/43234597/) — PMID 43234597 · DOI 10.1136/thorax-2026-225533\n- [SpO2:FiO2 misclassification under the global ARDS definition. AJRCCM 2026](https://pubmed.ncbi.nlm.nih.gov/43207332/) — PMID 43207332 · DOI 10.1093/ajrccm/aamag652\n- [Clinical assessment of inspiratory effort. Am J Respir Crit Care Med 2026](https://pubmed.ncbi.nlm.nih.gov/43168452/) — PMID 43168452 · DOI 10.1093/ajrccm/aamag667\n- [Skin pigmentation, oximetry bias and hypopnea scoring. AJRCCM 2026](https://pubmed.ncbi.nlm.nih.gov/43207326/) — PMID 43207326 · DOI 10.1093/ajrccm/aamag682\n- [PROTECT: BNP and troponin in normotensive PE. CHEST 2026](https://pubmed.ncbi.nlm.nih.gov/43254298/) — PMID 43254298 · DOI 10.1016/j.chest.2026.12.025\n- [Pre-BD simplified spirometry for mild COPD. Eur Respir J 2026](https://pubmed.ncbi.nlm.nih.gov/43132438/) — PMID 43132438 · DOI 10.1183/13993003.01935-2026\n- [Incidental nodules in VA systems: Brock vs Gould. CHEST 2026](https://pubmed.ncbi.nlm.nih.gov/43143174/) — PMID 43143174 · DOI 10.1016/j.chest.2026.11.038\n- [OLIN COPD cohort: incident bronchodilator response and survival. Thorax 2026](https://pubmed.ncbi.nlm.nih.gov/43258990/) — PMID 43258990 · DOI 10.1136/thorax-2026-225508\n- [Ceftriaxone + clindamycin in older adults with CAP and sepsis — cohort. CHEST 2026](https://doi.org/10.1016/j.chest.2026.12.021) — DOI 10.1016/j.chest.2026.12.021\n- [Pathogen detection in adults hospitalised with CAP (12 US hospitals). Clin Infect Dis 2026](https://pubmed.ncbi.nlm.nih.gov/43257637/) — PMID 43257637 · DOI 10.1093/cid/ciag797\n- [TB-PRACTECAL baseline and acquired resistance. Lancet Microbe 2026](https://pubmed.ncbi.nlm.nih.gov/43160239/) — PMID 43160239 · DOI 10.1016/j.lanmic.2026.101590\n- [Azithromycin vs roflumilast in uncontrolled COPD (Medicare). Chronic Obstr Pulm Dis 2026](https://pubmed.ncbi.nlm.nih.gov/43138560/) — PMID 43138560 · DOI 10.15326/jcopdf.2026.0843\n- [COMISA as a distinct phenotype (240 US sleep centres). Ann Am Thorac Soc 2026](https://pubmed.ncbi.nlm.nih.gov/43245066/) — PMID 43245066 · DOI 10.1093/annalsats/aaoag392\n- [FIBRONEER-IPF/ILD Japanese subgroups: nerandomilast. Respir Investig 2026](https://doi.org/10.1016/j.resinv.2026.101551) — DOI 10.1016/j.resinv.2026.101551\n- [Trastuzumab deruxtecan ILD, French cohort. Eur Respir J 2026](https://pubmed.ncbi.nlm.nih.gov/43205971/) — PMID 43205971 · DOI 10.1183/13993003.00288-2026\n- [MHRA: Uniphyllin 200 mg batches recalled (Class 1), 18 Dec 2026](https://www.gov.uk/government/news/two-batches-of-asthma-medicine-uniphyllin-200-mg-recalled-as-a-precaution)\n- [FDA: Luna G3 APAP device correction (most serious recall class)](https://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/positive-airway-pressure-device-correction-bmc-medical-and-react-health-update-firmware-luna-g3-apap)\n- [EMA: CHMP highlights, 7-10 Dec 2026](https://www.ema.europa.eu/en/news/meeting-highlights-committee-medicinal-products-human-use-chmp-7-10-december-2026)\n- [FDA: novel drug approvals 2026](https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2026)\n- [LucidQuest: Respiratory therapeutics 2026 yearly review (industry summary; source for Enflonsia EU extension and Breztri China asthma approval)](https://www.lqventures.com/respiratory-2026-review/)\n- [Intensive Care Society (UK): oseltamivir statement, 27 Nov 2026](https://ics.ac.uk/resource/the-society-s-statement-on-oseltamivir-use-in-critically-ill-patients.html)\n- [UKHSA: influenza antiviral guidance, updated 23 Oct 2026](https://www.gov.uk/government/publications/influenza-treatment-and-prophylaxis-using-anti-viral-agents/guidance-on-use-of-antiviral-agents-for-the-treatment-and-prophylaxis-of-seasonal-influenza)\n- [RETRACTED: focused TTE for acute PE meta-analysis (retraction notice). Eur J Emerg Med 2026](https://pubmed.ncbi.nlm.nih.gov/43233421/) — PMID 43233421 · DOI 10.1097/MEJ.0000000000001394\n- [ERS: key dates for 2027 (ERS Congress abstract deadline)](https://www.ersnet.org/news-and-features/news/a-new-year-message-from-the-ers-president-plus-key-dates-and-deadlines-for-2027/)"
+  },
+  "refs": [
+    {
+      "label": "GOLD Science Committee — COPD with mild airflow obstruction (GOLD-1). Lancet Respir Med 2026",
+      "pmid": "43154164",
+      "doi": "10.1016/S2213-2600(26)00319-X",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43154164/"
+    },
+    {
+      "label": "GINA 2026: executive summary and key changes. Respirology 2026",
+      "pmid": "43162116",
+      "doi": "10.1002/resp.70343",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43162116/"
+    },
+    {
+      "label": "ERS Statement on post-COVID ILD. Eur Respir J 2026",
+      "pmid": "43166925",
+      "doi": "10.1183/13993003.00172-2026",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43166925/"
+    },
+    {
+      "label": "ERS guideline: airway clearance in children (CSLD, bronchiectasis, pneumonia). Eur Respir J 2026",
+      "pmid": "43205944",
+      "doi": "10.1183/13993003.01724-2026",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43205944/"
+    },
+    {
+      "label": "JRS 2025 guideline: PH with lung disease. Respir Investig 2026",
+      "pmid": "43216298",
+      "doi": "10.1016/j.resinv.2026.101538",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43216298/"
+    },
+    {
+      "label": "CHEST guideline: serious bleeding and urgent surgery on oral anticoagulants. CHEST 2026",
+      "pmid": "43228259",
+      "doi": "10.1016/j.chest.2026.11.048",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43228259/"
+    },
+    {
+      "label": "2026 international standards for leg-movement scoring on PSG. Sleep Med 2026",
+      "pmid": "43216454",
+      "doi": "10.1016/j.sleep.2026.109429",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43216454/"
+    },
+    {
+      "label": "German guideline on adult bronchiectasis. Respiration 2026",
+      "pmid": "43194622",
+      "doi": "10.1159/000551643",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43194622/"
+    },
+    {
+      "label": "German guideline on long-term NIV. Respiration 2026",
+      "pmid": "43194623",
+      "doi": "10.1159/000546843",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43194623/"
+    },
+    {
+      "label": "AARC guideline on patient-ventilator assessment. Respir Care 2026",
+      "pmid": "43202389",
+      "doi": "10.1177/19433654261502533",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43202389/"
+    },
+    {
+      "label": "ELSO/AAST guideline on ECMO in trauma. J Trauma Acute Care Surg 2026",
+      "pmid": "43191224",
+      "doi": "10.1097/TA.0000000000005245",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43191224/"
+    },
+    {
+      "label": "Chinese Thoracic Society 2026 adult CAP guideline",
+      "pmid": "43144860",
+      "doi": "10.3760/cma.j.cn112147-20260930-00594",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43144860/"
+    },
+    {
+      "label": "Chinese national cough guideline 2026",
+      "pmid": "43144861",
+      "doi": "10.3760/cma.j.cn112147-20260820-00492",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43144861/"
+    },
+    {
+      "label": "Delphi: procedural success for catheter-directed therapy in PE. Cardiovasc Intervent Radiol 2026",
+      "pmid": "43155209",
+      "doi": "10.1007/s00270-026-04718-7",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43155209/"
+    },
+    {
+      "label": "2026 guideline updates for acute pulmonary embolism (AHA/ACC summary). Am J Emerg Med 2026",
+      "pmid": "43125917",
+      "doi": "10.1016/j.ajem.2026.11.033",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43125917/"
+    },
+    {
+      "label": "UK expert consensus — hypoglossal nerve stimulation for OSA. J Laryngol Otol 2026",
+      "pmid": "43107791",
+      "doi": "10.1017/S0022215126106239",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43107791/"
+    },
+    {
+      "label": "ESCMID/ESOT guideline: vaccination of adult solid organ transplant recipients. Transpl Int 2026",
+      "pmid": "43249628",
+      "doi": "10.3389/ti.2026.17959",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43249628/"
+    },
+    {
+      "label": "SCAI SHOCK classification 2026 expert consensus update. J Soc Cardiovasc Angiogr Interv 2026",
+      "pmid": "43245992",
+      "doi": "10.1016/j.jscai.2026.105736",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43245992/"
+    },
+    {
+      "label": "WAO/PeARL/EFA/GAAPP consensus: definition of paediatric asthma remission. World Allergy Organ J 2026",
+      "pmid": "43260716",
+      "doi": "10.1016/j.waojou.2026.101513",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43260716/"
+    },
+    {
+      "label": "Australia–New Zealand consensus guideline: TB therapeutic drug monitoring. Intern Med J 2026",
+      "pmid": "43259526",
+      "doi": "10.1111/imj.70688",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43259526/"
+    },
+    {
+      "label": "ISTH SSC: multigene panels for inherited thrombophilia in VTE. J Thromb Haemost 2026",
+      "pmid": "43234159",
+      "doi": "10.1016/j.jtha.2026.12.005",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43234159/"
+    },
+    {
+      "label": "Pulmonary Fibrosis Foundation working group: updates in familial pulmonary fibrosis. CHEST 2026",
+      "pmid": "43254300",
+      "doi": "10.1016/j.chest.2026.12.033",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43254300/"
+    },
+    {
+      "label": "Summit report: corticosteroids in septic shock, CAP and ARDS. AJRCCM 2026",
+      "pmid": "43209816",
+      "doi": "10.1093/ajrccm/aamag680",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43209816/"
+    },
+    {
+      "label": "PEITHO-3: reduced-dose alteplase in intermediate-risk PE. Lancet 2026",
+      "pmid": "43186684",
+      "doi": "10.1016/S0140-6736(26)02412-8",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43186684/"
+    },
+    {
+      "label": "REMAP-CAP: oseltamivir in critically ill influenza. Lancet 2026",
+      "pmid": "43198583",
+      "doi": "10.1016/S0140-6736(26)02249-X",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43198583/"
+    },
+    {
+      "label": "PET: EIT-guided PEEP in ARDS. Am J Respir Crit Care Med 2026",
+      "pmid": "43167983",
+      "doi": "10.1093/ajrccm/aamag668",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43167983/"
+    },
+    {
+      "label": "Ketamine vs etomidate for emergency intubation (RSI secondary analysis). Am J Respir Crit Care Med 2026",
+      "pmid": "43167986",
+      "doi": "10.1093/ajrccm/aamag666",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43167986/"
+    },
+    {
+      "label": "Heterogeneity of treatment effect of high PEEP in ARDS (IPD, 6 RCTs). Am J Respir Crit Care Med 2026",
+      "pmid": "43161986",
+      "doi": "10.1093/ajrccm/aamag664",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43161986/"
+    },
+    {
+      "label": "PSV vs T-piece SBT in high-risk patients. CHEST 2026",
+      "pmid": "43154276",
+      "doi": "10.1016/j.chest.2026.11.041",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43154276/"
+    },
+    {
+      "label": "Post-extubation HFNC/CPAP vs oxygen in trauma ICU — RCT. CHEST 2026",
+      "pmid": "43139269",
+      "doi": "10.1016/j.chest.2026.11.036",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43139269/"
+    },
+    {
+      "label": "RELIANT-2: robotic vs electromagnetic bronchoscopy RCT. Eur Respir J 2026",
+      "pmid": "43223651",
+      "doi": "10.1183/13993003.00565-2026",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43223651/"
+    },
+    {
+      "label": "Cryobiopsy + forceps during ultrathin bronchoscopy RCT. Eur Respir J 2026",
+      "pmid": "43205940",
+      "doi": "10.1183/13993003.00801-2026",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43205940/"
+    },
+    {
+      "label": "Mepolizumab in COPD: pooled METREX/METREO/MATINEE. Lancet Respir Med 2026",
+      "pmid": "43227953",
+      "doi": "10.1016/S2213-2600(26)00348-6",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43227953/"
+    },
+    {
+      "label": "STAR: arbidol plus oseltamivir in severe influenza. Clin Microbiol Infect 2026",
+      "pmid": "43211831",
+      "doi": "10.1016/j.cmi.2026.11.043",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43211831/"
+    },
+    {
+      "label": "AD109 for OSA: pooled phase 3 RCTs. AJRCCM 2026",
+      "pmid": "43207291",
+      "doi": "10.1093/ajrccm/aamag651",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43207291/"
+    },
+    {
+      "label": "MUCACT: nebulised 7% saline vs carbocisteine in COPD. ERJ Open Res 2026",
+      "pmid": "43189819",
+      "doi": "10.1183/23120541.00753-2026",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43189819/"
+    },
+    {
+      "label": "SCD-CARRE: red-cell exchange in high-risk sickle cell disease. N Engl J Med 2026",
+      "pmid": "43183201",
+      "doi": "10.1056/NEJMoa2606549",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43183201/"
+    },
+    {
+      "label": "PRACTICE: BPA + riociguat vs riociguat in inoperable CTEPH. Respir Res 2026",
+      "pmid": "43150079",
+      "doi": "10.1186/s12931-026-03842-9",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43150079/"
+    },
+    {
+      "label": "Sivelestat in mild-to-moderate pulmonary ARDS — RCT. Clin Exp Pharmacol Physiol 2026",
+      "pmid": "43251762",
+      "doi": "10.1111/1440-1681.70179",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43251762/"
+    },
+    {
+      "label": "ALIKE: everolimus/low-dose tacrolimus after lung transplant. Eur Respir J 2026",
+      "pmid": "43223650",
+      "doi": "10.1183/13993003.00766-2026",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43223650/"
+    },
+    {
+      "label": "SPHERe: remote rehabilitation in PH RCT. ERJ Open Res 2026",
+      "pmid": "43225722",
+      "doi": "10.1183/23120541.00384-2026",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43225722/"
+    },
+    {
+      "label": "TEMPESTAS pilot RCT: triple vs dual bronchodilator in COPD–bronchiectasis. ERJ Open Res 2026",
+      "pmid": "43249943",
+      "doi": "10.1183/23120541.01039-2026",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43249943/"
+    },
+    {
+      "label": "Breathing pattern disorder physiotherapy in difficult asthma — feasibility RCT. Thorax 2026",
+      "pmid": "43254601",
+      "doi": "10.1136/thorax-2026-226094",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43254601/"
+    },
+    {
+      "label": "Budesonide dose reduction in BGF triple therapy RCT. Pak J Pharm Sci 2026",
+      "pmid": "43219935",
+      "doi": "10.36721/PJPS/2026.40.16412.1",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43219935/"
+    },
+    {
+      "label": "REVOL858R — erlotinib+ramucirumab then osimertinib vs upfront osimertinib. Lancet Respir Med 2026",
+      "pmid": "43126165",
+      "doi": "10.1016/S2213-2600(26)00321-8",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43126165/"
+    },
+    {
+      "label": "ARTEMIS-008 — risvutatug rezetecan vs topotecan, relapsed SCLC. Lancet 2026",
+      "pmid": "43112883",
+      "doi": "10.1016/S0140-6736(26)02194-X",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43112883/"
+    },
+    {
+      "label": "SYNSTAR01: SYS6010 vs chemotherapy after EGFR-TKI failure. Lancet 2026",
+      "pmid": "43139048",
+      "doi": "10.1016/S0140-6736(26)02337-8",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43139048/"
+    },
+    {
+      "label": "SOHO-01: sevabertinib in HER2-mutant NSCLC. N Engl J Med 2026",
+      "pmid": "43198042",
+      "doi": "10.1056/NEJMoa2612603",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43198042/"
+    },
+    {
+      "label": "ICS/LABA vs LABA/LAMA in COPD: network meta-analysis. Cochrane Database Syst Rev 2026",
+      "pmid": "43203273",
+      "doi": "10.1002/14651858.CD015997.pub2",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43203273/"
+    },
+    {
+      "label": "Gut decontamination in ventilated patients: meta-analysis. Can J Anaesth 2026",
+      "pmid": "43199739",
+      "doi": "10.1007/s12630-026-03245-w",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43199739/"
+    },
+    {
+      "label": "Lower vs higher blood-pressure targets: meta-analysis. Anaesth Crit Care Pain Med 2026",
+      "pmid": "43166676",
+      "doi": "10.1016/j.accpm.2026.102018",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43166676/"
+    },
+    {
+      "label": "Corticosteroids in CAP — meta-analysis of 13 RCTs. Zhonghua Wei Zhong Bing Ji Jiu Yi Xue 2026",
+      "pmid": "43154674",
+      "doi": "10.3760/cma.j.cn121430-20260331-00149",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43154674/"
+    },
+    {
+      "label": "Catheter-directed thrombolysis in intermediate-risk PE: meta-analysis. CHEST 2026",
+      "pmid": "43228260",
+      "doi": "10.1016/j.chest.2026.12.016",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43228260/"
+    },
+    {
+      "label": "High-dose N-acetylcysteine in COPD — meta-analysis of 3 RCTs. Respir Med 2026",
+      "pmid": "43254180",
+      "doi": "10.1016/j.rmed.2026.109389",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43254180/"
+    },
+    {
+      "label": "Type-2 biologics in eosinophilic COPD — meta-analysis of 7 RCTs. Respir Med 2026",
+      "doi": "10.1016/j.rmed.2026.109386",
+      "url": "https://doi.org/10.1016/j.rmed.2026.109386"
+    },
+    {
+      "label": "Oral morphine for chronic breathlessness in COPD: meta-analysis. Front Pharmacol 2026",
+      "pmid": "43225245",
+      "doi": "10.3389/fphar.2026.1975474",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43225245/"
+    },
+    {
+      "label": "RSV immunisation meta-analysis. Lancet Respir Med 2026",
+      "pmid": "43205423",
+      "doi": "10.1016/S2213-2600(26)00356-5",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43205423/"
+    },
+    {
+      "label": "Biologics and asthma remission: meta-analysis. Eur Respir Rev 2026",
+      "pmid": "43198971",
+      "doi": "10.1183/16000617.0221-2026",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43198971/"
+    },
+    {
+      "label": "Relapse after biologic withdrawal in severe asthma — meta-analysis. J Asthma 2026",
+      "pmid": "43147152",
+      "doi": "10.1080/02770903.2026.2776534",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43147152/"
+    },
+    {
+      "label": "Maintenance systemic steroids in asthma: meta-analysis. Ann Allergy Asthma Immunol 2026",
+      "pmid": "43211879",
+      "doi": "10.1016/j.anai.2026.12.011",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43211879/"
+    },
+    {
+      "label": "PM2.5 and fibrotic ILD: meta-analysis. Ann Am Thorac Soc 2026",
+      "pmid": "43220757",
+      "doi": "10.1093/annalsats/aaoag390",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43220757/"
+    },
+    {
+      "label": "Robotic/navigational bronchoscopy vs CT-guided biopsy — SR/MA. J Bronchology Interv Pulmonol 2026",
+      "pmid": "43120858",
+      "doi": "10.1097/LBR.0000000000001100",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43120858/"
+    },
+    {
+      "label": "ADC-related ILD — meta-analysis. Crit Rev Oncol Hematol 2026",
+      "pmid": "43139330",
+      "doi": "10.1016/j.critrevonc.2026.105743",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43139330/"
+    },
+    {
+      "label": "BPaL-based regimens for DR-TB — systematic review. BMJ Glob Health 2026",
+      "doi": "10.1136/bmjgh-2025-023049",
+      "url": "https://doi.org/10.1136/bmjgh-2025-023049"
+    },
+    {
+      "label": "PRoPERLy-II: SpO2/FiO2 vs PaO2/FiO2 in ventilated patients. Thorax 2026",
+      "pmid": "43234597",
+      "doi": "10.1136/thorax-2026-225533",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43234597/"
+    },
+    {
+      "label": "SpO2:FiO2 misclassification under the global ARDS definition. AJRCCM 2026",
+      "pmid": "43207332",
+      "doi": "10.1093/ajrccm/aamag652",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43207332/"
+    },
+    {
+      "label": "Clinical assessment of inspiratory effort. Am J Respir Crit Care Med 2026",
+      "pmid": "43168452",
+      "doi": "10.1093/ajrccm/aamag667",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43168452/"
+    },
+    {
+      "label": "Skin pigmentation, oximetry bias and hypopnea scoring. AJRCCM 2026",
+      "pmid": "43207326",
+      "doi": "10.1093/ajrccm/aamag682",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43207326/"
+    },
+    {
+      "label": "PROTECT: BNP and troponin in normotensive PE. CHEST 2026",
+      "pmid": "43254298",
+      "doi": "10.1016/j.chest.2026.12.025",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43254298/"
+    },
+    {
+      "label": "Pre-BD simplified spirometry for mild COPD. Eur Respir J 2026",
+      "pmid": "43132438",
+      "doi": "10.1183/13993003.01935-2026",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43132438/"
+    },
+    {
+      "label": "Incidental nodules in VA systems: Brock vs Gould. CHEST 2026",
+      "pmid": "43143174",
+      "doi": "10.1016/j.chest.2026.11.038",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43143174/"
+    },
+    {
+      "label": "OLIN COPD cohort: incident bronchodilator response and survival. Thorax 2026",
+      "pmid": "43258990",
+      "doi": "10.1136/thorax-2026-225508",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43258990/"
+    },
+    {
+      "label": "Ceftriaxone + clindamycin in older adults with CAP and sepsis — cohort. CHEST 2026",
+      "doi": "10.1016/j.chest.2026.12.021",
+      "url": "https://doi.org/10.1016/j.chest.2026.12.021"
+    },
+    {
+      "label": "Pathogen detection in adults hospitalised with CAP (12 US hospitals). Clin Infect Dis 2026",
+      "pmid": "43257637",
+      "doi": "10.1093/cid/ciag797",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43257637/"
+    },
+    {
+      "label": "TB-PRACTECAL baseline and acquired resistance. Lancet Microbe 2026",
+      "pmid": "43160239",
+      "doi": "10.1016/j.lanmic.2026.101590",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43160239/"
+    },
+    {
+      "label": "Azithromycin vs roflumilast in uncontrolled COPD (Medicare). Chronic Obstr Pulm Dis 2026",
+      "pmid": "43138560",
+      "doi": "10.15326/jcopdf.2026.0843",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43138560/"
+    },
+    {
+      "label": "COMISA as a distinct phenotype (240 US sleep centres). Ann Am Thorac Soc 2026",
+      "pmid": "43245066",
+      "doi": "10.1093/annalsats/aaoag392",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43245066/"
+    },
+    {
+      "label": "FIBRONEER-IPF/ILD Japanese subgroups: nerandomilast. Respir Investig 2026",
+      "doi": "10.1016/j.resinv.2026.101551",
+      "url": "https://doi.org/10.1016/j.resinv.2026.101551"
+    },
+    {
+      "label": "Trastuzumab deruxtecan ILD, French cohort. Eur Respir J 2026",
+      "pmid": "43205971",
+      "doi": "10.1183/13993003.00288-2026",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43205971/"
+    },
+    {
+      "label": "MHRA: Uniphyllin 200 mg batches recalled (Class 1), 18 Dec 2026",
+      "url": "https://www.gov.uk/government/news/two-batches-of-asthma-medicine-uniphyllin-200-mg-recalled-as-a-precaution"
+    },
+    {
+      "label": "FDA: Luna G3 APAP device correction (most serious recall class)",
+      "url": "https://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/positive-airway-pressure-device-correction-bmc-medical-and-react-health-update-firmware-luna-g3-apap"
+    },
+    {
+      "label": "EMA: CHMP highlights, 7-10 Dec 2026",
+      "url": "https://www.ema.europa.eu/en/news/meeting-highlights-committee-medicinal-products-human-use-chmp-7-10-december-2026"
+    },
+    {
+      "label": "FDA: novel drug approvals 2026",
+      "url": "https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2026"
+    },
+    {
+      "label": "LucidQuest: Respiratory therapeutics 2026 yearly review (industry summary; source for Enflonsia EU extension and Breztri China asthma approval)",
+      "url": "https://www.lqventures.com/respiratory-2026-review/"
+    },
+    {
+      "label": "Intensive Care Society (UK): oseltamivir statement, 27 Nov 2026",
+      "url": "https://ics.ac.uk/resource/the-society-s-statement-on-oseltamivir-use-in-critically-ill-patients.html"
+    },
+    {
+      "label": "UKHSA: influenza antiviral guidance, updated 23 Oct 2026",
+      "url": "https://www.gov.uk/government/publications/influenza-treatment-and-prophylaxis-using-anti-viral-agents/guidance-on-use-of-antiviral-agents-for-the-treatment-and-prophylaxis-of-seasonal-influenza"
+    },
+    {
+      "label": "RETRACTED: focused TTE for acute PE meta-analysis (retraction notice). Eur J Emerg Med 2026",
+      "pmid": "43233421",
+      "doi": "10.1097/MEJ.0000000000001394",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43233421/"
+    },
+    {
+      "label": "ERS: key dates for 2027 (ERS Congress abstract deadline)",
+      "url": "https://www.ersnet.org/news-and-features/news/a-new-year-message-from-the-ers-president-plus-key-dates-and-deadlines-for-2027/"
+    }
+  ]
+}

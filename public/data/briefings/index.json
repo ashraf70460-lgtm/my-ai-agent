@@ -1,6 +1,18 @@
 {
   "briefings": [
     {
+      "id": "2027-01-01-monthly",
+      "period": "monthly",
+      "date": "2027-01-01",
+      "range": "2026-12-01 → 2026-12-31",
+      "file": "2027-01-01-monthly.json",
+      "title": {
+        "en": "Monthly consultant report — December 2026",
+        "ar": "التقرير الشهري للاستشاري — ديسمبر 2026"
+      },
+      "items": 88
+    },
+    {
       "id": "2026-12-25-weekly",
       "period": "weekly",
       "date": "2026-12-25",
