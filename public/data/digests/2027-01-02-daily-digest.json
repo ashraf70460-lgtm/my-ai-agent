@@ -1,0 +1,185 @@
+{
+  "id": "2027-01-02-daily-digest",
+  "date": "2027-01-02",
+  "taskId": "daily-digest",
+  "generatedAt": "2027-01-02T03:50:00Z",
+  "title": {
+    "en": "Stopping CPAP linked to higher mortality in pulmonary fibrosis with OSA; dupilumab effective in COPD regardless of cardiometabolic comorbidity; clean cooking fuel improves lung function in an RCT",
+    "ar": "إيقاف CPAP يرتبط بارتفاع الوفيات في التليّف الرئوي المصحوب بـ OSA؛ فعالية dupilumab في COPD بغضّ النظر عن الأمراض القلبية الاستقلابية؛ ووقود الطهي النظيف يحسّن وظائف الرئة في تجربة معشّاة"
+  },
+  "topPick": {
+    "en": "In IPF with OSA, physician-led CPAP termination in the first year was associated with an almost four-fold higher risk of death (HR 3.94) in French nationwide data — a reason to screen for OSA in fibrotic ILD and to protect CPAP adherence rather than stop it.",
+    "ar": "في مرضى IPF المصابين بـ OSA، ارتبط إيقاف CPAP خلال السنة الأولى بارتفاع خطر الوفاة نحو أربعة أضعاف (HR 3.94) في بيانات وطنية فرنسية، وهو سبب للتحرّي عن OSA في أمراض الرئة الخلالية التليّفية والحرص على الالتزام بـ CPAP بدل إيقافه."
+  },
+  "sections": [
+    {
+      "category": "guidelines",
+      "sourceId": "guidelines",
+      "source": "Guidelines & statements",
+      "items": [
+        {
+          "star": false,
+          "headline": {
+            "en": "No new major respiratory guideline in the last few days (GOLD, GINA, ERS, ATS, BTS, CHEST, NICE, WHO, ESC, AASM, Saudi Thoracic Society)",
+            "ar": "لا إرشادات تنفسية رئيسية جديدة في الأيام الأخيرة (GOLD وGINA وERS وATS وBTS وCHEST وNICE وWHO وESC وAASM والجمعية السعودية لأمراض الصدر)"
+          },
+          "summary": {
+            "en": "PubMed (guideline/consensus/statement titles, entries 26 Dec–2 Jan) and web searches found no new statement from the major bodies over the holiday week. A radiology review on applying the 2026 multi-society PE guideline and PE-RADS appeared, but the guideline itself was covered in December.",
+            "ar": "لم يُظهر البحث في PubMed (عناوين الإرشادات والإجماع والبيانات المُدخلة بين 26 ديسمبر و2 يناير) ولا البحث على الويب أي بيان جديد من الهيئات الكبرى خلال أسبوع العطلات. نُشرت مراجعة شعاعية حول تطبيق إرشاد PE متعدد الجمعيات لعام 2026 ونظام PE-RADS، لكن الإرشاد نفسه غُطّي في ديسمبر."
+          },
+          "url": "https://pubmed.ncbi.nlm.nih.gov/?term=guideline%5Bti%5D+AND+respiratory"
+        }
+      ]
+    },
+    {
+      "category": "papers",
+      "sourceId": "pubmed",
+      "source": "PubMed",
+      "items": [
+        {
+          "star": false,
+          "headline": {
+            "en": "CPAP stopped in the first year linked to about four-fold higher mortality in pulmonary fibrosis with OSA (Thorax, French nationwide data, n=547)",
+            "ar": "إيقاف CPAP خلال السنة الأولى يرتبط بارتفاع الوفيات نحو أربعة أضعاف لدى مرضى التليّف الرئوي المصابين بانقطاع النفس الانسدادي النومي (Thorax، بيانات وطنية فرنسية، n=547)"
+          },
+          "summary": {
+            "en": "Claims-database cohort of CPAP-naïve adults with IPF and OSA starting CPAP in 2015–2018: 32% had CPAP terminated within 1 year, and termination was associated with higher all-cause mortality (adjusted HR 3.94, 95% CI 1.80–8.61). Observational, so residual confounding is likely, but it supports actively screening for OSA and working on CPAP adherence in fibrotic ILD. PMID 43263634.",
+            "ar": "دراسة أترابية من قاعدة بيانات التأمين الصحي الفرنسي لبالغين مصابين بـ IPF وOSA بدؤوا CPAP بين 2015 و2018: أُوقف CPAP لدى 32% خلال سنة، وارتبط الإيقاف بارتفاع الوفيات لجميع الأسباب (HR المعدَّل 3.94، فاصل ثقة 95%: 1.80–8.61). الدراسة رصدية ويُحتمل وجود عوامل مُربِكة متبقية، لكنها تدعم التحرّي الفعّال عن OSA والعمل على تحسين الالتزام بـ CPAP في أمراض الرئة الخلالية التليّفية. PMID 43263634."
+          },
+          "url": "https://doi.org/10.1136/thorax-2026-225226"
+        },
+        {
+          "star": false,
+          "headline": {
+            "en": "Dupilumab works in type 2 COPD regardless of cardiovascular or metabolic comorbidity: pooled BOREAS + NOTUS analysis (CHEST, n=1,874)",
+            "ar": "فعالية dupilumab في COPD من النمط الالتهابي الثاني بغضّ النظر عن الأمراض القلبية الوعائية أو الاستقلابية المرافقة: تحليل مجمّع لتجربتي BOREAS وNOTUS (CHEST، n=1874)"
+          },
+          "summary": {
+            "en": "Post hoc pooled analysis of two phase 3 RCTs (eosinophils ≥300/µL on triple therapy; dupilumab 300 mg q2w vs placebo, 52 weeks). 1,253 patients had CVD, 758 metabolic disease, 619 both. Moderate/severe exacerbations fell by >30% in every subgroup and pre-BD FEV1 rose by 55–114 mL, with no new safety signal. Reassuring for the many COPD patients with hypertension, IHD, AF, diabetes or obesity. PMID 43263305.",
+            "ar": "تحليل مجمّع لاحق لتجربتين من المرحلة الثالثة (حمضات ≥300/ميكرولتر مع العلاج الثلاثي؛ dupilumab 300 ملغ كل أسبوعين مقابل الدواء الوهمي لمدة 52 أسبوعًا). كان لدى 1253 مريضًا مرض قلبي وعائي، ولدى 758 مرض استقلابي، ولدى 619 كلاهما. انخفضت النوبات المتوسطة والشديدة بأكثر من 30% في جميع المجموعات الفرعية، وتحسّن FEV1 قبل موسّع القصبات بمقدار 55–114 مل، دون إشارات أمان جديدة. نتيجة مطمئنة لكثير من مرضى COPD المصابين بارتفاع الضغط أو مرض القلب الإقفاري أو الرجفان الأذيني أو السكري أو السمنة. PMID 43263305."
+          },
+          "url": "https://doi.org/10.1016/j.chest.2026.10.049"
+        },
+        {
+          "star": false,
+          "headline": {
+            "en": "Switching from biomass to LPG cooking improves lung function in a 12-month RCT of Peruvian women (Thorax, n=180)",
+            "ar": "الانتقال من طهي الكتلة الحيوية إلى غاز LPG يحسّن وظائف الرئة في تجربة معشّاة لمدة 12 شهرًا لدى نساء في بيرو (Thorax، n=180)"
+          },
+          "summary": {
+            "en": "Women aged 25–64 were randomised to an LPG stove-and-fuel intervention with education or usual biomass cooking. At 12 months pre-BD FEV1 z-score was higher with LPG (difference 0.35, 95% CI 0.02–0.68) and bronchodilator reversibility was less frequent (12.5% vs 33.7%); post-BD FEV1 did not differ. Randomised evidence that clean household fuel reduces airflow impairment — relevant to biomass-exposed patients and COPD prevention. PMID 43263636.",
+            "ar": "وُزّعت نساء بأعمار 25–64 عامًا عشوائيًا على تدخّل يشمل موقد LPG والوقود مع التثقيف، أو على الاستمرار في الطهي بالكتلة الحيوية. بعد 12 شهرًا كانت قيمة z لـ FEV1 قبل موسّع القصبات أعلى في مجموعة LPG (فرق 0.35، فاصل ثقة 95%: 0.02–0.68) وكانت الاستجابة لموسّع القصبات أقل تواترًا (12.5% مقابل 33.7%)، دون فرق في FEV1 بعد موسّع القصبات. دليل معشّى على أن الوقود المنزلي النظيف يقلّل اضطراب تدفّق الهواء، وهو مهم للمرضى المعرّضين للكتلة الحيوية وللوقاية من COPD. PMID 43263636."
+          },
+          "url": "https://doi.org/10.1136/thorax-2026-225313"
+        },
+        {
+          "star": false,
+          "headline": {
+            "en": "UK national cohort of non-CF paediatric bronchiectasis: worse lung function than children with CF (Thorax, 844 children, 22 centres)",
+            "ar": "أترابية وطنية بريطانية لتوسّع القصبات غير الناجم عن التليّف الكيسي لدى الأطفال: وظائف رئة أسوأ من أطفال التليّف الكيسي (Thorax، 844 طفلًا، 22 مركزًا)"
+          },
+          "summary": {
+            "en": "PBNetUK service evaluation of CT-confirmed bronchiectasis: median diagnosis at 6 years; causes post-infective 33%, idiopathic 29%, PCD 15%. Mean FEV1 74.9% predicted; 31% needed IV antibiotics in the prior year and 65% were on prophylactic antibiotics; H. influenzae and P. aeruginosa were the main isolates. Highlights a high burden that carries into adult clinics at transition. PMID 43263631.",
+            "ar": "تقييم خدمي ضمن شبكة PBNetUK لحالات توسّع القصبات المؤكدة بالتصوير المقطعي: متوسط عمر التشخيص 6 سنوات؛ الأسباب: ما بعد العدوى 33%، مجهول السبب 29%، PCD بنسبة 15%. متوسط FEV1 بلغ 74.9% من المتوقع؛ واحتاج 31% إلى مضادات حيوية وريدية في السنة السابقة، وكان 65% يتلقّون مضادات حيوية وقائية، وكانت H. influenzae وP. aeruginosa أبرز الجراثيم المعزولة. يبرز عبئًا مرضيًا كبيرًا ينتقل إلى عيادات البالغين عند مرحلة الانتقال. PMID 43263631."
+          },
+          "url": "https://doi.org/10.1136/thorax-2025-224341"
+        }
+      ]
+    },
+    {
+      "category": "websites",
+      "sourceId": "ats",
+      "source": "ATS — American Thoracic Society",
+      "items": [
+        {
+          "star": false,
+          "headline": {
+            "en": "No new updates",
+            "ar": "لا تحديثات جديدة"
+          },
+          "summary": {
+            "en": "No new news items in the last 3 days; the ATS items listed on the site were all covered in earlier reports.",
+            "ar": "لا أخبار جديدة خلال الأيام الثلاثة الماضية؛ وقد غُطّيت جميع بنود ATS المعروضة على الموقع في تقارير سابقة."
+          },
+          "url": "https://site.thoracic.org/press-releases"
+        }
+      ]
+    },
+    {
+      "category": "websites",
+      "sourceId": "bts",
+      "source": "BTS — British Thoracic Society",
+      "items": [
+        {
+          "star": false,
+          "headline": {
+            "en": "No new updates",
+            "ar": "لا تحديثات جديدة"
+          },
+          "summary": {
+            "en": "No new news items in the last 3 days; the ATS items listed on the site were all covered in earlier reports.",
+            "ar": "لا أخبار جديدة خلال الأيام الثلاثة الماضية؛ وقد غُطّيت جميع بنود ATS المعروضة على الموقع في تقارير سابقة."
+          },
+          "url": "https://www.brit-thoracic.org.uk"
+        }
+      ]
+    },
+    {
+      "category": "websites",
+      "sourceId": "ers",
+      "source": "ERS — European Respiratory Society",
+      "items": [
+        {
+          "star": false,
+          "headline": {
+            "en": "No new updates",
+            "ar": "لا تحديثات جديدة"
+          },
+          "summary": {
+            "en": "No new news items in the last 3 days.",
+            "ar": "لا أخبار جديدة خلال الأيام الثلاثة الماضية."
+          },
+          "url": "https://www.ersnet.org"
+        }
+      ]
+    },
+    {
+      "category": "websites",
+      "sourceId": "gina",
+      "source": "GINA — Global Initiative for Asthma",
+      "items": [
+        {
+          "star": false,
+          "headline": {
+            "en": "No new updates",
+            "ar": "لا تحديثات جديدة"
+          },
+          "summary": {
+            "en": "No new news items in the last 3 days.",
+            "ar": "لا أخبار جديدة خلال الأيام الثلاثة الماضية."
+          },
+          "url": "https://ginasthma.org/category/news/"
+        }
+      ]
+    },
+    {
+      "category": "websites",
+      "sourceId": "gold",
+      "source": "GOLD — COPD",
+      "items": [
+        {
+          "star": false,
+          "headline": {
+            "en": "No new updates",
+            "ar": "لا تحديثات جديدة"
+          },
+          "summary": {
+            "en": "No new news items in the last 3 days.",
+            "ar": "لا أخبار جديدة خلال الأيام الثلاثة الماضية."
+          },
+          "url": "https://goldcopd.org"
+        }
+      ]
+    }
+  ]
+}

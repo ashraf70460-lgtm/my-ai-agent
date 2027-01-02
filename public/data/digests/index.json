@@ -1,6 +1,18 @@
 {
   "digests": [
     {
+      "id": "2027-01-02-daily-digest",
+      "date": "2027-01-02",
+      "taskId": "daily-digest",
+      "file": "2027-01-02-daily-digest.json",
+      "title": {
+        "en": "Stopping CPAP linked to higher mortality in pulmonary fibrosis with OSA; dupilumab effective in COPD regardless of cardiometabolic comorbidity; clean cooking fuel improves lung function in an RCT",
+        "ar": "إيقاف CPAP يرتبط بارتفاع الوفيات في التليّف الرئوي المصحوب بـ OSA؛ فعالية dupilumab في COPD بغضّ النظر عن الأمراض القلبية الاستقلابية؛ ووقود الطهي النظيف يحسّن وظائف الرئة في تجربة معشّاة"
+      },
+      "starCount": 0,
+      "itemCount": 10
+    },
+    {
       "id": "2027-01-01-daily-digest",
       "date": "2027-01-01",
       "taskId": "daily-digest",
